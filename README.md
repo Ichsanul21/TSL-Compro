@@ -1,0 +1,85 @@
+# Compro TSL
+
+Landing page satu halaman untuk company profile PT Teratai Sejahtera Line (TSL), perusahaan pelayaran tugboat dan tongkang di Samarinda. Bagian dari Bunga Teratai Group.
+
+Stack: Vite + React + TypeScript + Tailwind CSS v4. Statis, tanpa backend, tanpa form, tanpa input pengunjung. Konversi hanya lewat tautan WhatsApp dengan template terisi.
+
+Arah visual: Arus. Ghost white `#f8f8ff`, merah `syukurbersaudara.id` (`#f40001`, `#c50000`), section Layanan memakai shade wine `#5d0d14`, heading Plus Jakarta Sans semibold, navbar pill mengambang yang mengecil saat scroll, ombak SVG tiga lapis yang bergerak mengikuti scroll, garis tarik merah di tepi kanan, hero editorial dengan tiga lingkaran foto dan ghost `117°`. Detail di `docs/DESIGN.md`.
+
+## Menjalankan
+
+Butuh Node.js 20.19+ (disarankan Node 22 LTS).
+
+```bash
+npm install
+npm run dev       # http://localhost:5173
+npm run build     # type-check + build produksi ke dist/
+npm run preview   # cek hasil build
+```
+
+Script lain:
+
+| Script | Fungsi |
+| --- | --- |
+| `npm run og` | Render ulang `public/og-image.jpg` dengan playwright-core. Butuh dev server di port 5173. |
+| `npm run qa` | Cek otomatis dengan Playwright: section, anchor, gambar, header scroll, select WhatsApp, overflow, target sentuh. Butuh dev server. |
+
+`npm run qa` memakai Google Chrome lokal di `C:/Program Files/Google/Chrome/Application/chrome.exe`. Ubah lewat `CHROME_PATH` atau `BASE_URL`.
+
+## Struktur
+
+```text
+index.html                meta, OG, JSON-LD
+public/
+  images/                 hero.webp, closing-1.webp, closing-3.webp, overview.webp, service-repair.webp, service-docking.webp (dari syukurbersaudara.id, lihat CREDITS.md)
+  favicon.png, apple-touch-icon.png, icon-512.png, og-image.jpg
+scripts/
+  build-og.mjs            generator OG image 1200x630
+  qa.mjs                  pemeriksaan kualitas berbasis Playwright
+src/
+  data/content.ts         semua teks storytelling, ringkasan armada, kontak, template WhatsApp
+  lib/whatsapp.ts         perakit tautan wa.me
+  components/             Navbar, Footer, WaButton, Wave, TowlineOverlay
+  sections/               Hero, About, Kapabilitas, Layanan, Grup, Kontak
+  index.css               token Tailwind v4, font, kelas display, duo, wave, gerak scroll
+docs/
+```
+
+## Section dan anchor
+
+| Anchor | Section |
+| --- | --- |
+| `#top` | Hero: Menghela dari Mahakam |
+| `#tentang` | Tentang: siapa TSL dan cara TSL memandang pekerjaannya |
+| `#kapabilitas` | Kapabilitas: ringkasan satu set tugboat dan tongkang |
+| `#layanan` | Layanan: Time Charter dan Freight Charter |
+| `#grup` | Grup: Bunga Teratai Group dan PT Syukur Bersaudara |
+| `#kontak` | Kontak: pemilih kebutuhan dan WhatsApp |
+
+## Mengubah konten
+
+Semua konten ada di `src/data/content.ts`: identitas, kontak, template WhatsApp, ringkasan armada, layanan, grup. Bagian Kontak memakai satu `select` (`#kebutuhan`) berisi lima pilihan kebutuhan; pilihan itu hanya mengganti deskripsi, label CTA, dan isi pesan WhatsApp di browser. Tidak ada data yang dikirim ke server.
+
+Situs publik tidak menampilkan nama kapal atau spesifikasi per kapal. Data per kapal resmi tetap di `docs/FLEET.md` untuk internal.
+
+## Yang masih kosong sebelum live
+
+- Domain, email, jam kerja
+- Logo resmi TSL (sementara wordmark teks `TSL`)
+- Foto asli TB Syukur 72 dan BG Syukur 79 (sementara memakai dokumentasi PT Syukur Bersaudara dari `syukurbersaudara.id` dengan caption "Ilustrasi suasana" dan kredit di `CREDITS.md`)
+- Konfirmasi layanan Time Charter dan Freight Charter, rute, sertifikasi
+- Bollard pull dan DWT resmi, kelas, draft
+- Tahun berdiri TSL dan narasi grup yang boleh dipublikasikan
+
+Sudah terisi: WhatsApp `6281258070694`, alamat, data resmi Kemenhub, dan estimasi bertanda `±`.
+
+## Dokumen
+
+| File | Isi |
+| --- | --- |
+| `AGENTS.md` | Aturan kerja agent |
+| `docs/PRD.md` | Tujuan, audiens, section, konten |
+| `docs/DESIGN.md` | Arah visual Arus, token, tipografi, gerak, performa |
+| `docs/FLEET.md` | Data armada resmi dan estimasi (internal) |
+| `docs/PLAN.md` | Fase build dan catatan QA |
+| `CREDITS.md` | Kredit foto, font, ikon, sumber data |

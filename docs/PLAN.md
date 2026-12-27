@@ -1,0 +1,105 @@
+# PLAN.md: Rencana Build Situs TSL
+
+Versi: 2.1
+Acuan: `docs/PRD.md`, `docs/DESIGN.md`, `docs/FLEET.md`
+Stack: Vite + React + TypeScript + Tailwind CSS v4 (sama dengan `compro-sb`)
+
+## Prinsip kerja
+
+- Tidak ada data karangan. Placeholder harus terlihat sebagai placeholder.
+- Tanpa backend, tanpa form, tanpa input pengunjung.
+- Ringan sejak awal: tidak menambah dependency tanpa alasan tertulis.
+- Setiap fase berakhir dengan build yang lolos dan QA.
+
+## Fase 0: Dokumentasi (selesai)
+
+- [x] Riset pasar dan referensi desain
+- [x] Konfirmasi grup dan aksen merah `#F40001`
+- [x] Konfirmasi armada TSL: TB Syukur 72 + BG Syukur 79
+- [x] Data resmi Ditkapel Kemenhub
+- [x] Dokumen disesuaikan ke stack Vite + React + Tailwind v4
+
+## Fase 1: Scaffold (selesai)
+
+- [x] `package.json`, `vite.config.ts`, `tsconfig.json`, `index.html`, `.gitignore`
+- [x] `src/index.css`: import fontsource, Tailwind v4, token `@theme`, base dan komponen
+- [x] `src/data/content.ts` dengan data resmi, estimasi bertanda, template WhatsApp
+- [x] `src/lib/whatsapp.ts`
+- [x] `src/App.tsx`, `src/main.tsx`
+- [x] Aset placeholder: favicon teks, ikon, OG image
+
+## Fase 2: Kerangka dan navigasi (selesai)
+
+- [x] Navbar dengan menu mobile, Escape, fokus kembali, nav aktif, CTA WhatsApp
+- [x] Skip link
+- [x] Komponen `Navbar`, `Footer`, `WaButton`
+- [x] Structured data dan meta di `index.html`
+
+## Fase 3: Section isi (selesai)
+
+- [x] Hero
+- [x] Tentang (cerita TSL dan kartu TSL sekilas)
+- [x] Kapabilitas (ringkasan set tanpa daftar per kapal, estimasi bertanda)
+- [x] Layanan (Time Charter, Freight Charter)
+- [x] Grup (Bunga Teratai Group, PT Syukur Bersaudara)
+- [x] Kontak (select kebutuhan yang mengubah CTA dan pesan WhatsApp, alamat, nomor telepon)
+- [x] Footer
+
+## Fase 4: QA dan performa
+
+- [x] `npm run build` lolos
+- [x] `npm run qa` lolos di dev dan preview
+- [ ] Lighthouse mobile dijalankan dan dicatat (belum diukur; Lighthouse CLI tidak terpasang)
+- [x] Form/input/textarea = 0, select kebutuhan = 1, CTA dinamis terverifikasi QA
+- [x] Delivery Gate antislop lolos
+- [ ] Deploy static ke hosting pilihan klien
+
+Catatan QA 27 Desember 2026:
+
+- Satu `h1`, section `top, tentang, kapabilitas, layanan, grup, kontak` semua ada.
+- Navbar pill mengecil saat scroll: 1240x68 ke 980x56 setelah scroll, `rounded-full`, transisi 300ms.
+- 0 form/input/textarea. 1 select di Kontak (`#kebutuhan`, 5 opsi) dengan label terlihat. QA membuktikan pilihan mengganti label CTA dan isi tautan `wa.me`.
+- 6 file foto dipakai di `public/images/`: `hero.webp` (1152x864, 179 KB), `closing-1.webp` (1200x675, 75 KB), `closing-3.webp` (1200x900, 101 KB), `overview.webp` (1600x900, 166 KB), `service-repair.webp` (1280x720, 90 KB), `service-docking.webp` (1400x788, 193 KB). Semua dari `syukurbersaudara.id`, dengan alt, caption "Ilustrasi suasana", dan kredit "Foto: PT Syukur Bersaudara". Tidak ada eyebrow, angka section, gradient text, atau watermark.
+- Hero split terang: teks dua warna di kiri, foto di kanan sampai tepi viewport dengan arc lingkaran merah di belakangnya, tinggi minimal 680px desktop.
+- Kartu foto section Grup dengan bar caption merah `brand-strong`.
+- Tidak ada daftar per kapal di UI. Section Kapabilitas hanya memuat ringkasan set: 1 tugboat dan 1 tongkang, 2 x 829 HP, 300 ft, `±7.500 MT*`.
+- Nomor WhatsApp terpasang: `6281258070694`. 7 tautan `wa.me` aktif dengan pesan terisi, termasuk nomor yang tampil di bagian Kontak. Placeholder WhatsApp 0.
+- Email tidak ditampilkan karena belum ada. Placeholder "Email belum diisi" dihapus.
+- Tidak ada overflow horizontal di 360, 390, 768, 1024, 1440.
+- Build setelah storytelling dan navbar pill: JS 78,2 KB gzip, CSS 12,1 KB gzip. Font latin: Plus Jakarta Sans 27,34 KB, JetBrains Mono 40,40 KB. Foto hero WebP 1200x1600, 195 KB; foto grup 900x1599, 181 KB.
+- Seluruh section diceritakan ulang: Tentang, Kapabilitas, Layanan, Grup, Kontak. Tidak ada daftar per kapal di UI. Navbar pill mengecil saat scroll. OG image baru.
+- Desain final (Arus) satu halaman di `/`: Opsi 1 dihapus, Opsi 2 diangkat jadi satu-satunya desain. Palet Ghost white `#f8f8ff`, mist `#eeeef8`, blush `#fff1f1`, merah `syukurbersaudara.id` `#f40001`, `#c50000`, `#9c0000`. Tanpa section gelap.
+- Hero editorial: tiga lingkaran foto bertumpuk (natural + dua duotone merah), ghost `117°`, badge bundar, caption data. Tanpa huruf pojok. Foto arch di About dan Kapabilitas. Orbit grup dengan lingkaran foto duotone.
+- Semua foto diganti ke dokumentasi PT Syukur Bersaudara dari `syukurbersaudara.id`: hero.webp, closing-1.webp, closing-3.webp, overview.webp, service-repair.webp, service-docking.webp. File lama Pexels dihapus. Caption "Ilustrasi suasana" dan kredit "Foto: PT Syukur Bersaudara" dipakai di hero, About, Kapabilitas, dan OG image. OG image di-render ulang.
+- Navbar pill mengambang `rounded-full bg-paper`: maks 1280px tinggi 72px saat di atas, mengecil ke maks 1180px tinggi 64px setelah scroll 32px dengan shadow menguat, transisi 300ms ease-out. Mobile menu panel bulat di bawah pill, sama seperti navbar PT Bunga Teratai.
+- Layanan memakai shade wine `#5d0d14` ke `#38070c`, beda dari merah footer.
+- Ombak SVG tiga lapis dengan enam bentuk berbeda, bergerak mengikuti scroll. Garis tarik merah muda di tepi kanan. Semua gerak scroll-linked dan mati di reduced motion.
+- QA PASS: 6 section, 0 form/input, 1 select, 7 tautan WA, 7 gambar dengan alt, tanpa overflow 360 sampai 1440, target sentuh minimal 44px, pill navbar mengecil saat scroll.
+- LCP, INP, CLS belum diukur.
+
+## Hal yang dibutuhkan dari klien
+
+Prioritas tinggi:
+
+- Email, domain, jam kerja (nomor WhatsApp sudah ada)
+- Logo TSL
+- Foto asli TB Syukur 72 dan BG Syukur 79 (opsional, menggantikan dokumentasi PT Syukur Bersaudara beserta caption dan kreditnya)
+- Konfirmasi layanan Time Charter dan Freight Charter
+- Ship particular resmi dan sertifikat bollard pull
+
+Prioritas sedang:
+
+- Rute dan wilayah operasi
+- Sertifikasi dan kelas kapal
+- Tahun berdiri TSL dan narasi grup yang boleh dipublikasikan
+- Status ketersediaan armada
+- Jam kerja
+
+## Di luar lingkup
+
+- Backend, database, form, admin, CMS
+- Booking dan pembayaran
+- Tracking AIS
+- Blog dan versi Inggris
+- Multi-halaman
+- 3D atau WebGL

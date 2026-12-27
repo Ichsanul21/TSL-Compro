@@ -1,0 +1,323 @@
+@import "@fontsource-variable/plus-jakarta-sans";
+@import "@fontsource-variable/jetbrains-mono";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-paper: #f8f8ff;
+  --color-mist: #eeeef8;
+  --color-blush: #fff1f1;
+  --color-blush-deep: #ffe4e2;
+  --color-ink: #0f172a;
+  --color-ink-soft: #334155;
+  --color-brand: #f40001;
+  --color-brand-strong: #c50000;
+  --color-brand-dark: #9c0000;
+  --color-brand-soft: #ff8a80;
+  --color-brand-soft-2: #ffc9c4;
+  --color-brand-tint: #fff1f1;
+  --color-steel: #475569;
+  --color-steel-light: #64748b;
+  --color-line: #e3e3f0;
+
+  --shadow-soft: 0 18px 44px -22px rgba(20, 20, 20, 0.22);
+  --shadow-strong: 0 22px 50px -24px rgba(20, 20, 20, 0.3);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: var(--color-brand);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brand-strong);
+    outline-offset: 3px;
+  }
+
+  .tone-dark :focus-visible,
+  .tone-red :focus-visible {
+    outline-color: #ffffff;
+  }
+
+  a,
+  button,
+  select {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  a[href],
+  button:not(:disabled),
+  summary,
+  select,
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  select:disabled {
+    cursor: not-allowed;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-12;
+  }
+
+  .skip-link {
+    @apply sr-only;
+  }
+
+  .skip-link:focus {
+    @apply not-sr-only fixed top-4 left-4 z-[80] rounded-full bg-white px-4 py-3 text-sm font-semibold text-brand-strong;
+  }
+
+  .nav-link {
+    @apply inline-flex min-h-11 items-center rounded-full px-3.5 text-sm font-medium text-ink transition-colors duration-200 hover:bg-brand-soft-2;
+  }
+
+  /* Heading: Plus Jakarta Sans semibold, tight tracking, sentence case. */
+  .display {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    letter-spacing: -0.045em;
+    line-height: 0.98;
+  }
+
+  /* Red duotone photo: container bg is the red, image multiplies over it. */
+  .duo img {
+    filter: grayscale(1) contrast(1.12) brightness(1.05);
+    mix-blend-mode: multiply;
+  }
+
+  .towline-draw {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+  }
+
+  @supports (animation-timeline: scroll()) {
+    .towline-draw {
+      animation: towline-draw linear both;
+      animation-timeline: scroll(root);
+    }
+  }
+
+  @keyframes towline-draw {
+    from {
+      stroke-dashoffset: 1;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+
+  .wave-divider {
+    @apply pointer-events-none absolute inset-x-0 bottom-0 z-[1] block w-full leading-none;
+  }
+
+  .wave-divider svg {
+    @apply block h-[68px] w-full sm:h-[104px] lg:h-[136px];
+  }
+
+  .wave-layer {
+    will-change: transform;
+  }
+
+  @supports (animation-timeline: view()) {
+    .wave-layer--1 {
+      animation: wave-sway-1 linear both;
+      animation-timeline: view();
+    }
+
+    .wave-layer--2 {
+      animation: wave-sway-2 linear both;
+      animation-timeline: view();
+    }
+
+    .wave-layer--3 {
+      animation: wave-sway-3 linear both;
+      animation-timeline: view();
+    }
+
+    .drift-a {
+      animation: drift-a linear both;
+      animation-timeline: view();
+    }
+
+    .drift-b {
+      animation: drift-b linear both;
+      animation-timeline: view();
+    }
+
+    .drift-c {
+      animation: drift-c linear both;
+      animation-timeline: view();
+    }
+
+    .ghost-shift {
+      animation: ghost-shift linear both;
+      animation-timeline: view();
+    }
+
+    .orbit-drift {
+      animation: orbit-drift linear both;
+      animation-timeline: view();
+      transform-origin: 50% 50%;
+    }
+
+    .badge-ring {
+      animation: badge-ring linear both;
+      animation-timeline: view();
+    }
+
+    .hero-photo {
+      animation: hero-photo linear both;
+      animation-timeline: view();
+    }
+  }
+
+  @keyframes wave-sway-1 {
+    from {
+      transform: translateX(-44px);
+    }
+    to {
+      transform: translateX(44px);
+    }
+  }
+
+  @keyframes wave-sway-2 {
+    from {
+      transform: translateX(36px);
+    }
+    to {
+      transform: translateX(-40px);
+    }
+  }
+
+  @keyframes wave-sway-3 {
+    from {
+      transform: translateX(-22px);
+    }
+    to {
+      transform: translateX(26px);
+    }
+  }
+
+  @keyframes drift-a {
+    from {
+      transform: translateY(28px);
+    }
+    to {
+      transform: translateY(-24px);
+    }
+  }
+
+  @keyframes drift-b {
+    from {
+      transform: translateY(-20px);
+    }
+    to {
+      transform: translateY(26px);
+    }
+  }
+
+  @keyframes drift-c {
+    from {
+      transform: translateY(18px);
+    }
+    to {
+      transform: translateY(-20px);
+    }
+  }
+
+  @keyframes ghost-shift {
+    from {
+      transform: translateX(-28px);
+    }
+    to {
+      transform: translateX(34px);
+    }
+  }
+
+  @keyframes orbit-drift {
+    from {
+      transform: rotate(-8deg) scale(0.94);
+    }
+    to {
+      transform: rotate(5deg) scale(1.03);
+    }
+  }
+
+  @keyframes badge-ring {
+    from {
+      transform: rotate(-55deg);
+    }
+    to {
+      transform: rotate(55deg);
+    }
+  }
+
+  @keyframes hero-photo {
+    from {
+      transform: scale(1.08);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .towline-draw,
+  .wave-layer,
+  .drift-a,
+  .drift-b,
+  .drift-c,
+  .ghost-shift,
+  .orbit-drift,
+  .badge-ring,
+  .hero-photo {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  .towline-draw {
+    stroke-dashoffset: 0 !important;
+  }
+}
