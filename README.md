@@ -49,7 +49,7 @@ docs/
 
 | Anchor | Section |
 | --- | --- |
-| `#top` | Hero: Menghela dari Mahakam |
+| `#top` | Hero: Menuntun dari Mahakam |
 | `#tentang` | Tentang: siapa TSL dan cara TSL memandang pekerjaannya |
 | `#kapabilitas` | Kapabilitas: ringkasan satu set tugboat dan tongkang |
 | `#layanan` | Layanan: Time Charter dan Freight Charter |

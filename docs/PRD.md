@@ -68,7 +68,7 @@ Satu halaman di `/`. Navigasi anchor.
 ### 7.2 Hero
 
 - Latar Ghost white `#f8f8ff`. Gaya poster editorial dengan kolase tiga lingkaran foto.
-- Kiri: headline "Menghela dari" ink + "Mahakam." merah, subcopy storytelling, pill CTA "Ceritakan muatan Anda" dan "Ikuti alurnya", catatan.
+- Kiri: headline "Menuntun dari" ink + "Mahakam." merah, subcopy storytelling, pill CTA "Ceritakan muatan Anda" dan "Ikuti alurnya", catatan.
 - Kanan: lingkaran besar foto natural, lingkaran sedang duotone merah, lingkaran kecil duotone merah tua, badge bundar "1 set" bergaris putus, ghost `117°`, garis vertikal tipis, caption data (koordinat, armada 1 set, 2 × 829 HP, 300 ft, ±7.500 MT*), kredit foto. Tanpa huruf pojok.
 - Mobile: teks, fakta 2x2, kolase, kredit.
 - Ombak tiga lapis di bawah. Gerak scroll: lingkaran drift beda kecepatan, ghost geser, badge berputar, foto zoom.
@@ -95,7 +95,7 @@ Satu halaman di `/`. Navigasi anchor.
 
 ### 7.6 Grup
 
-- Latar Ghost white. Judul "Yang menghela. Yang menjaga." dengan aksen merah.
+- Latar Ghost white. Judul "Yang menuntun. Yang menjaga." dengan aksen merah.
 - Paragraf Bunga Teratai Group dan PT Syukur Bersaudara. Tautan pill "Lihat PT Syukur Bersaudara".
 - Orbit elips merah dengan lingkaran tengah foto duotone merah, pil "TSL · Samarinda", label induk dan galangan. Ombak ke blush.
 

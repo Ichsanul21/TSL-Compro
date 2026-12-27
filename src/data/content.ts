@@ -20,9 +20,9 @@ export const navigation = [
 ] as const
 
 export const hero = {
-  titleLead: 'Menghela dari',
+  titleLead: 'Menuntun dari',
   titleAccent: 'Mahakam.',
-  subtitle: 'Satu tugboat menarik. Satu tongkang membawa. Ada muatan yang harus tiba di antara keduanya.',
+  subtitle: 'Satu tugboat menuntun. Satu tongkang membawa. Ada muatan yang harus tiba di antara keduanya.',
   ctaPrimary: 'Ceritakan muatan Anda',
   ctaSecondary: 'Ikuti alurnya',
   ctaSecondaryHref: '#tentang',
@@ -113,11 +113,11 @@ export const services = {
 } as const
 
 export const group = {
-  titleLead: 'Yang menghela.',
+  titleLead: 'Yang menuntun.',
   titleAccent: 'Yang menjaga.',
   paragraphs: [
     'TSL adalah bagian dari Bunga Teratai Group. Grup yang sama menaungi PT Syukur Bersaudara. Galangan ini membangun, memperbaiki, dan merawat kapal di Samarinda sejak 2002.',
-    'Satu pihak menarik ke laut. Satu pihak menjaga kapal tetap layak berlayar. Armada TSL tumbuh di antara keduanya.',
+    'Satu pihak menuntun ke laut. Satu pihak menjaga kapal tetap layak berlayar. Armada TSL tumbuh di antara keduanya.',
   ],
   profile: [
     { label: 'Induk perusahaan', value: 'Bunga Teratai Group' },

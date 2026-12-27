@@ -31,7 +31,7 @@ export function Hero() {
         <div className="flex flex-col lg:col-span-5 lg:pl-6 xl:pl-10">
           <h1
             id="hero-title"
-            aria-label="Menghela dari Mahakam."
+            aria-label="Menuntun dari Mahakam."
             className="display max-w-[12ch] text-[clamp(2.9rem,5vw,4.5rem)] text-ink"
           >
             {hero.titleLead}{' '}

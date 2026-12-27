@@ -67,7 +67,7 @@ Kontras: ink di paper sangat tinggi; steel di paper lolos; `brand-strong` di pap
 ## Section
 
 1. Header: floating pill `rounded-full bg-paper` selebar maks 1280px, tinggi 72px, shadow lembut. Setelah scroll 32px pill mengecil ke maks 1180px dan tinggi 64px, shadow menguat, transisi 300ms ease-out. Link nav hover pill `brand-soft-2`. Mobile menu adalah panel bulat di bawah pill, bukan overlay penuh, tutup lewat Escape atau pilih link. `data-navbar` menandai pill.
-2. Hero: grid 12. Kiri: headline "Menghela dari / Mahakam." ink + merah, subcopy, dua pill CTA, catatan. Kanan: kolase lingkaran, ghost 117°, garis vertikal, badge, caption data. Tanpa huruf pojok. Mobile: teks, fakta 2x2, lalu kolase, lalu kredit.
+2. Hero: grid 12. Kiri: headline "Menuntun dari / Mahakam." ink + merah, subcopy, dua pill CTA, catatan. Kanan: kolase lingkaran, ghost 117°, garis vertikal, badge, caption data. Tanpa huruf pojok. Mobile: teks, fakta 2x2, lalu kolase, lalu kredit.
 3. Tentang: Ghost white. Lead besar, paragraf pendukung, foto arch natural + lingkaran duotone merah, caption koordinat, empat fakta perusahaan bergaris atas. Ombak ke mist.
 4. Kapabilitas: mist. Judul, foto arch, diagram TUGBOAT dan TONGKANG dengan kurva merah dan pil "1 SET", ghost `1:1`, caption. Tanpa nama atau rincian per kapal. Ombak ke merah.
 5. Layanan: gradient wine `#5d0d14` ke `#38070c`, ghost `charter`, dua bab bergantian kiri-kanan, pill CTA putih/outline. Ombak ke Ghost white.

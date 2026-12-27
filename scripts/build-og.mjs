@@ -50,8 +50,8 @@ h1 i{font-style:normal;color:#c50000}
 <div class="line"></div>
 <div class="left">
   <div class="brand"><b>TSL.</b><span>PT Teratai Sejahtera Line · Samarinda</span></div>
-  <h1>Menghela dari<br><i>Mahakam.</i></h1>
-  <p class="sub">Satu tugboat menarik. Satu tongkang membawa. Ada muatan yang harus tiba di antara keduanya.</p>
+  <h1>Menuntun dari<br><i>Mahakam.</i></h1>
+  <p class="sub">Satu tugboat menuntun. Satu tongkang membawa. Ada muatan yang harus tiba di antara keduanya.</p>
   <div class="bottom"><b>1 set · 2 × 829 HP · 300 ft · ±7.500 MT*</b><span>Tugboat + tongkang · kapasitas angkut</span><em>Ilustrasi suasana · Foto: PT Syukur Bersaudara</em></div>
 </div>
 <div class="circ a"><img src="${BASE}/images/hero.webp" alt=""></div>
