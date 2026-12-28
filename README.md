@@ -24,7 +24,7 @@ Script lain:
 | `npm run dev:server` | Hanya API Express di `http://127.0.0.1:3001` dengan tsx watch. |
 | `npm run build` | Type-check, build Vite ke `dist/`, build server ke `server-dist/`. |
 | `npm run start` | Jalankan server production: menyajikan `dist/` dan `/api` sekaligus. |
-| `npm run og` | Render ulang `public/og-image.jpg` dengan playwright-core. Butuh dev server di port 5173. |
+| `npm run og` | Render ulang `public/og-image-tsl.jpg` dengan playwright-core. Butuh dev server di port 5173. |
 | `npm run qa` | Cek otomatis Playwright: section, anchor, modal Karir, API lowongan, admin, overflow, target sentuh. Butuh API dan Vite berjalan. |
 | `npm run seed` | Isi 5 lowongan contoh realistis ke database untuk development/testing. Idempotent berdasarkan slug. Jangan jalankan di production tanpa persetujuan. |
 
@@ -70,7 +70,7 @@ package.json, vite.config.ts, tsconfig.json, tsconfig.server.json
 public/
   logo-tsl.png, logo-tsl-mark.png
   images/                 hero-syukur-72.webp (Company Profile TSL), closing-1.webp, closing-3.webp, overview.webp, service-repair.webp, service-docking.webp (dari syukurbersaudara.id, lihat CREDITS.md)
-  favicon.png, apple-touch-icon.png, icon-512.png, og-image.jpg
+  favicon.png, apple-touch-icon.png, icon-512.png, og-image-tsl.jpg
 scripts/
   build-og.mjs            generator OG image 1200x630
   dev.mjs                 menjalankan Vite dan API bersamaan

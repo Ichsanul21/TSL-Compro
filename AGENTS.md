@@ -51,7 +51,7 @@ Perintah: `npm run dev`, `npm run dev:web`, `npm run dev:server`, `npm run build
 index.html, .env.example
 package.json, vite.config.ts, tsconfig.json, tsconfig.server.json
 public/
-  logo-tsl.png, logo-tsl-mark.png, favicon.png, apple-touch-icon.png, icon-512.png, og-image.jpg, images/
+  logo-tsl.png, logo-tsl-mark.png, favicon.png, apple-touch-icon.png, icon-512.png, og-image-tsl.jpg, images/
 scripts/
   build-og.mjs, deploy-vps.sh, dev.mjs, qa.mjs
 server/
