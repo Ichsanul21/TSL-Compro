@@ -42,12 +42,12 @@ export const about = {
   titleLead: 'Pelayaran Tugboat dan Tongkang',
   titleAccent: 'di Tepi Mahakam.',
   paragraphs: [
-    'PT Teratai Sejahtera Line adalah perusahaan pelayaran di Samarinda, Kalimantan Timur. Didirikan pada 10 November 2023 oleh pemilik yang berpengalaman di bidang pelayaran.',
+    'PT Teratai Sejahtera Line adalah perusahaan pelayaran di Samarinda, Kalimantan Timur. Didirikan pada 2023 oleh pemilik yang berpengalaman di bidang pelayaran.',
     'Kami mengoperasikan tugboat dan ponton untuk pengangkutan batu bara dari Sungai Mahakam. Armada ini didukung galangan kapal afiliasi PT Syukur Bersaudara yang telah beroperasi sejak 2002.',
   ],
   facts: [
     { label: 'Bidang', value: 'Pelayaran tugboat dan tongkang' },
-    { label: 'Berdiri', value: '10 November 2023' },
+    { label: 'Berdiri', value: '2023' },
     { label: 'Basis', value: 'Samarinda, Kalimantan Timur' },
   ],
   ctaLabel: 'Lihat kapabilitas kami',
