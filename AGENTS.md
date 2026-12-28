@@ -33,7 +33,7 @@ Perintah: `npm run dev`, `npm run dev:web`, `npm run dev:server`, `npm run build
 ## Aturan backend, data, dan form
 
 - Backend berjalan di Express (`server/`) dan menyajikan API `/api` serta `dist/` di production.
-- Database default SQLite di `data/tsl.sqlite`. Driver MySQL tersedia lewat `DB_CLIENT=mysql` dan env `MYSQL_*`. Jangan hardcode query khusus satu dialek di komponen frontend.
+- Database development lokal memakai SQLite `data/tsl.sqlite` lewat `node:sqlite` bawaan Node. Production/VPS wajib MySQL dengan `NODE_ENV=production`, `DB_CLIENT=mysql`, dan env `MYSQL_*`; server menolak SQLite di production. Jangan hardcode query khusus satu dialek di komponen frontend.
 - Halaman publik tetap tanpa form lamaran. Pengunjung hanya membaca lowongan, lalu melamar lewat tautan WhatsApp atau email berisi pesan terisi. Tidak ada upload CV dan tidak ada data pelamar yang disimpan.
 - Satu-satunya kontrol pilihan di halaman publik tetap `<select id="kebutuhan">` di Kontak. Lowongan diambil dari `GET /api/jobs`.
 - Form, input, dan textarea hanya boleh ada di halaman admin `/admin` untuk mengelola lowongan. Halaman admin wajib dilindungi login env `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `SESSION_SECRET`.

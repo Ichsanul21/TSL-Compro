@@ -2,7 +2,7 @@
 
 Landing page dan company profile PT Teratai Sejahtera Line (TSL), perusahaan pelayaran tugboat dan ponton di Samarinda. Berdiri 2023, berafiliasi dengan PT Bunga Teratai, PT Syukur Bersaudara, dan PT Tata Armada.
 
-Stack: Vite + React + TypeScript + Tailwind CSS v4 untuk halaman publik dan admin. Backend Node + Express + TypeScript, database SQLite memakai `node:sqlite` bawaan Node (tanpa kompilasi native) dengan adapter MySQL (`mysql2`). Halaman publik tetap tanpa form lamaran. Lamaran lowongan dikirim lewat tautan WhatsApp atau email dengan pesan terisi, tanpa upload CV dan tanpa penyimpanan data pelamar.
+Stack: Vite + React + TypeScript + Tailwind CSS v4 untuk halaman publik dan admin. Backend Node + Express + TypeScript. Database production/VPS memakai MySQL (`mysql2`, murni JavaScript). SQLite (`node:sqlite` bawaan Node) hanya untuk development lokal. Halaman publik tetap tanpa form lamaran. Lamaran lowongan dikirim lewat tautan WhatsApp atau email dengan pesan terisi, tanpa upload CV dan tanpa penyimpanan data pelamar.
 
 Arah visual: Arus. Palet mengikuti logo resmi PT TSL: Ghost white `#f8f8ff`, biru `#1f4e9c`, cyan `#00a3e0`, deep blue `#1c4f93` sampai `#0a2145` untuk section Layanan, heading Plus Jakarta Sans semibold, logo resmi di navbar dan footer, navbar pill mengambang yang mengecil saat scroll, ombak SVG tiga lapis yang bergerak mengikuti scroll, garis tarik cyan di tepi kanan, hero editorial dengan tiga lingkaran foto dan ghost `117°`. Detail di `docs/DESIGN.md`.
 
@@ -11,7 +11,7 @@ Arah visual: Arus. Palet mengikuti logo resmi PT TSL: Ghost white `#f8f8ff`, bir
 Butuh Node.js 22.13+ (disarankan Node 22 LTS atau Node 24).
 
 ```bash
-cp .env.example .env    # isi ADMIN_EMAIL, ADMIN_PASSWORD, SESSION_SECRET
+cp .env.example .env    # untuk lokal, ubah DB_CLIENT=sqlite dan hapus/isi variabel MySQL
 npm install
 npm run dev             # Vite di :5173 + API di :3001
 ```
@@ -37,24 +37,28 @@ Script lain:
 - Admin dapat menambah, mengedit, publish/unpublish, dan menghapus lowongan. Form tambah/edit muncul sebagai popup scrollable di atas daftar lowongan.
 - `npm run seed` mengisi lima lowongan contoh: Nakhoda Tugboat, Kepala Kamar Mesin, Kru Tugboat, Staf Operasional Pelayaran, dan Staf Administrasi.
 - Lowongan published tampil di section `#karir`. Popup daftar lowongan bisa di-scroll, lalu tombol Detail membuka detail lowongan dan tombol lamar via WhatsApp atau email.
-- Database default: `data/tsl.sqlite`. File ini masuk `.gitignore`.
+- Database development lokal: SQLite `data/tsl.sqlite` (`node:sqlite`). Production/VPS: MySQL. File SQLite masuk `.gitignore`.
 
-## Pindah ke MySQL di VPS
+## Deploy VPS dengan MySQL
 
-1. Buat database MySQL `tsl` dengan charset `utf8mb4`.
-2. Ubah `.env`:
+VPS wajib memakai MySQL. Production menolak start bila `NODE_ENV=production` dan `DB_CLIENT` bukan `mysql`.
 
-```env
-DB_CLIENT=mysql
-MYSQL_HOST=127.0.0.1
-MYSQL_PORT=3306
-MYSQL_USER=tsl
-MYSQL_PASSWORD=ganti-password
-MYSQL_DATABASE=tsl
+1. Buat database MySQL dengan charset `utf8mb4`:
+
+```sql
+CREATE DATABASE tsl CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE USER 'tsl'@'127.0.0.1' IDENTIFIED BY 'ganti-password';
+GRANT ALL PRIVILEGES ON tsl.* TO 'tsl'@'127.0.0.1';
+FLUSH PRIVILEGES;
 ```
 
-3. Jalankan server. Tabel `jobs` dibuat otomatis dengan DDL MySQL yang sesuai. Driver dan query memakai antarmuka yang sama, jadi tidak perlu mengubah kode frontend atau API.
-4. Saat production, set `NODE_ENV=production`, `PORT`, dan arahkan reverse proxy Nginx/Caddy ke port aplikasi. Cookie admin menjadi Secure sehingga situs wajib diakses lewat HTTPS.
+2. Salin `.env.example` ke `.env` di VPS. Isi `NODE_ENV=production`, `DB_CLIENT=mysql`, `MYSQL_HOST`, `MYSQL_PORT`, `MYSQL_USER`, `MYSQL_PASSWORD`, `MYSQL_DATABASE`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, dan `SESSION_SECRET`.
+3. Jalankan `npm install`, `npm run build`, lalu `npm run start`. Tabel `jobs` dibuat otomatis dengan DDL MySQL saat server start.
+4. Jalankan `npm run seed` hanya bila ingin mengisi lowongan contoh. Untuk production, lowongan asli dibuat lewat `/admin`.
+5. Arahkan reverse proxy Nginx/Caddy ke port aplikasi. Situs wajib HTTPS karena cookie admin akan Secure saat `NODE_ENV=production`.
+6. SQLite tidak dipakai di VPS. File `node_modules` VPS tidak memerlukan `make`, `g++`, atau node-gyp.
+
+Kalau ingin pindah dari SQLite lokal ke MySQL di komputer yang sama, cukup ubah `.env` ke `DB_CLIENT=mysql` beserta variabel `MYSQL_*`, lalu jalankan ulang server. Struktur query dan API tidak berubah.
 
 ## Struktur
 

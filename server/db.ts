@@ -115,7 +115,13 @@ async function createMysqlClient(): Promise<DbClient> {
 }
 
 export async function openDatabase(): Promise<DbClient> {
-  const clientName = (process.env.DB_CLIENT || 'sqlite').toLowerCase()
+  const isProduction = process.env.NODE_ENV === 'production'
+  const clientName = (process.env.DB_CLIENT || (isProduction ? 'mysql' : 'sqlite')).toLowerCase()
+
+  if (isProduction && clientName !== 'mysql') {
+    throw new Error('Production wajib memakai MySQL. Set DB_CLIENT=mysql dan lengkapi variabel MYSQL_* di .env.')
+  }
+
   if (clientName === 'mysql') {
     const client = await createMysqlClient()
     await client.exec(mysqlSchema)
