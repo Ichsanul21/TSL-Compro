@@ -1,7 +1,7 @@
-import Database from 'better-sqlite3'
 import mysql from 'mysql2/promise'
 import { mkdirSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
+import { DatabaseSync } from 'node:sqlite'
 
 export type SqlValue = string | number | null
 
@@ -56,8 +56,8 @@ CREATE TABLE IF NOT EXISTS jobs (
 async function createSqliteClient(): Promise<DbClient> {
   const filePath = resolve(process.cwd(), process.env.SQLITE_PATH || 'data/tsl.sqlite')
   mkdirSync(dirname(filePath), { recursive: true })
-  const db = new Database(filePath)
-  db.pragma('journal_mode = WAL')
+  const db = new DatabaseSync(filePath, { timeout: 5000 })
+  db.exec('PRAGMA journal_mode = WAL')
 
   return {
     async all<T>(sql: string, params: SqlValue[] = []) {
@@ -68,7 +68,7 @@ async function createSqliteClient(): Promise<DbClient> {
     },
     async run(sql: string, params: SqlValue[] = []) {
       const info = db.prepare(sql).run(...params)
-      return { lastInsertId: Number(info.lastInsertRowid), changes: info.changes }
+      return { lastInsertId: Number(info.lastInsertRowid), changes: Number(info.changes) }
     },
     async exec(sql: string) {
       db.exec(sql)

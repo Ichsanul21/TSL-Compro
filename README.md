@@ -2,13 +2,13 @@
 
 Landing page dan company profile PT Teratai Sejahtera Line (TSL), perusahaan pelayaran tugboat dan ponton di Samarinda. Berdiri 2023, berafiliasi dengan PT Bunga Teratai, PT Syukur Bersaudara, dan PT Tata Armada.
 
-Stack: Vite + React + TypeScript + Tailwind CSS v4 untuk halaman publik dan admin. Backend Node + Express + TypeScript, database SQLite (`better-sqlite3`) dengan adapter MySQL (`mysql2`). Halaman publik tetap tanpa form lamaran. Lamaran lowongan dikirim lewat tautan WhatsApp atau email dengan pesan terisi, tanpa upload CV dan tanpa penyimpanan data pelamar.
+Stack: Vite + React + TypeScript + Tailwind CSS v4 untuk halaman publik dan admin. Backend Node + Express + TypeScript, database SQLite memakai `node:sqlite` bawaan Node (tanpa kompilasi native) dengan adapter MySQL (`mysql2`). Halaman publik tetap tanpa form lamaran. Lamaran lowongan dikirim lewat tautan WhatsApp atau email dengan pesan terisi, tanpa upload CV dan tanpa penyimpanan data pelamar.
 
 Arah visual: Arus. Palet mengikuti logo resmi PT TSL: Ghost white `#f8f8ff`, biru `#1f4e9c`, cyan `#00a3e0`, deep blue `#1c4f93` sampai `#0a2145` untuk section Layanan, heading Plus Jakarta Sans semibold, logo resmi di navbar dan footer, navbar pill mengambang yang mengecil saat scroll, ombak SVG tiga lapis yang bergerak mengikuti scroll, garis tarik cyan di tepi kanan, hero editorial dengan tiga lingkaran foto dan ghost `117°`. Detail di `docs/DESIGN.md`.
 
 ## Menjalankan
 
-Butuh Node.js 20.19+ (disarankan Node 22 LTS).
+Butuh Node.js 22.13+ (disarankan Node 22 LTS atau Node 24).
 
 ```bash
 cp .env.example .env    # isi ADMIN_EMAIL, ADMIN_PASSWORD, SESSION_SECRET

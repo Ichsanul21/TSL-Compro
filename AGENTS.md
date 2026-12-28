@@ -25,8 +25,8 @@ Situs ini alat kualifikasi vendor dan sumber lead WhatsApp untuk charterer. Comp
 - `lucide-react`, dipakai hemat
 - `@fontsource-variable/plus-jakarta-sans`, `@fontsource-variable/jetbrains-mono`
 - `sharp` dan `playwright-core` hanya untuk script build/QA
-- Backend: Node + Express + TypeScript, `better-sqlite3` untuk SQLite, `mysql2` untuk MySQL, `tsx` untuk dev server
-- Node >= 20.19, disarankan 22 LTS
+- Backend: Node + Express + TypeScript, `node:sqlite` bawaan Node untuk SQLite, `mysql2` untuk MySQL, `tsx` untuk dev server
+- Node >= 22.13, disarankan 22 LTS atau 24
 
 Perintah: `npm run dev`, `npm run dev:web`, `npm run dev:server`, `npm run build`, `npm run start`, `npm run og`, `npm run qa`.
 
