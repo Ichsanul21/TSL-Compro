@@ -112,7 +112,7 @@ Tanpa dukungan timeline, semua kembali ke posisi diam. `prefers-reduced-motion: 
 
 - Select `#kebutuhan` di Kontak mengubah deskripsi, label CTA, dan tautan WhatsApp tanpa request jaringan.
 - Section Karir mengambil lowongan published dari `GET /api/jobs`. Popup daftar dan detail tidak menyimpan data pelamar. Tombol lamar membuka WhatsApp resmi atau email lowongan dengan pesan terisi.
-- Halaman admin `/admin` terpisah dari halaman publik, lazy-loaded, dan memakai gaya minimal yang mengikuti token warna situs. Halaman ini memuat form login dan form lowongan.
+- Halaman admin `/admin` terpisah dari halaman publik, lazy-loaded, dan memakai gaya minimal yang mengikuti token warna situs. Halaman ini memuat form login dan daftar lowongan. Form tambah/edit lowongan muncul sebagai popup scrollable dengan focus trap, Escape, dan klik backdrop.
 - Backend Express menyajikan API dan `dist/` di production. Database default SQLite; adapter MySQL tersedia lewat env.
 
 ## Performa
@@ -121,7 +121,7 @@ Tanpa dukungan timeline, semua kembali ke posisi diam. `prefers-reduced-motion: 
 | --- | --- | --- |
 | JS publik | <= 100 KB gzip | 83,5 KB |
 | CSS | <= 30 KB gzip | 14,0 KB |
-| Chunk admin | lazy-loaded | 4,3 KB gzip |
+| Chunk admin | lazy-loaded | 5,1 KB gzip |
 | Font | 2 keluarga | Plus Jakarta Sans, JetBrains Mono |
 | Third-party | 0 | 0 |
 

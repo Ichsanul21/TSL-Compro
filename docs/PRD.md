@@ -127,6 +127,7 @@ Satu halaman di `/`. Navigasi anchor.
 
 - `/admin` terpisah dari halaman publik dan lazy-loaded.
 - Login satu akun dari env `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `SESSION_SECRET`.
+- Daftar lowongan di halaman admin; tombol Tambah lowongan dan Edit membuka form sebagai popup scrollable di atas daftar, dengan focus trap, Escape, dan klik backdrop.
 - CRUD lowongan: judul, slug, departemen, lokasi, tipe kerja, deskripsi, tanggung jawab per baris, kualifikasi per baris, batas lamaran, kanal lamaran WhatsApp/email, email lamaran, status draft/published.
 - API publik hanya mengembalikan lowongan published. Draft hanya terlihat di admin.
 - Tidak ada data pelamar yang disimpan. NPWP, akta, NIB, SIUPAL, nama kontak, dan data privat lain tidak tampil.

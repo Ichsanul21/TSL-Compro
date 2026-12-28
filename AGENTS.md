@@ -38,7 +38,7 @@ Perintah: `npm run dev`, `npm run dev:web`, `npm run dev:server`, `npm run build
 - Satu-satunya kontrol pilihan di halaman publik tetap `<select id="kebutuhan">` di Kontak. Lowongan diambil dari `GET /api/jobs`.
 - Form, input, dan textarea hanya boleh ada di halaman admin `/admin` untuk mengelola lowongan. Halaman admin wajib dilindungi login env `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `SESSION_SECRET`.
 - Jangan menampilkan data privat atau kredensial di kode. `.env` dan file SQLite tidak boleh di-commit.
-- Jangan membuat lowongan palsu atau data lowongan contoh di database production. Lowongan hanya diisi admin melalui `/admin`.
+- Seeder `npm run seed` (`server/seed.ts`) boleh dipakai untuk development/testing dan mengisi lima lowongan contoh realistis. Jangan jalankan seeder di database production tanpa persetujuan. Lowongan production hanya diisi admin melalui `/admin`.
 - API admin wajib memakai cookie HttpOnly, validasi input, query parameterized, dan rate limit login.
 - State React UI: menu mobile, pilihan kebutuhan di Kontak, modal Karir (daftar/detail), dan form admin.
 - Satu-satunya aksi keluar publik adalah tautan WhatsApp, tautan email lamaran, tautan grup, atau Google Maps.
@@ -152,7 +152,7 @@ Token di `src/index.css`:
 
 - `npm run build` lolos tanpa error dan menghasilkan `dist/index.html` serta `server-dist/index.js`.
 - `npm run qa` lolos; cek 360, 390, 768, 1024, 1440. Jalankan API server (`npm run dev:server` atau `npm run dev`) sebelum QA.
-- QA mengecek 8 section publik (`top`, `tentang`, `kapabilitas`, `layanan`, `segera-hadir`, `grup`, `karir`, `kontak`), 0 form/input di halaman publik, 1 select, 7 tautan WA, gambar dengan alt, tanpa overflow, target sentuh minimal 44px, pill navbar mengecil setelah scroll, modal Karir dapat dibuka dan di-scroll, serta API lowongan dan alur admin bila env admin tersedia.
+- QA mengecek 8 section publik (`top`, `tentang`, `kapabilitas`, `layanan`, `segera-hadir`, `grup`, `karir`, `kontak`), 0 form/input di halaman publik, 1 select, 7 tautan WA, gambar dengan alt, tanpa overflow, target sentuh minimal 44px, pill navbar mengecil setelah scroll, modal Karir dapat dibuka dan di-scroll, form admin muncul sebagai popup, serta API lowongan dan alur admin bila env admin tersedia.
 - Jalankan Lighthouse mobile bila tersedia dan laporkan angka apa adanya. Jangan klaim skor tanpa mengukur.
 - Jalankan Delivery Gate antislop dan laporkan PASS/FAIL per item.
 - Perbarui checklist di `docs/PLAN.md`.

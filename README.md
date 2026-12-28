@@ -26,6 +26,7 @@ Script lain:
 | `npm run start` | Jalankan server production: menyajikan `dist/` dan `/api` sekaligus. |
 | `npm run og` | Render ulang `public/og-image.jpg` dengan playwright-core. Butuh dev server di port 5173. |
 | `npm run qa` | Cek otomatis Playwright: section, anchor, modal Karir, API lowongan, admin, overflow, target sentuh. Butuh API dan Vite berjalan. |
+| `npm run seed` | Isi 5 lowongan contoh realistis ke database untuk development/testing. Idempotent berdasarkan slug. Jangan jalankan di production tanpa persetujuan. |
 
 `npm run qa` memakai `.env` untuk kredensial admin bila tersedia. Tanpa env admin, QA tetap mengecek halaman publik dan modal Karir. Chrome lokal default `C:/Program Files/Google/Chrome/Application/chrome.exe`, ubah lewat `CHROME_PATH` atau `BASE_URL`.
 
@@ -33,7 +34,8 @@ Script lain:
 
 - Halaman admin: `http://127.0.0.1:5173/admin` saat development, atau `https://domain-anda/admin` saat production.
 - Login memakai `ADMIN_EMAIL` dan `ADMIN_PASSWORD` dari environment. Sesi disimpan di cookie HttpOnly yang ditandatangani `SESSION_SECRET`.
-- Admin dapat menambah, mengedit, publish/unpublish, dan menghapus lowongan.
+- Admin dapat menambah, mengedit, publish/unpublish, dan menghapus lowongan. Form tambah/edit muncul sebagai popup scrollable di atas daftar lowongan.
+- `npm run seed` mengisi lima lowongan contoh: Nakhoda Tugboat, Kepala Kamar Mesin, Kru Tugboat, Staf Operasional Pelayaran, dan Staf Administrasi.
 - Lowongan published tampil di section `#karir`. Popup daftar lowongan bisa di-scroll, lalu tombol Detail membuka detail lowongan dan tombol lamar via WhatsApp atau email.
 - Database default: `data/tsl.sqlite`. File ini masuk `.gitignore`.
 
@@ -72,6 +74,7 @@ server/
   db.ts                   adapter SQLite/MySQL dan pembuatan tabel jobs
   auth.ts                 login admin, cookie sesi, rate limit
   jobs.ts                 validasi dan CRUD lowongan
+  seed.ts                 seeder lowongan contoh untuk development
 src/
   main.tsx, App.tsx, index.css
   data/content.ts         teks situs, kontak, lowongan UI, template WhatsApp

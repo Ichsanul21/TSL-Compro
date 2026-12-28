@@ -440,8 +440,26 @@ for (const [w, h] of [
             const listHeading = adminPage.page.getByRole('heading', { name: 'Daftar Lowongan' })
             await listHeading.waitFor({ timeout: 3000 }).catch(() => {})
             if (!(await listHeading.count())) issues.push('Admin login UI failed to reach dashboard')
-            else if (!(await adminPage.page.getByText('QA Staf Operasional').count())) {
-              issues.push('Admin dashboard did not list job')
+            else {
+              if (!(await adminPage.page.getByText('QA Staf Operasional').count())) {
+                issues.push('Admin dashboard did not list job')
+              }
+              const addTrigger = adminPage.page.getByRole('button', { name: 'Tambah lowongan' })
+              await addTrigger.click()
+              const formDialog = adminPage.page.locator('[role="dialog"]')
+              if (!(await formDialog.count())) {
+                issues.push('Admin job form did not open as popup')
+              } else {
+                const formScroll = await formDialog.locator('.overflow-y-auto').evaluate((el) => getComputedStyle(el).overflowY)
+                if (formScroll !== 'auto') issues.push('Admin job form popup is not scrollable')
+                await adminPage.page.keyboard.press('Escape')
+                await adminPage.page.waitForTimeout(100)
+                if (await adminPage.page.locator('[role="dialog"]').count()) {
+                  issues.push('Admin job form popup did not close on Escape')
+                }
+                const focusBack = await addTrigger.evaluate((el) => el === document.activeElement)
+                if (!focusBack) issues.push('Focus did not return to admin add trigger after closing popup')
+              }
             }
           }
           await adminPage.context.close()

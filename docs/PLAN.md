@@ -83,6 +83,7 @@ Catatan QA 27 Desember 2026:
 - LCP, INP, CLS belum diukur.
 - Tambah section Karir `#karir` di navbar antara Grup dan Kontak. Popup lowongan scrollable, detail lowongan, tombol lamar WhatsApp/email tanpa upload CV.
 - Tambah backend Express + SQLite (`server/`), adapter MySQL lewat env, halaman admin `/admin` untuk CRUD lowongan dengan login env. API publik `GET /api/jobs` hanya mengembalikan lowongan published. Admin chunk lazy-loaded.
+- Form tambah/edit lowongan di admin dibuat sebagai popup scrollable dengan focus trap, Escape, dan klik backdrop. Seeder `server/seed.ts` ditambahkan dengan lima lowongan contoh realistis dan script `npm run seed`.
 - QA PASS setelah fitur Karir dan admin: 8 section publik, 0 form/input di halaman publik, modal Karir dan API/admin lifecycle terverifikasi. Build publik JS 83,5 KB gzip, CSS 14,0 KB gzip, chunk admin 4,3 KB gzip.
 
 ## Hal yang dibutuhkan dari klien
