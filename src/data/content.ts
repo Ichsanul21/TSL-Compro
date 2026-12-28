@@ -16,6 +16,7 @@ export const navigation = [
   { label: 'Kapabilitas', href: '#kapabilitas', id: 'kapabilitas' },
   { label: 'Layanan', href: '#layanan', id: 'layanan' },
   { label: 'Grup', href: '#grup', id: 'grup' },
+  { label: 'Karir', href: '#karir', id: 'karir' },
   { label: 'Kontak', href: '#kontak', id: 'kontak' },
 ] as const
 
@@ -156,6 +157,27 @@ export const waTemplates = {
 } as const
 
 export type WaTemplateKey = keyof typeof waTemplates
+
+export const careers = {
+  titleLead: 'Karir di',
+  titleAccent: 'PT Teratai Sejahtera Line.',
+  intro:
+    'PT Teratai Sejahtera Line membuka kesempatan bagi kandidat yang memiliki kompetensi sesuai kebutuhan posisi. Daftar lowongan yang tersedia dapat dilihat melalui tombol di bawah.',
+  ctaLabel: 'Lihat lowongan',
+  modalTitle: 'Daftar lowongan',
+  modalEyebrow: 'Lowongan tersedia',
+  detailEyebrow: 'Detail lowongan',
+  empty: 'Belum ada lowongan tersedia.',
+  loading: 'Memuat daftar lowongan...',
+  loadError: 'Daftar lowongan belum dapat dimuat.',
+  retryLabel: 'Coba lagi',
+  backLabel: 'Kembali ke daftar',
+  detailLabel: 'Detail',
+  closeLabel: 'Tutup daftar lowongan',
+  closingPrefix: 'Batas lamaran',
+  applyLabel: 'Lamar sekarang',
+  note: 'Lowongan diperbarui secara berkala. Lamaran dikirim melalui WhatsApp atau email yang tercantum pada detail lowongan.',
+} as const
 
 export const contact = {
   titleLead: 'Konsultasi Charter',

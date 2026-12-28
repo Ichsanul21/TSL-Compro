@@ -81,6 +81,9 @@ Catatan QA 27 Desember 2026:
 - Copywriting diarahkan ke SEO natural: H1 "Tugboat dan Tongkang Samarinda.", H2 tiap section memuat istilah charter tugboat dan tongkang, pelayaran Samarinda, galangan kapal, dan batu bara. Meta title, description, OG, dan JSON-LD diperbarui. Istilah teknis armada tetap ringkasan set. OG image di-render ulang.
 - QA PASS: 6 section, 0 form/input, 1 select, 7 tautan WA, 7 gambar dengan alt, tanpa overflow 360 sampai 1440, target sentuh minimal 44px, pill navbar mengecil saat scroll.
 - LCP, INP, CLS belum diukur.
+- Tambah section Karir `#karir` di navbar antara Grup dan Kontak. Popup lowongan scrollable, detail lowongan, tombol lamar WhatsApp/email tanpa upload CV.
+- Tambah backend Express + SQLite (`server/`), adapter MySQL lewat env, halaman admin `/admin` untuk CRUD lowongan dengan login env. API publik `GET /api/jobs` hanya mengembalikan lowongan published. Admin chunk lazy-loaded.
+- QA PASS setelah fitur Karir dan admin: 8 section publik, 0 form/input di halaman publik, modal Karir dan API/admin lifecycle terverifikasi. Build publik JS 83,5 KB gzip, CSS 14,0 KB gzip, chunk admin 4,3 KB gzip.
 
 ## Hal yang dibutuhkan dari klien
 

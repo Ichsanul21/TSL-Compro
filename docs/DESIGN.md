@@ -80,8 +80,9 @@ Kontras: ink di paper sangat tinggi; steel di paper lolos; `brand-strong` `#1f4e
 5. Layanan: gradient biru `#1c4f93` ke `#0a2145`, ghost `charter`, dua bab Time Charter dan Freight Charter bergantian kiri-kanan, pill CTA putih/outline. Ombak ke blush cyan.
 6. Segera Hadir: segmen terpisah `#segera-hadir` dengan latar blush cyan `#e8f5fc`, judul "Segera Hadir.", dua kolom rencana pengembangan usaha dari company profile: angkutan laut barang umum dan angkutan laut penumpang. Di luar urutan layanan aktif. Ombak ke Ghost white.
 7. Grup: Ghost white. Orbit elips cyan, lingkaran tengah foto duotone cyan, pil "TSL · Samarinda", tiga label afiliasi: PT Syukur Bersaudara (galangan kapal), PT Bunga Teratai (afiliasi pelayaran), PT Tata Armada Bersama (komisaris, pelayaran). Ombak ke blush.
-8. Kontak: blush cyan. Select garis bawah, pill CTA, info samping dengan alamat lengkap RT, kelurahan, kecamatan. Busur biru dan badge samar di latar. Ombak ke biru Footer.
-9. Footer: gradient `#1b4d8f` ke `#0f2e5c`, teks putih. Logo lockup lengkap di plate `bg-paper` kiri atas, kolom tautan, kolom afiliasi dengan catatan tiga perusahaan afiliasi.
+8. Karir: mist `#eaf1f8` setelah Grup di dalam alur halaman, dengan tombol pembuka popup. Popup memakai portal ke body, daftar lowongan dapat di-scroll, klik Detail mengganti isi ke detail lowongan dengan tombol lamar WhatsApp atau email. Fokus terkunci di dalam dialog, Escape menutup, scroll halaman terkunci. Ombak ke blush cyan.
+9. Kontak: blush cyan. Select garis bawah, pill CTA, info samping dengan alamat lengkap RT, kelurahan, kecamatan. Ombak dari Karir ke blush cyan. Busur biru dan badge samar di latar. Ombak ke biru Footer.
+10. Footer: gradient `#1b4d8f` ke `#0f2e5c`, teks putih. Logo lockup lengkap di plate `bg-paper` kiri atas, kolom tautan, kolom afiliasi dengan catatan tiga perusahaan afiliasi.
 
 ## Gerak
 
@@ -109,20 +110,25 @@ Tanpa dukungan timeline, semua kembali ke posisi diam. `prefers-reduced-motion: 
 
 ## Interaksi utama
 
-Select `#kebutuhan` di Kontak mengubah deskripsi, label CTA, dan tautan WhatsApp tanpa request jaringan. Tidak ada form, tidak ada backend.
+- Select `#kebutuhan` di Kontak mengubah deskripsi, label CTA, dan tautan WhatsApp tanpa request jaringan.
+- Section Karir mengambil lowongan published dari `GET /api/jobs`. Popup daftar dan detail tidak menyimpan data pelamar. Tombol lamar membuka WhatsApp resmi atau email lowongan dengan pesan terisi.
+- Halaman admin `/admin` terpisah dari halaman publik, lazy-loaded, dan memakai gaya minimal yang mengikuti token warna situs. Halaman ini memuat form login dan form lowongan.
+- Backend Express menyajikan API dan `dist/` di production. Database default SQLite; adapter MySQL tersedia lewat env.
 
 ## Performa
 
 | Item | Anggaran | Status |
 | --- | --- | --- |
-| JS | <= 100 KB gzip | 80,2 KB |
-| CSS | <= 30 KB gzip | 13,2 KB |
+| JS publik | <= 100 KB gzip | 83,5 KB |
+| CSS | <= 30 KB gzip | 14,0 KB |
+| Chunk admin | lazy-loaded | 4,3 KB gzip |
 | Font | 2 keluarga | Plus Jakarta Sans, JetBrains Mono |
 | Third-party | 0 | 0 |
 
 ## Dilarang
 
 - Kartu kotak, grid kartu seragam, gradient biru-ungu generik.
+- Form lamaran atau upload CV di halaman publik. Lamaran hanya lewat tautan WhatsApp atau email.
 - Font display blocky terpisah. Cukup Plus Jakarta Sans dan JetBrains Mono.
 - Eyebrow, angka section, gradient text, teks outline, watermark huruf penuh, huruf pojok di hero.
 - Menampilkan nama atau spesifikasi per kapal di UI.

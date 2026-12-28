@@ -1,6 +1,18 @@
 // QA otomatis dengan Playwright terhadap dev server atau preview.
 // Jalankan: npm run dev, lalu npm run qa (BASE_URL=http://127.0.0.1:5173)
 import { chromium } from 'playwright-core'
+import { readFileSync } from 'node:fs'
+
+try {
+  for (const line of readFileSync('.env', 'utf8').split(/\r?\n/)) {
+    const match = line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/)
+    if (match && process.env[match[1]] === undefined) {
+      process.env[match[1]] = match[2].replace(/^['"]|['"]$/g, '')
+    }
+  }
+} catch {
+  // .env optional for QA
+}
 
 const BASE = process.env.BASE_URL || 'http://127.0.0.1:5173'
 const CHROME_PATH = process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe'
@@ -132,7 +144,7 @@ async function scrollThrough(page) {
     if (!/^\d{8,15}$/.test(url.pathname.replace('/', ''))) issues.push(`Bad wa.me number: ${link.href}`)
     if (!url.searchParams.get('text')) issues.push(`wa.me link without prefilled text: ${link.href}`)
   }
-  const expectSections = ['top', 'tentang', 'kapabilitas', 'layanan', 'grup', 'kontak']
+  const expectSections = ['top', 'tentang', 'kapabilitas', 'layanan', 'segera-hadir', 'grup', 'karir', 'kontak']
   for (const id of expectSections) {
     if (!data.sections.includes(id)) issues.push(`Missing section #${id}`)
   }
@@ -273,6 +285,185 @@ for (const [w, h] of [
     info.push(`Contact select: ${optionCount} options, dynamic CTA and wa.me link verified`)
   }
   await context.close()
+}
+
+// Careers section and modal
+{
+  const { context, page } = await openPage(1440, 900)
+  const trigger = page.getByRole('button', { name: 'Lihat lowongan' })
+  if ((await trigger.count()) !== 1) {
+    issues.push('Careers trigger button not found')
+  } else {
+    await page.locator('#karir').scrollIntoViewIfNeeded()
+    const scrollBehavior = await trigger.evaluate((el) => {
+      el.click()
+      return new Promise((resolve) => {
+        window.setTimeout(() => {
+          const dialog = document.querySelector('[role="dialog"]')
+          const scrollable = dialog?.querySelector('.overflow-y-auto')
+          const body = document.querySelector('#karir')
+          resolve({
+            dialog: Boolean(dialog),
+            ariaModal: dialog?.getAttribute('aria-modal'),
+            overflowY: scrollable ? getComputedStyle(scrollable).overflowY : '',
+            bodyOverflow: document.body.style.overflow,
+            modalInsideBody: Boolean(dialog && !document.getElementById('root')?.contains(dialog)),
+            hasKarirBg: body ? getComputedStyle(body).backgroundColor : '',
+          })
+        }, 150)
+      })
+    })
+    if (!scrollBehavior.dialog) issues.push('Careers modal did not open')
+    if (scrollBehavior.ariaModal !== 'true') issues.push('Careers modal missing aria-modal')
+    if (scrollBehavior.overflowY !== 'auto') issues.push('Careers modal list is not scrollable')
+    if (scrollBehavior.bodyOverflow !== 'hidden') issues.push('Body scroll not locked while careers modal open')
+    if (!scrollBehavior.modalInsideBody) issues.push('Careers modal not portaled to body')
+    await page.keyboard.press('Escape')
+    await page.waitForTimeout(100)
+    if (await page.locator('[role="dialog"]').count()) issues.push('Careers modal did not close on Escape')
+    const focusBack = await trigger.evaluate((el) => el === document.activeElement)
+    if (!focusBack) issues.push('Focus did not return to careers trigger after Escape')
+  }
+  await context.close()
+}
+
+// Public jobs API and admin job lifecycle
+{
+  const api = async (path, options = {}) => {
+    const response = await fetch(`${BASE}${path}`, options)
+    const data = await response.json().catch(() => ({}))
+    return { response, data }
+  }
+  const publicBefore = await api('/api/jobs')
+  if (!publicBefore.response.ok || !Array.isArray(publicBefore.data.jobs)) {
+    issues.push('GET /api/jobs failed')
+  }
+  const unauth = await api('/api/admin/jobs')
+  if (unauth.response.status !== 401) issues.push(`Unauthenticated admin jobs must return 401, got ${unauth.response.status}`)
+
+  const adminEmail = process.env.ADMIN_EMAIL
+  const adminPassword = process.env.ADMIN_PASSWORD
+  if (adminEmail && adminPassword) {
+    const login = await api('/api/admin/login', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: adminEmail, password: adminPassword }),
+    })
+    if (!login.response.ok) {
+      issues.push(`Admin API login failed with ${login.response.status}`)
+    } else {
+      const cookie = (login.response.headers.get('set-cookie') || '').split(';')[0]
+      const unique = `qa-lowongan-${Date.now()}`
+      let createdId = null
+      let createdSlug = ''
+      try {
+        const create = await api('/api/admin/jobs', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Cookie: cookie },
+          body: JSON.stringify({
+            title: 'QA Staf Operasional',
+            slug: unique,
+            department: 'Operasional',
+            location: 'Samarinda, Kalimantan Timur',
+            employmentType: 'Penuh waktu',
+            description: 'Lowongan sementara untuk pengujian otomatis.',
+            responsibilities: ['Poin tanggung jawab QA'],
+            requirements: ['Poin kualifikasi QA'],
+            closingDate: '2027-01-31',
+            applyChannel: 'whatsapp',
+            applyEmail: '',
+            status: 'draft',
+          }),
+        })
+        if (create.response.status !== 201 || !create.data.job?.id) {
+          issues.push(`Admin create job draft failed: ${create.response.status}`)
+        } else {
+          createdId = create.data.job.id
+          createdSlug = create.data.job.slug
+          const draftPublic = await api('/api/jobs')
+          if ((draftPublic.data.jobs || []).some((job) => job.id === createdId)) {
+            issues.push('Draft job is visible on public jobs API')
+          }
+
+          const update = await api(`/api/admin/jobs/${createdId}`, {
+            method: 'PUT',
+            headers: { 'Content-Type': 'application/json', Cookie: cookie },
+            body: JSON.stringify({
+              title: 'QA Staf Operasional',
+              slug: unique,
+              department: 'Operasional',
+              location: 'Samarinda, Kalimantan Timur',
+              employmentType: 'Penuh waktu',
+              description: 'Lowongan sementara untuk pengujian otomatis.',
+              responsibilities: ['Poin tanggung jawab QA'],
+              requirements: ['Poin kualifikasi QA'],
+              closingDate: '2027-01-31',
+              applyChannel: 'whatsapp',
+              applyEmail: '',
+              status: 'published',
+            }),
+          })
+          if (!update.response.ok || update.data.job?.status !== 'published') {
+            issues.push(`Admin publish job failed: ${update.response.status}`)
+          }
+
+          const { context, page } = await openPage(1440, 900)
+          await page.locator('#karir').scrollIntoViewIfNeeded()
+          await page.getByRole('button', { name: 'Lihat lowongan' }).click()
+          const jobTitle = page.locator('[role="dialog"] h3', { hasText: 'QA Staf Operasional' })
+          await jobTitle.waitFor({ timeout: 3000 }).catch(() => {})
+          if (!(await jobTitle.count())) issues.push('Published job not shown in careers modal')
+          await page.locator('[role="dialog"]').getByRole('button', { name: 'Detail' }).first().click()
+          const dialog = page.locator('[role="dialog"]')
+          const detailText = await dialog.textContent()
+          for (const expected of ['Poin tanggung jawab QA', 'Poin kualifikasi QA', '31 Januari 2027', 'Lamar via WhatsApp']) {
+            if (!detailText?.includes(expected)) issues.push(`Careers detail missing: ${expected}`)
+          }
+          const applyHref = await dialog.locator('a[href^="https://wa.me/"]').getAttribute('href')
+          if (!applyHref || !decodeURIComponent(applyHref).includes('QA Staf Operasional')) {
+            issues.push('Careers WhatsApp apply link missing prefilled job title')
+          }
+          await dialog.getByRole('button', { name: 'Kembali ke daftar' }).click()
+          if (!(await page.locator('[role="dialog"]').getByRole('heading', { name: 'Daftar lowongan' }).count())) {
+            issues.push('Careers back to list did not return to list view')
+          }
+          await context.close()
+
+          const adminPage = await openPage(1440, 900)
+          await adminPage.page.goto(`${BASE}/admin`, { waitUntil: 'networkidle' })
+          if (!(await adminPage.page.getByRole('heading', { name: 'Admin Karir', exact: true }).count())) {
+            issues.push('Admin login page did not render')
+          } else {
+            await adminPage.page.locator('input[type="email"]').fill(adminEmail)
+            await adminPage.page.locator('input[type="password"]').fill(adminPassword)
+            await adminPage.page.getByRole('button', { name: 'Masuk', exact: true }).click()
+            const listHeading = adminPage.page.getByRole('heading', { name: 'Daftar Lowongan' })
+            await listHeading.waitFor({ timeout: 3000 }).catch(() => {})
+            if (!(await listHeading.count())) issues.push('Admin login UI failed to reach dashboard')
+            else if (!(await adminPage.page.getByText('QA Staf Operasional').count())) {
+              issues.push('Admin dashboard did not list job')
+            }
+          }
+          await adminPage.context.close()
+        }
+      } finally {
+        if (createdId) {
+          const del = await api(`/api/admin/jobs/${createdId}`, {
+            method: 'DELETE',
+            headers: { Cookie: cookie },
+          })
+          if (!del.response.ok) issues.push('Admin cleanup delete job failed')
+        }
+      }
+      if (createdSlug) {
+        const afterDelete = await api(`/api/jobs/${createdSlug}`)
+        if (afterDelete.response.status !== 404) issues.push('Deleted job still accessible publicly')
+      }
+      info.push('Careers and admin API verified: modal list/detail, publish draft, delete, WhatsApp apply link')
+    }
+  } else {
+    info.push('Careers modal verified; admin API lifecycle skipped because ADMIN_EMAIL/ADMIN_PASSWORD not set')
+  }
 }
 
 // Skip link

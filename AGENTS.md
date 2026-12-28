@@ -25,40 +25,48 @@ Situs ini alat kualifikasi vendor dan sumber lead WhatsApp untuk charterer. Comp
 - `lucide-react`, dipakai hemat
 - `@fontsource-variable/plus-jakarta-sans`, `@fontsource-variable/jetbrains-mono`
 - `sharp` dan `playwright-core` hanya untuk script build/QA
+- Backend: Node + Express + TypeScript, `better-sqlite3` untuk SQLite, `mysql2` untuk MySQL, `tsx` untuk dev server
 - Node >= 20.19, disarankan 22 LTS
 
-Perintah: `npm run dev`, `npm run build`, `npm run preview`, `npm run og`, `npm run qa`.
+Perintah: `npm run dev`, `npm run dev:web`, `npm run dev:server`, `npm run build`, `npm run start`, `npm run og`, `npm run qa`.
 
-## Aturan tanpa backend dan tanpa input
+## Aturan backend, data, dan form
 
-- Tidak ada server, database, API, auth, admin, atau CMS.
-- Tidak ada `<form>`, `<input>`, `<textarea>`, handler submit, atau pengiriman data pengunjung.
-- Satu-satunya kontrol pilihan adalah `<select id="kebutuhan">` di section Kontak. Nilainya hanya mengubah teks dan tautan WhatsApp di browser. Tidak ada request jaringan, tidak ada data yang dikirim atau disimpan.
-- Tidak ada `fetch` ke API saat runtime. `fetch` hanya boleh di script build.
-- State React hanya untuk UI: menu mobile, nav aktif, pilihan kebutuhan di Kontak.
-- Satu-satunya aksi keluar adalah tautan WhatsApp dengan pesan terisi, dirakit oleh `src/lib/whatsapp.ts` dari template di `src/data/content.ts`.
+- Backend berjalan di Express (`server/`) dan menyajikan API `/api` serta `dist/` di production.
+- Database default SQLite di `data/tsl.sqlite`. Driver MySQL tersedia lewat `DB_CLIENT=mysql` dan env `MYSQL_*`. Jangan hardcode query khusus satu dialek di komponen frontend.
+- Halaman publik tetap tanpa form lamaran. Pengunjung hanya membaca lowongan, lalu melamar lewat tautan WhatsApp atau email berisi pesan terisi. Tidak ada upload CV dan tidak ada data pelamar yang disimpan.
+- Satu-satunya kontrol pilihan di halaman publik tetap `<select id="kebutuhan">` di Kontak. Lowongan diambil dari `GET /api/jobs`.
+- Form, input, dan textarea hanya boleh ada di halaman admin `/admin` untuk mengelola lowongan. Halaman admin wajib dilindungi login env `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `SESSION_SECRET`.
+- Jangan menampilkan data privat atau kredensial di kode. `.env` dan file SQLite tidak boleh di-commit.
+- Jangan membuat lowongan palsu atau data lowongan contoh di database production. Lowongan hanya diisi admin melalui `/admin`.
+- API admin wajib memakai cookie HttpOnly, validasi input, query parameterized, dan rate limit login.
+- State React UI: menu mobile, pilihan kebutuhan di Kontak, modal Karir (daftar/detail), dan form admin.
+- Satu-satunya aksi keluar publik adalah tautan WhatsApp, tautan email lamaran, tautan grup, atau Google Maps.
 - Nomor WhatsApp resmi di `company.whatsapp` (`6281258070694`). Jika nomor dikosongkan, tombol wajib tampil sebagai placeholder berlabel, bukan link mati.
 - Jangan menambah dependency tanpa alasan tertulis.
 
 ## Struktur
 
 ```text
-index.html
-package.json, vite.config.ts, tsconfig.json
+index.html, .env.example
+package.json, vite.config.ts, tsconfig.json, tsconfig.server.json
 public/
   logo-tsl.png, logo-tsl-mark.png, favicon.png, apple-touch-icon.png, icon-512.png, og-image.jpg, images/
 scripts/
-  build-og.mjs, qa.mjs
+  build-og.mjs, dev.mjs, qa.mjs
+server/
+  index.ts, db.ts, auth.ts, jobs.ts
 src/
   main.tsx, App.tsx, index.css
   data/content.ts
-  lib/whatsapp.ts
+  lib/whatsapp.ts, lib/jobs.ts
+  admin/AdminApp.tsx
   components/{Navbar,Footer,WaButton,Wave,TowlineOverlay}.tsx
-  sections/{Hero,About,Kapabilitas,Layanan,SegeraHadir,Grup,Kontak}.tsx
+  sections/{Hero,About,Kapabilitas,Layanan,SegeraHadir,Grup,Karir,Kontak}.tsx
 docs/{DESIGN.md,PRD.md,FLEET.md,PLAN.md}
 ```
 
-Satu halaman, navigasi anchor: `#top`, `#tentang`, `#kapabilitas`, `#layanan`, `#grup`, `#kontak`. Ada segmen tambahan `#segera-hadir` di antara Layanan dan Grup, di luar navbar.
+Satu halaman, navigasi anchor: `#top`, `#tentang`, `#kapabilitas`, `#layanan`, `#grup`, `#karir`, `#kontak`. Ada segmen tambahan `#segera-hadir` di antara Layanan dan Grup, di luar navbar. Halaman admin di `/admin`.
 
 ## Aturan konten (wajib)
 
@@ -142,9 +150,9 @@ Token di `src/index.css`:
 
 ## QA sebelum selesai
 
-- `npm run build` lolos tanpa error dan menghasilkan `dist/index.html`.
-- `npm run qa` lolos; cek 360, 390, 768, 1024, 1440.
-- QA mengecek 6 section inti dan segmen `#segera-hadir`, 0 form/input, 1 select, 7 tautan WA, gambar dengan alt, tanpa overflow, target sentuh minimal 44px, pill navbar mengecil setelah scroll.
+- `npm run build` lolos tanpa error dan menghasilkan `dist/index.html` serta `server-dist/index.js`.
+- `npm run qa` lolos; cek 360, 390, 768, 1024, 1440. Jalankan API server (`npm run dev:server` atau `npm run dev`) sebelum QA.
+- QA mengecek 8 section publik (`top`, `tentang`, `kapabilitas`, `layanan`, `segera-hadir`, `grup`, `karir`, `kontak`), 0 form/input di halaman publik, 1 select, 7 tautan WA, gambar dengan alt, tanpa overflow, target sentuh minimal 44px, pill navbar mengecil setelah scroll, modal Karir dapat dibuka dan di-scroll, serta API lowongan dan alur admin bila env admin tersedia.
 - Jalankan Lighthouse mobile bila tersedia dan laporkan angka apa adanya. Jangan klaim skor tanpa mengukur.
 - Jalankan Delivery Gate antislop dan laporkan PASS/FAIL per item.
 - Perbarui checklist di `docs/PLAN.md`.

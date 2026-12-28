@@ -112,7 +112,7 @@ export function Grup() {
         </div>
       </div>
 
-      <Wave tone="toBlush" />
+      <Wave tone="toMist" />
     </section>
   )
 }

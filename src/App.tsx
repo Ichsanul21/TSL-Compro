@@ -7,6 +7,7 @@ import { Kapabilitas } from './sections/Kapabilitas'
 import { Layanan } from './sections/Layanan'
 import { SegeraHadir } from './sections/SegeraHadir'
 import { Grup } from './sections/Grup'
+import { Karir } from './sections/Karir'
 import { Kontak } from './sections/Kontak'
 
 export default function App() {
@@ -26,6 +27,7 @@ export default function App() {
         <Layanan />
         <SegeraHadir />
         <Grup />
+        <Karir />
         <Kontak />
       </main>
 

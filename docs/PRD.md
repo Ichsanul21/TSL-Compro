@@ -42,7 +42,7 @@ Metrik internal setelah live: klik WhatsApp, klik tautan grup, Core Web Vitals p
 ## 6. Non-goals
 
 - Booking, pembayaran, tracking AIS, dashboard klien, blog, karier, versi bahasa Inggris.
-- Form kontak, login, admin, CMS, database.
+- Form kontak publik, form lamaran, upload CV, data pelamar, login publik, multi-user admin, CMS.
 - Multi-halaman, 3D, WebGL.
 
 ## 7. Halaman dan section
@@ -57,6 +57,7 @@ Satu halaman di `/`. Navigasi anchor.
 | `#layanan` | Layanan | Skema charter yang berjalan |
 | `#segera-hadir` | Segera Hadir | Rencana pengembangan usaha, di luar layanan aktif |
 | `#grup` | Grup | Afiliasi PT Bunga Teratai, PT Syukur Bersaudara, dan PT Tata Armada |
+| `#karir` | Karir | Lowongan kerja dan lamaran lewat WhatsApp atau email |
 | `#kontak` | Kontak | Ajakan membahas muatan lewat WhatsApp |
 
 ### 7.1 Navbar
@@ -107,13 +108,31 @@ Satu halaman di `/`. Navigasi anchor.
 - Paragraf afiliasi PT Bunga Teratai, PT Syukur Bersaudara (galangan kapal), dan PT Tata Armada. Tautan pill "Lihat PT Syukur Bersaudara".
 - Orbit elips cyan dengan lingkaran tengah foto duotone cyan, pil "TSL · Samarinda", tiga label afiliasi: galangan kapal PT Syukur Bersaudara sejak 2002, afiliasi pelayaran PT Bunga Teratai, komisaris PT Tata Armada Bersama. Ombak ke blush.
 
-### 7.8 Kontak
+### 7.8 Karir
+
+- Section `#karir` setelah Grup, bg mist `#eaf1f8`, masuk navbar antara Grup dan Kontak.
+- Tombol "Lihat lowongan" membuka popup daftar lowongan published dari `GET /api/jobs`.
+- Daftar lowongan dapat di-scroll di dalam modal. Setiap item menampilkan metadata, judul, ringkasan, dan tombol Detail.
+- Detail menampilkan deskripsi, tanggung jawab, kualifikasi, batas lamaran, dan tombol lamar via WhatsApp atau email dengan pesan terisi. Tidak ada form atau upload CV.
+- Status kosong: "Belum ada lowongan tersedia." Status gagal memuat menampilkan tombol coba lagi.
+- Modal memakai role dialog, aria-modal, focus trap, Escape untuk menutup, klik backdrop, dan scroll body terkunci.
+
+### 7.9 Kontak
 
 - Latar blush cyan `#e8f5fc`. Judul "Konsultasi Charter Tugboat dan Tongkang." dengan aksen biru. Busur biru dan badge samar di latar. Field `<select id="kebutuhan">` memakai label formal, termasuk "Cek ketersediaan armada" dan "Konsultasi kebutuhan lain".
 - Field `<select id="kebutuhan">` bergaris bawah, label terlihat. Lima opsi. Deskripsi dan pill CTA WhatsApp dinamis.
 - Kanan: alamat lengkap Jl. Mulawarman No. 23 RT 04, Kelurahan Pelabuhan, Kecamatan Samarinda Kota, Samarinda, Kalimantan Timur, link Google Maps, nomor `+62 812-5807-0694`. Email belum ada, tidak ditampilkan. Ombak ke biru footer.
 
-### 7.9 Footer
+### 7.10 Halaman Admin
+
+- `/admin` terpisah dari halaman publik dan lazy-loaded.
+- Login satu akun dari env `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `SESSION_SECRET`.
+- CRUD lowongan: judul, slug, departemen, lokasi, tipe kerja, deskripsi, tanggung jawab per baris, kualifikasi per baris, batas lamaran, kanal lamaran WhatsApp/email, email lamaran, status draft/published.
+- API publik hanya mengembalikan lowongan published. Draft hanya terlihat di admin.
+- Tidak ada data pelamar yang disimpan. NPWP, akta, NIB, SIUPAL, nama kontak, dan data privat lain tidak tampil.
+- `admin` memakai `noindex, nofollow`.
+
+### 7.11 Footer
 
 - Gradient biru `#1b4d8f` ke `#0f2e5c`, teks putih.
 - Tiga kelompok: logo lockup resmi di plate paper dan alamat, navigasi, tautan afiliasi dengan catatan tiga perusahaan afiliasi.
