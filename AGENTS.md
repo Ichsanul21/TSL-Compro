@@ -6,7 +6,7 @@ Panduan kerja untuk agent di repositori ini. Baca file ini dulu sebelum menyentu
 
 Company profile PT Teratai Sejahtera Line (TSL), Samarinda. Berdiri pada 2023. Bidang usaha: pelayaran tugboat dan ponton. TSL berafiliasi dengan PT Bunga Teratai, PT Syukur Bersaudara, dan PT Tata Armada. PT Syukur Bersaudara adalah galangan kapal afiliasi.
 
-Armada TSL yang terverifikasi: satu set, 1 tugboat dan 1 ponton. Data per kapal ada di `docs/FLEET.md` untuk internal.
+Armada TSL: tugboat dan ponton. Data per kapal ada di `docs/FLEET.md` untuk internal.
 
 Situs ini alat kualifikasi vendor dan sumber lead WhatsApp untuk charterer. Company profile bercerita, bukan katalog armada.
 
@@ -65,10 +65,10 @@ Satu halaman, navigasi anchor: `#top`, `#tentang`, `#kapabilitas`, `#layanan`, `
 - Tampilkan hanya kapal yang dimiliki atau dioperasikan TSL. Jangan tampilkan kapal Syukur Bersaudara, kapal Bunga Teratai, atau KMP Prince Soya.
 - Jangan pakai data MagicPort/AIS untuk kapal TSL.
 - Sumber data armada: `docs/FLEET.md`, disalin dari Ditkapel Kemenhub.
-- Situs publik TIDAK menampilkan nama kapal, daftar spesifikasi per kapal, atau tabel armada per unit. Hanya ringkasan set: 1 tugboat dan 1 ponton, tenaga 2 x 829 HP, panjang ponton 300 ft, kapasitas `±7.500 MT*`. Istilah publik boleh memakai tongkang untuk SEO, sementara data resmi perusahaan memakai ponton.
+- Situs publik TIDAK menampilkan nama kapal, daftar spesifikasi per kapal, atau tabel armada per unit. Hanya jenis armada dan kapasitas: tugboat dan ponton, tenaga 2 x 829 HP, panjang ponton 300 ft, kapasitas `±7.500 MT*`. Jangan menyebut jumlah armada atau frasa "1 set". Istilah publik boleh memakai tongkang untuk SEO, sementara data resmi perusahaan memakai ponton.
 - Nilai estimasi wajib ditandai `±` dan `*`, plus catatan kaki: "Estimasi, menunggu ship particular resmi."
 - Jangan tampilkan `harga_kapal`, field registry internal, atau data privat lain.
-- Jangan klaim kelas BKI, ISM, sertifikasi, jumlah trip, daftar klien, atau pengalaman operasional tanpa bukti tertulis. Company profile TSL tertulis mendukung klaim "Dokumen kapal diterbitkan oleh Biro Klasifikasi Indonesia (BKI)" dan "berdiri pada 2023". Jangan memperluasnya menjadi kelas BKI atau ISM.
+- Jangan klaim kelas BKI, ISM, sertifikasi, jumlah trip, daftar klien, atau pengalaman operasional tanpa bukti tertulis. Company profile TSL tertulis mendukung klaim "Dokumen kapal diterbitkan oleh Biro Klasifikasi Indonesia (BKI)", "berdiri pada 10 November 2023", "pemilik berpengalaman di bidang pelayaran", serta dokumen Sertifikat Standar OSS, K3L, dan SPPL. Jangan memperluasnya menjadi kelas BKI atau ISM.
 - Status ketersediaan default `ask` ("Tanya ketersediaan"). Jangan mengklaim tersedia atau dalam kontrak tanpa konfirmasi.
 - Domain, email, dan jam kerja masih kosong. Jangan mengarang email. Logo resmi PT TSL sudah tersedia dari klien: `public/logo-tsl.png`, `public/logo-tsl-mark.png`, dan favicon turunannya. Jangan mengarang logo lain atau mengubah proporsinya.
 - Data privat tidak ditampilkan: NPWP, nomor akta, NIB, SIUPAL, scan sertifikat, nomor dokumen internal, nama kontak person, dan data pribadi lain.

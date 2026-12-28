@@ -143,7 +143,7 @@ export function Kontak() {
 
             <div className="my-6 h-px bg-brand-strong/15" />
             <p className="text-sm leading-relaxed text-ink-soft">
-              Pilih kebutuhan di formulir. Periksa pesan sebelum mengirim. Nomor ini juga bisa dipakai untuk
+              Pilih kebutuhan pada bagian ini. Periksa pesan sebelum mengirim. Nomor ini juga dapat digunakan untuk
               pertanyaan umum.
             </p>
           </div>

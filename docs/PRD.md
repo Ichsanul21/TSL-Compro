@@ -27,7 +27,7 @@ Tanpa backend, tanpa form, tanpa input pengunjung. Konten dibundel saat build da
 
 > Tugboat dan ponton untuk angkutan batu bara dari Samarinda. Berdiri 2023, berafiliasi dengan PT Bunga Teratai, PT Syukur Bersaudara, dan PT Tata Armada.
 
-Boleh diklaim: nama, alamat lengkap, bidang usaha, tahun berdiri 2023, afiliasi PT Bunga Teratai, PT Syukur Bersaudara, PT Tata Armada, satu set armada (1 tugboat dan 1 ponton), ringkasan tenaga 2 x 829 HP, panjang ponton 300 ft, kapasitas estimasi `±7.500 MT*`, dokumen kapal diterbitkan BKI, serta rencana pengembangan usaha dari company profile.
+Boleh diklaim: nama, alamat lengkap, bidang usaha, berdiri 10 November 2023, pemilik berpengalaman di bidang pelayaran, afiliasi PT Bunga Teratai, PT Syukur Bersaudara, PT Tata Armada, jenis armada tugboat dan ponton, ringkasan tenaga 2 x 829 HP, panjang ponton 300 ft, kapasitas estimasi `±7.500 MT*`, dokumen kapal diterbitkan BKI, Sertifikat Standar OSS, K3L, SPPL, serta rencana pengembangan usaha dari company profile.
 
 Belum boleh diklaim: kelas BKI atau ISM, jumlah trip, daftar klien, rute tetap, zero accident, pengalaman puluhan tahun TSL, status ketersediaan tertentu, dan layanan penumpang sebagai layanan aktif. Data privat tidak ditampilkan: NPWP, nomor akta, NIB, SIUPAL, scan sertifikat, nama kontak person.
 
@@ -68,29 +68,29 @@ Satu halaman di `/`. Navigasi anchor.
 ### 7.2 Hero
 
 - Latar Ghost white `#f8f8ff`. Gaya poster editorial dengan kolase tiga lingkaran foto.
-- Kiri: headline "Tugboat dan Tongkang" ink + "Samarinda." biru `brand-strong`, subcopy storytelling yang menyebut satu set tugboat dan ponton untuk angkutan batu bara, charter tugboat dan tongkang, Samarinda, Kalimantan Timur, pill CTA "Ceritakan muatan Anda" dan "Ikuti alurnya".
-- Kanan: lingkaran besar foto Tugboat Syukur 72 menarik ponton dari Company Profile TSL, lingkaran sedang duotone cyan, lingkaran kecil duotone biru tua, badge bundar "1 set" bergaris putus, ghost `117°`, garis vertikal tipis, caption data (koordinat, armada 1 set, 2 × 829 HP, 300 ft, ±7.500 MT*), kredit foto. Tanpa huruf pojok.
-- Mobile: teks, fakta 2x2, kolase, kredit.
+- Kiri: headline "Tugboat dan Tongkang" ink + "Samarinda." biru `brand-strong`, subcopy formal yang menyebut perusahaan pelayaran, charter tugboat dan tongkang, tugboat dan ponton untuk angkutan batu bara, Samarinda, Kalimantan Timur, pill CTA "Ceritakan muatan Anda" dan "Tentang perusahaan".
+- Kanan: lingkaran besar foto Tugboat Syukur 72 menarik ponton dari Company Profile TSL, lingkaran sedang duotone cyan, lingkaran kecil duotone biru tua, badge bundar "Tugboat + ponton" bergaris putus, ghost `117°`, garis vertikal tipis, caption data (koordinat, 2 × 829 HP, 300 ft, ±7.500 MT*), kredit foto. Tanpa huruf pojok.
+- Mobile: teks, tiga fakta kapasitas, kolase, kredit.
 - Ombak tiga lapis di bawah. Gerak scroll: lingkaran drift beda kecepatan, ghost geser, badge berputar, foto zoom.
 
 ### 7.3 Tentang
 
 - Judul: "Pelayaran Tugboat dan Tongkang di Tepi Mahakam." dengan aksen biru.
-- Lead besar dan paragraf pendukung tentang PT Teratai Sejahtera Line sebagai perusahaan pelayaran di Samarinda, berdiri 2023, berafiliasi dengan PT Bunga Teratai, PT Syukur Bersaudara, dan PT Tata Armada, serta memiliki dan mengoperasikan satu set tugboat dan ponton.
+- Lead besar dan paragraf pendukung tentang PT Teratai Sejahtera Line sebagai perusahaan pelayaran di Samarinda, berdiri 10 November 2023, pemilik berpengalaman di bidang pelayaran, serta operasional tugboat dan ponton yang didukung galangan kapal afiliasi PT Syukur Bersaudara sejak 2002.
 - Kanan: foto arch natural, lingkaran duotone cyan menumpuk, caption koordinat, kredit.
-- Enam fakta perusahaan dalam grid 3 kolom: Bidang, Berdiri 2023, Basis, Afiliasi, Armada, Dokumen kapal BKI. Tautan "Lihat kapabilitas kami". Ombak ke mist.
+- Tiga fakta perusahaan dalam grid 3 kolom: Bidang, Berdiri 10 November 2023, Basis. Tautan "Lihat kapabilitas kami". Ombak ke mist.
 
 ### 7.4 Kapabilitas
 
-- Latar mist `#eaf1f8`. Judul "Satu Set Tugboat dan Tongkang, Satu Tarikan." dengan aksen biru.
-- Dua paragraf: tugboat memberi tenaga, tongkang memberi ruang; satu set tugboat dan ponton bekerja bersama untuk pengangkutan batu bara. Dokumen kapal diterbitkan Biro Klasifikasi Indonesia.
-- Foto arch natural di kanan. Diagram TUGBOAT dan TONGKANG dihubungkan kurva cyan dengan pil "1 SET", ghost `1:1`, nilai tenaga, panjang, kapasitas sebagai anotasi. CTA "Tanya ketersediaan tugboat dan tongkang".
+- Latar mist `#eaf1f8`. Judul "Tugboat dan Tongkang untuk Angkutan Batu Bara." dengan aksen biru.
+- Dua paragraf formal: operasional tugboat dan ponton untuk pengangkutan batu bara, pengelolaan armada langsung, dokumen kapal sesuai regulasi dan diterbitkan Biro Klasifikasi Indonesia, serta Sertifikat Standar OSS, K3L, dan SPPL.
+- Foto arch natural di kanan. Diagram TUGBOAT dan TONGKANG dihubungkan kurva cyan dengan pil "Tugboat + ponton", nilai tenaga, panjang, kapasitas sebagai anotasi. Tanpa angka jumlah armada. CTA "Tanya ketersediaan tugboat dan tongkang".
 - Tidak ada nama atau spesifikasi per kapal di UI. Data per kapal di `docs/FLEET.md`.
 
 ### 7.5 Layanan
 
 - Latar gradient biru `#1c4f93` ke `#0a2145`, ghost huruf `charter`, ombak ke Ghost white.
-- Judul "Dua Skema Charter, Tugboat dan Tongkang." dengan aksen blush cyan.
+- Judul "Skema Charter Tugboat dan Tongkang." dengan aksen blush cyan.
 - Dua bab bergantian kiri-kanan: Time Charter dan Freight Charter. Deskripsi storytelling, poin praktis, pill CTA putih dan outline.
 - Blok "Rencana pengembangan usaha" dari company profile: angkutan laut barang umum (kapal sewa Freight Charter, penambahan armada) dan angkutan laut penumpang (operator kapal sewa dan kapal milik). Ditampilkan sebagai rencana, bukan layanan aktif.
 
@@ -102,7 +102,7 @@ Satu halaman di `/`. Navigasi anchor.
 
 ### 7.7 Kontak
 
-- Latar blush cyan `#e8f5fc`. Judul "Butuh Charter Tugboat dan Tongkang?" dengan aksen biru. Busur biru dan badge samar di latar.
+- Latar blush cyan `#e8f5fc`. Judul "Konsultasi Charter Tugboat dan Tongkang." dengan aksen biru. Busur biru dan badge samar di latar. Field `<select id="kebutuhan">` memakai label formal, termasuk "Cek ketersediaan armada" dan "Konsultasi kebutuhan lain".
 - Field `<select id="kebutuhan">` bergaris bawah, label terlihat. Lima opsi. Deskripsi dan pill CTA WhatsApp dinamis.
 - Kanan: alamat lengkap Jl. Mulawarman No. 23 RT 04, Kelurahan Pelabuhan, Kecamatan Samarinda Kota, Samarinda, Kalimantan Timur, link Google Maps, nomor `+62 812-5807-0694`. Email belum ada, tidak ditampilkan. Ombak ke biru footer.
 
@@ -124,7 +124,7 @@ Satu halaman di `/`. Navigasi anchor.
 | Item | Status | Pemilik |
 | --- | --- | --- |
 | Nama, alamat, bidang usaha | Ada | Dokumen ini |
-| Ringkasan armada (1 set, tenaga, panjang, kapasitas) | Ada, resmi Kemenhub dan estimasi bertanda | `docs/FLEET.md` |
+| Jenis armada dan kapasitas (tugboat dan ponton, tenaga, panjang, kapasitas) | Ada, resmi Kemenhub dan estimasi bertanda | `docs/FLEET.md` |
 | Data per kapal | Ada untuk internal, tidak tampil di UI | `docs/FLEET.md` |
 | Foto | Ada: foto Tugboat Syukur 72 dari Company Profile TSL, lima foto ilustrasi PT Syukur Bersaudara | `CREDITS.md` |
 | Profil, tahun berdiri, afiliasi, rencana bisnis | Ada dari Company Profile TSL | Klien |
@@ -139,14 +139,14 @@ Satu halaman di `/`. Navigasi anchor.
 
 - Title: `PT Teratai Sejahtera Line | Charter Tugboat dan Tongkang Samarinda`.
 - Meta description fokus charter tugboat dan tongkang di Samarinda, Kalimantan Timur, untuk angkutan batu bara.
-- JSON-LD Organization dengan foundingDate 2023, url, logo, alamat lengkap, areaServed Kalimantan Timur, dan knowsAbout charter tugboat, charter tongkang, angkutan batu bara, Time Charter, Freight Charter, pelayaran Samarinda. Tanpa parentOrganization, data privat, atau data per kapal.
+- JSON-LD Organization dengan foundingDate 2023-11-10, url, logo, alamat lengkap, areaServed Kalimantan Timur, dan knowsAbout charter tugboat, charter tongkang, angkutan batu bara, Time Charter, Freight Charter, pelayaran Samarinda. Tanpa parentOrganization, data privat, atau data per kapal.
 - OG image 1200x630 mengikuti hero putih, headline dua warna biru, arc biru muda, foto Tugboat Syukur 72, logo resmi, dan headline "Tugboat dan Tongkang Samarinda."
 - Canonical dan URL absolut ditambahkan setelah domain ada.
 - Font di-host sendiri lewat `@fontsource-variable`. Build static `dist/`.
 
 ## 11. Asumsi dan keputusan terbuka
 
-- Company Profile TSL menjadi sumber utama untuk profil, tahun berdiri 2023, afiliasi tiga perusahaan, rencana pengembangan usaha, dokumen kapal BKI, dan foto Tugboat Syukur 72.
+- Company Profile TSL menjadi sumber utama untuk profil, berdiri 10 November 2023, pengalaman pemilik di bidang pelayaran, afiliasi tiga perusahaan, rencana pengembangan usaha, dokumen kapal BKI, Sertifikat Standar OSS, K3L, SPPL, dan foto Tugboat Syukur 72.
 - Foto ilustrasi lain memakai dokumentasi PT Syukur Bersaudara dari `syukurbersaudara.id`.
 - Time Charter dan Freight Charter adalah layanan yang ditawarkan. Rencana kapal sewa dan penumpang masih berstatus rencana pengembangan usaha.
 - Domain, email, jam kerja, rute, sertifikasi masih kosong. Logo resmi, profil, dan foto Tugboat Syukur 72 sudah tersedia dari klien.

@@ -7,7 +7,7 @@ Pemilik tercatat untuk kedua kapal: PT. TERATAI SEJAHTERA LINE, Jalan Mulawarman
 
 Aturan: angka resmi boleh tampil apa adanya. Angka estimasi wajib memakai tanda `±` dan `*`. Jangan menambah angka dari sumber pihak ketiga.
 
-Situs publik hanya menampilkan ringkasan set di section Kapabilitas: 1 tugboat dan 1 tongkang, tenaga 2 x 829 HP, panjang tongkang 300 ft, kapasitas `±7.500 MT*`. Nama kapal dan rincian per kapal di bawah ini untuk internal dan dokumen, tidak ditampilkan di UI.
+Situs publik hanya menampilkan jenis armada dan kapasitas di section Kapabilitas: tugboat dan ponton, tenaga 2 x 829 HP, panjang ponton 300 ft, kapasitas `±7.500 MT*`. Nama kapal dan rincian per kapal di bawah ini untuk internal dan dokumen, tidak ditampilkan di UI.
 
 ## 1. TB Syukur 72 (resmi)
 

@@ -52,7 +52,7 @@ docs/
 | --- | --- |
 | `#top` | Hero: Tugboat dan Tongkang Samarinda |
 | `#tentang` | Tentang: siapa TSL dan cara TSL memandang pekerjaannya |
-| `#kapabilitas` | Kapabilitas: ringkasan satu set tugboat dan tongkang |
+| `#kapabilitas` | Kapabilitas: jenis armada tugboat dan tongkang beserta kapasitas |
 | `#layanan` | Layanan: Time Charter dan Freight Charter |
 | `#grup` | Grup: afiliasi PT Bunga Teratai, PT Syukur Bersaudara, dan PT Tata Armada |
 | `#kontak` | Kontak: pemilih kebutuhan dan WhatsApp |

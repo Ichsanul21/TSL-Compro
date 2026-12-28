@@ -23,17 +23,16 @@ export const hero = {
   titleLead: 'Tugboat dan Tongkang',
   titleAccent: 'Samarinda.',
   subtitle:
-    'PT Teratai Sejahtera Line memiliki dan mengoperasikan satu set tugboat dan ponton untuk angkutan batu bara. Kami melayani charter tugboat dan tongkang dari Samarinda, Kalimantan Timur.',
+    'PT Teratai Sejahtera Line adalah perusahaan pelayaran di Samarinda, Kalimantan Timur. Kami melayani charter tugboat dan tongkang serta mengoperasikan tugboat dan ponton untuk angkutan batu bara dari Sungai Mahakam.',
   ctaPrimary: 'Ceritakan muatan Anda',
-  ctaSecondary: 'Ikuti alurnya',
+  ctaSecondary: 'Tentang perusahaan',
   ctaSecondaryHref: '#tentang',
   photoAlt: 'Tugboat Syukur 72 menarik ponton di Sungai Mahakam',
   photoCaption: 'Tugboat Syukur 72 menarik ponton di Sungai Mahakam.',
   photoCredit: 'Foto: Company Profile PT Teratai Sejahtera Line',
   stats: [
-    { value: '1 set', label: 'Tugboat + ponton' },
     { value: '2 x 829 HP', label: 'Tenaga tugboat' },
-    { value: '300 ft', label: 'Panjang tongkang' },
+    { value: '300 ft', label: 'Panjang ponton' },
     { value: '±7.500 MT*', label: 'Kapasitas angkut' },
   ],
   estimateNote: '* Estimasi, menunggu ship particular resmi.',
@@ -43,31 +42,27 @@ export const about = {
   titleLead: 'Pelayaran Tugboat dan Tongkang',
   titleAccent: 'di Tepi Mahakam.',
   paragraphs: [
-    'PT Teratai Sejahtera Line adalah perusahaan pelayaran di Samarinda, Kalimantan Timur. Didirikan pada 2023, kami berafiliasi dengan PT Bunga Teratai, PT Syukur Bersaudara, dan PT Tata Armada.',
-    'Kami memiliki dan mengoperasikan satu set tugboat dan ponton untuk pengangkutan batu bara dari Sungai Mahakam. Armada ini didukung galangan kapal afiliasi PT Syukur Bersaudara.',
+    'PT Teratai Sejahtera Line adalah perusahaan pelayaran di Samarinda, Kalimantan Timur. Didirikan pada 10 November 2023 oleh pemilik yang berpengalaman di bidang pelayaran.',
+    'Kami mengoperasikan tugboat dan ponton untuk pengangkutan batu bara dari Sungai Mahakam. Armada ini didukung galangan kapal afiliasi PT Syukur Bersaudara yang telah beroperasi sejak 2002.',
   ],
   facts: [
     { label: 'Bidang', value: 'Pelayaran tugboat dan tongkang' },
-    { label: 'Berdiri', value: '2023' },
+    { label: 'Berdiri', value: '10 November 2023' },
     { label: 'Basis', value: 'Samarinda, Kalimantan Timur' },
-    { label: 'Afiliasi', value: 'PT Bunga Teratai, PT Syukur Bersaudara, PT Tata Armada' },
-    { label: 'Armada', value: '1 set, 1 tugboat dan 1 ponton' },
-    { label: 'Dokumen kapal', value: 'Diterbitkan Biro Klasifikasi Indonesia' },
   ],
   ctaLabel: 'Lihat kapabilitas kami',
   ctaHref: '#kapabilitas',
 } as const
 
 export const capability = {
-  titleLead: 'Satu Set Tugboat dan Tongkang,',
-  titleAccent: 'Satu Tarikan.',
+  titleLead: 'Tugboat dan Tongkang',
+  titleAccent: 'untuk Angkutan Batu Bara.',
   paragraphs: [
-    'Tugboat memberi tenaga. Tongkang memberi ruang. Kami tidak menyajikan daftar panjang kapal. Kekuatan kami ada pada satu set tugboat dan ponton yang bekerja bersama.',
-    'Satu set ini melayani pengangkutan batu bara dari sungai ke laut. Kapasitasnya cukup untuk kebutuhan industri, tanpa rantai koordinasi berlapis. Dokumen kapal diterbitkan oleh Biro Klasifikasi Indonesia.',
+    'PT Teratai Sejahtera Line mengoperasikan tugboat dan ponton untuk pengangkutan batu bara dari Sungai Mahakam ke laut. Tugboat menarik ponton, sedangkan ponton mengangkut muatan.',
+    'Kami mengelola armada ini secara langsung. Seluruh kapal dilengkapi dokumen sesuai regulasi, dan dokumen kapal diterbitkan oleh Biro Klasifikasi Indonesia. Dokumen perusahaan juga telah dilengkapi, termasuk Sertifikat Standar OSS serta pernyataan K3L dan SPPL.',
   ],
-  summaryLabel: 'Ringkasan armada',
+  summaryLabel: 'Ringkasan kapasitas',
   rows: [
-    { label: 'Armada', value: '1 set', note: '1 tugboat dan 1 ponton' },
     { label: 'Tenaga tarik', value: '2 x 829 HP', note: 'Mesin tugboat' },
     { label: 'Panjang ponton', value: '300 ft', note: 'Sekitar 91,44 meter' },
     { label: 'Kapasitas angkut', value: '±7.500 MT*', note: 'Estimasi muatan ponton' },
@@ -77,10 +72,10 @@ export const capability = {
 } as const
 
 export const services = {
-  titleLead: 'Dua Skema Charter,',
+  titleLead: 'Skema Charter',
   titleAccent: 'Tugboat dan Tongkang.',
   intro:
-    'Tidak semua muatan berangkat lewat cara yang sama. Ada yang datang berulang. Ada yang menunggu satu perjalanan. Kami menyediakan Time Charter dan Freight Charter untuk tugboat dan tongkang. Skema kami sesuaikan pada ritmenya.',
+    'Kami melayani Time Charter dan Freight Charter untuk tugboat dan tongkang. Kedua skema tersedia untuk mendukung rencana pengangkutan batu bara Anda.',
   planLabel: 'Rencana pengembangan usaha',
   planItems: [
     {
@@ -99,11 +94,11 @@ export const services = {
       name: 'Time Charter',
       idName: 'Sewa waktu',
       description:
-        'Time Charter cocok untuk pengangkutan batu bara yang berulang dan butuh kepastian jangka panjang. Kapal menjadi bagian dari rencana operasi Anda selama periode yang disepakati.',
+        'Time Charter ditujukan untuk pengangkutan batu bara secara berulang yang membutuhkan kepastian jangka panjang. Kapal menjadi bagian dari rencana operasi Anda selama periode yang disepakati.',
       points: [
         'Charterer menanggung bahan bakar dan biaya operasional harian.',
         'Pemilik menyediakan kapal, kru, dan perawatan.',
-        'Cocok untuk sewa tugboat dan tongkang dalam jangka tertentu.',
+        'Digunakan untuk sewa tugboat dan tongkang dalam jangka waktu tertentu.',
       ],
       template: 'timeCharter',
       cta: 'Minta penawaran Time Charter',
@@ -113,11 +108,11 @@ export const services = {
       name: 'Freight Charter',
       idName: 'Sewa muatan',
       description:
-        'Freight Charter dipakai untuk pengiriman satu perjalanan yang rutenya sudah jelas dan waktunya tidak bisa bergeser. Kami mengoperasikan set sesuai rencana pengiriman Anda.',
+        'Freight Charter digunakan untuk pengiriman satu perjalanan pada rute yang jelas dan jadwal yang telah ditetapkan. Kami mengoperasikan armada sesuai rencana pengiriman Anda.',
       points: [
         'Biaya dihitung berdasarkan muatan atau perjalanan yang disepakati.',
         'Pemilik menjalankan operasional kapal selama perjalanan tersebut.',
-        'Cocok untuk pengiriman spot batu bara yang rute serta laycannya jelas.',
+        'Digunakan untuk pengiriman spot batu bara pada rute dan laycan yang jelas.',
       ],
       template: 'freightCharter',
       cta: 'Minta penawaran Freight Charter',
@@ -129,8 +124,8 @@ export const group = {
   titleLead: 'Didukung Galangan Kapal',
   titleAccent: 'di Samarinda.',
   paragraphs: [
-    'PT Teratai Sejahtera Line berafiliasi dengan PT Bunga Teratai, PT Syukur Bersaudara, dan PT Tata Armada. PT Bunga Teratai dan PT Tata Armada bergerak di bidang pelayaran. PT Syukur Bersaudara bergerak di bidang galangan kapal dan mendukung perawatan armada.',
-    'Satu pihak menuntun ke laut. Satu pihak menjaga kapal tetap layak berlayar. Armada tugboat dan ponton TSL tumbuh di antara ketiganya.',
+    'PT Teratai Sejahtera Line merupakan bagian dari afiliasi PT Bunga Teratai, PT Syukur Bersaudara, dan PT Tata Armada. PT Bunga Teratai dan PT Tata Armada bergerak di bidang pelayaran, sedangkan PT Syukur Bersaudara bergerak di bidang galangan kapal sejak 2002.',
+    'Afiliasi ini mendukung operasional tugboat dan ponton TSL, termasuk perawatan kapal di galangan kapal afiliasi.',
   ],
   profile: [
     { label: 'Afiliasi pelayaran', value: 'PT Bunga Teratai' },
@@ -145,7 +140,7 @@ export const waTemplates = {
   general:
     'Halo TSL, saya ingin menanyakan layanan tugboat dan tongkang.\nNama:\nPerusahaan:\nKebutuhan:',
   availability:
-    'Halo TSL, saya ingin menanyakan ketersediaan set tugboat dan tongkang.\nNama:\nPerusahaan:\nJenis muatan:\nTonase:\nPelabuhan muat:\nPelabuhan bongkar:\nLaycan:',
+    'Halo TSL, saya ingin menanyakan ketersediaan armada tugboat dan tongkang.\nNama:\nPerusahaan:\nJenis muatan:\nTonase:\nPelabuhan muat:\nPelabuhan bongkar:\nLaycan:',
   timeCharter:
     'Halo TSL, saya ingin meminta penawaran Time Charter.\nNama:\nPerusahaan:\nRencana penggunaan:\nDurasi:\nArea operasi:\nLaycan:',
   freightCharter:
@@ -157,44 +152,44 @@ export const waTemplates = {
 export type WaTemplateKey = keyof typeof waTemplates
 
 export const contact = {
-  titleLead: 'Butuh Charter Tugboat',
-  titleAccent: 'dan Tongkang?',
+  titleLead: 'Konsultasi Charter',
+  titleAccent: 'Tugboat dan Tongkang.',
   intro:
-    'Ceritakan rencana pengiriman atau kebutuhan charter tugboat dan tongkang Anda. Pilih kebutuhan yang paling dekat. Kami siapkan pesan WhatsApp berisi poin yang perlu dilengkapi. Anda tetap mengirimnya manual dari aplikasi WhatsApp.',
+    'Sampaikan rencana pengiriman atau kebutuhan charter tugboat dan tongkang Anda. Pilih jenis kebutuhan pada bagian ini, lalu WhatsApp akan menyiapkan pesan yang perlu dilengkapi. Anda tetap mengirim pesan secara manual melalui aplikasi WhatsApp.',
   selectLabel: 'Kebutuhan Anda',
   options: [
     {
       value: 'availability',
-      label: 'Cek ketersediaan set',
+      label: 'Cek ketersediaan armada',
       description:
-        'Satu set tugboat dan ponton. Cek posisi dan jadwal untuk rencana pengangkutan batu bara Anda.',
+        'Tugboat dan ponton untuk pengangkutan batu bara. Cek posisi dan jadwal sesuai rencana pengangkutan Anda.',
       cta: 'Tanya ketersediaan via WhatsApp',
     },
     {
       value: 'timeCharter',
       label: 'Penawaran Time Charter',
       description:
-        'Sewa tugboat dan tongkang untuk periode tertentu. Cocok untuk pengangkutan batu bara berulang.',
+        'Sewa tugboat dan tongkang untuk periode tertentu. Sesuai untuk pengangkutan batu bara secara berulang.',
       cta: 'Minta penawaran Time Charter',
     },
     {
       value: 'freightCharter',
       label: 'Penawaran Freight Charter',
-      description: 'Charter tongkang untuk rute dan laycan tertentu. Cocok untuk pengiriman spot batu bara.',
+      description: 'Charter tongkang untuk rute dan laycan tertentu. Sesuai untuk pengiriman spot batu bara.',
       cta: 'Minta penawaran Freight Charter',
     },
     {
       value: 'cargoDetails',
       label: 'Kirim detail muatan',
       description:
-        'Sudah punya detail muatan? Kirim jenis muatan, tonase, dan pelabuhan. Tim kami siapkan penawaran pengangkutan.',
+        'Kirim detail muatan, meliputi jenis muatan, tonase, dan pelabuhan. Tim kami akan menyiapkan penawaran pengangkutan.',
       cta: 'Kirim detail muatan via WhatsApp',
     },
     {
       value: 'general',
-      label: 'Belum yakin, tanya dulu',
+      label: 'Konsultasi kebutuhan lain',
       description:
-        'Belum yakin pilih skema charter? Ceritakan kebutuhan Anda. Kami bantu memilih skema tugboat dan tongkang yang sesuai.',
+        'Belum yakin memilih skema charter? Sampaikan kebutuhan Anda. Kami membantu memilih skema tugboat dan tongkang yang sesuai.',
       cta: 'Tanya via WhatsApp',
     },
   ],

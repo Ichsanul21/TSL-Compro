@@ -41,7 +41,7 @@ h1 i{font-style:normal;color:#1f4e9c}
 .c img{object-position:center 42%}
 .badge{position:absolute;right:316px;top:238px;width:94px;height:94px;border-radius:50%;background:#f8f8ff;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 16px 30px -18px rgba(15,58,120,.45)}
 .badge:before{content:'';position:absolute;inset:5px;border-radius:50%;border:1px dashed #00a3e0}
-.badge b{font-size:24px;font-weight:700;letter-spacing:-.04em;color:#1f4e9c}
+.badge b{font-size:15px;font-weight:700;letter-spacing:-.02em;color:#1f4e9c}
 .badge span{font-family:'JBM',monospace;font-size:7px;letter-spacing:.12em;text-transform:uppercase;color:#4c6179;margin-top:2px}
 .cap{position:absolute;right:306px;bottom:38px;z-index:7;font-family:'JBM',monospace;font-size:8px;letter-spacing:.08em;text-transform:uppercase;color:#4c6179;text-align:right}
 </style></head><body>
@@ -52,12 +52,12 @@ h1 i{font-style:normal;color:#1f4e9c}
   <div class="brand"><img src="${BASE}/logo-tsl-mark.png" alt=""><span>PT Teratai Sejahtera Line<br>Samarinda · Kalimantan Timur</span></div>
   <h1>Tugboat dan Tongkang<br><i>Samarinda.</i></h1>
   <p class="sub">PT Teratai Sejahtera Line melayani charter tugboat dan tongkang untuk angkutan batu bara dari Sungai Mahakam.</p>
-  <div class="bottom"><b>1 set · 2 × 829 HP · 300 ft · ±7.500 MT*</b><span>Tugboat + ponton · kapasitas angkut</span><em>Foto: Company Profile PT Teratai Sejahtera Line</em></div>
+  <div class="bottom"><b>2 × 829 HP · 300 ft · ±7.500 MT*</b><span>Tugboat + ponton · kapasitas angkut</span><em>Foto: Company Profile PT Teratai Sejahtera Line</em></div>
 </div>
 <div class="circ a"><img src="${BASE}/images/hero-syukur-72.webp" alt=""></div>
 <div class="circ b"><img src="${BASE}/images/closing-1.webp" alt=""></div>
 <div class="circ c"><img src="${BASE}/images/closing-3.webp" alt=""></div>
-<div class="badge"><b>1 set</b><span>Tug + barge</span></div>
+<div class="badge"><b>Tugboat</b><span>+ ponton</span></div>
 <p class="cap">Sungai Mahakam<br>Samarinda · 0°30′S 117°09′E</p>
 </body></html>`
 

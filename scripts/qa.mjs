@@ -262,8 +262,12 @@ for (const [w, h] of [
     if (!decoded.includes('Freight Charter')) issues.push('Selecting Freight Charter did not update WhatsApp link')
     if (!(await cta.textContent())?.includes('Freight Charter')) issues.push('CTA label did not follow the selection')
     await select.selectOption('availability')
+    await page.waitForFunction(() => {
+      const link = document.querySelector('#kontak a[href^="https://wa.me/"]')
+      return Boolean(link && decodeURIComponent(link.getAttribute('href') || '').includes('ketersediaan armada tugboat'))
+    }, { timeout: 2000 }).catch(() => {})
     const href2 = await cta.getAttribute('href')
-    if (!href2 || !decodeURIComponent(href2).includes('ketersediaan set tugboat')) {
+    if (!href2 || !decodeURIComponent(href2).includes('ketersediaan armada tugboat')) {
       issues.push('Switching back to availability did not update WhatsApp link')
     }
     info.push(`Contact select: ${optionCount} options, dynamic CTA and wa.me link verified`)

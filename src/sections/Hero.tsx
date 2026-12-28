@@ -3,10 +3,9 @@ import { WaButton } from '../components/WaButton'
 import { Wave } from '../components/Wave'
 
 const stats = hero.stats
-const fleet = stats[0]
-const power = stats[1]
-const length = stats[2]
-const capacity = stats[3]
+const power = stats[0]
+const length = stats[1]
+const capacity = stats[2]
 
 export function Hero() {
   return (
@@ -133,10 +132,10 @@ export function Hero() {
             className="absolute top-[54%] left-[47%] z-40 flex h-24 w-24 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-paper shadow-[0_18px_36px_-18px_rgba(15,58,120,0.45)] sm:h-28 sm:w-28"
           >
             <span className="badge-ring absolute inset-1.5 rounded-full border border-dashed border-brand" />
-            <span className="flex flex-col items-center leading-none">
-              <span className="text-xl font-bold tracking-[-0.04em] text-brand-strong sm:text-2xl">{fleet.value}</span>
-              <span className="mt-1.5 font-mono text-[8px] font-medium tracking-[0.14em] text-steel uppercase">
-                Tug + barge
+            <span className="flex flex-col items-center gap-1 leading-none">
+              <span className="text-[13px] font-bold tracking-[-0.03em] text-brand-strong sm:text-sm">Tugboat</span>
+              <span className="font-mono text-[8px] font-medium tracking-[0.14em] text-steel uppercase">
+                + ponton
               </span>
             </span>
           </div>
@@ -155,7 +154,7 @@ export function Hero() {
 
           <div className="absolute bottom-0 left-0 hidden max-w-[17rem] lg:block">
             <p className="font-mono text-[9px] font-semibold tracking-[0.14em] text-brand-strong uppercase">
-              Armada · satu set
+              Armada
             </p>
             <p className="mt-1 text-sm leading-snug font-semibold text-ink">
               {power.value} · {length.value}

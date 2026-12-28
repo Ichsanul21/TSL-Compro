@@ -3,7 +3,7 @@ import { WaButton } from '../components/WaButton'
 import { Wave } from '../components/Wave'
 
 export function Kapabilitas() {
-  const [fleet, power, length, capacity] = capability.rows
+  const [power, length, capacity] = capability.rows
 
   return (
     <section
@@ -14,7 +14,7 @@ export function Kapabilitas() {
       <div className="wrap pt-20 pb-40 lg:pt-28 lg:pb-52">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
-            <h2 id="kapabilitas-title" className="display max-w-[20ch] text-[clamp(2.4rem,5.2vw,4.25rem)] text-ink">
+            <h2 id="kapabilitas-title" className="display max-w-[24ch] text-[clamp(2.4rem,5.2vw,4.25rem)] text-ink">
               {capability.titleLead} <span className="text-brand-strong">{capability.titleAccent}</span>
             </h2>
 
@@ -49,13 +49,6 @@ export function Kapabilitas() {
         </div>
 
         <div className="relative mt-14 border-t border-ink/15 pt-10 lg:mt-20">
-          <span
-            aria-hidden="true"
-            className="pointer-events-none absolute top-[18%] right-[30%] hidden text-[clamp(5rem,10vw,9rem)] leading-none font-bold tracking-[-0.06em] text-brand/10 select-none lg:block"
-          >
-            1:1
-          </span>
-
           <div
             role="group"
             aria-label="Ringkasan armada"
@@ -95,8 +88,8 @@ export function Kapabilitas() {
                   strokeLinecap="round"
                 />
               </svg>
-              <span className="relative z-10 inline-flex items-center rounded-full bg-brand-strong px-4 py-2 font-mono text-[11px] font-semibold tracking-[0.14em] text-white uppercase shadow-[0_10px_22px_-12px_rgba(15,58,120,0.55)]">
-                {fleet.value}
+              <span className="relative z-10 inline-flex items-center rounded-full bg-brand-strong px-4 py-2 font-mono text-[10px] font-semibold tracking-[0.12em] text-white uppercase shadow-[0_10px_22px_-12px_rgba(15,58,120,0.55)]">
+                Tugboat + ponton
               </span>
             </div>
 
