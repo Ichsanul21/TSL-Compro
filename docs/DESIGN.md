@@ -74,13 +74,14 @@ Kontras: ink di paper sangat tinggi; steel di paper lolos; `brand-strong` `#1f4e
 ## Section
 
 1. Header: floating pill `rounded-full bg-paper` selebar maks 1280px, tinggi 72px, shadow lembut. Setelah scroll 32px pill mengecil ke maks 1180px dan tinggi 64px, shadow menguat, transisi 300ms ease-out. Kiri: emblem `logo-tsl-mark.png` dan nama PT Teratai Sejahtera Line. Link nav hover pill `brand-soft-2`. Mobile menu adalah panel bulat di bawah pill, bukan overlay penuh, tutup lewat Escape atau pilih link. `data-navbar` menandai pill.
-2. Hero: grid 12. Kiri: headline "Tugboat dan Tongkang / Samarinda." ink + biru, subcopy, dua pill CTA. Kanan: kolase lingkaran dengan foto Tugboat Syukur 72 menarik ponton, ghost 117°, garis vertikal, badge, caption data. Tanpa huruf pojok. Mobile: teks, fakta 2x2, lalu kolase, lalu kredit.
+2. Hero: grid 12. Kiri: headline "Tugboat dan Tongkang / Samarinda." ink + biru, subcopy, dua pill CTA. Kanan: kolase lingkaran dengan foto Tugboat Syukur 72 menarik ponton, ghost 117°, garis vertikal, badge, caption data. Tanpa huruf pojok. Mobile: teks, tiga fakta kapasitas, lalu kolase, lalu kredit.
 3. Tentang: Ghost white. Lead besar, paragraf pendukung tentang perusahaan pelayaran, pemilik berpengalaman di bidang pelayaran, dan galangan kapal afiliasi, foto arch natural + lingkaran duotone cyan, caption koordinat, tiga fakta perusahaan dalam grid 3 kolom: Bidang, Berdiri 10 November 2023, Basis. Ombak ke mist.
 4. Kapabilitas: mist. Judul, foto arch, diagram TUGBOAT dan TONGKANG dengan kurva cyan dan pil "Tugboat + ponton", caption, catatan dokumen kapal BKI. Tanpa angka jumlah armada. Tanpa nama atau rincian per kapal. Ombak ke biru gelap.
-5. Layanan: gradient biru `#1c4f93` ke `#0a2145`, ghost `charter`, dua bab Time Charter dan Freight Charter bergantian kiri-kanan, blok "Rencana pengembangan usaha" berisi rencana angkutan barang umum dan penumpang dari company profile, pill CTA putih/outline. Ombak ke Ghost white.
-6. Grup: Ghost white. Orbit elips cyan, lingkaran tengah foto duotone cyan, pil "TSL · Samarinda", tiga label afiliasi: PT Syukur Bersaudara (galangan kapal), PT Bunga Teratai (afiliasi pelayaran), PT Tata Armada Bersama (komisaris, pelayaran). Ombak ke blush.
-7. Kontak: blush cyan. Select garis bawah, pill CTA, info samping dengan alamat lengkap RT, kelurahan, kecamatan. Busur biru dan badge samar di latar. Ombak ke biru Footer.
-8. Footer: gradient `#1b4d8f` ke `#0f2e5c`, teks putih. Logo lockup lengkap di plate `bg-paper` kiri atas, kolom tautan, kolom afiliasi dengan catatan tiga perusahaan afiliasi.
+5. Layanan: gradient biru `#1c4f93` ke `#0a2145`, ghost `charter`, dua bab Time Charter dan Freight Charter bergantian kiri-kanan, pill CTA putih/outline. Ombak ke blush cyan.
+6. Segera Hadir: segmen terpisah `#segera-hadir` dengan latar blush cyan `#e8f5fc`, judul "Segera Hadir.", dua kolom rencana pengembangan usaha dari company profile: angkutan laut barang umum dan angkutan laut penumpang. Di luar urutan layanan aktif. Ombak ke Ghost white.
+7. Grup: Ghost white. Orbit elips cyan, lingkaran tengah foto duotone cyan, pil "TSL · Samarinda", tiga label afiliasi: PT Syukur Bersaudara (galangan kapal), PT Bunga Teratai (afiliasi pelayaran), PT Tata Armada Bersama (komisaris, pelayaran). Ombak ke blush.
+8. Kontak: blush cyan. Select garis bawah, pill CTA, info samping dengan alamat lengkap RT, kelurahan, kecamatan. Busur biru dan badge samar di latar. Ombak ke biru Footer.
+9. Footer: gradient `#1b4d8f` ke `#0f2e5c`, teks putih. Logo lockup lengkap di plate `bg-paper` kiri atas, kolom tautan, kolom afiliasi dengan catatan tiga perusahaan afiliasi.
 
 ## Gerak
 

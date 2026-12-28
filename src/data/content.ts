@@ -76,17 +76,6 @@ export const services = {
   titleAccent: 'Tugboat dan Tongkang.',
   intro:
     'Kami melayani Time Charter dan Freight Charter untuk tugboat dan tongkang. Kedua skema tersedia untuk mendukung rencana pengangkutan batu bara Anda.',
-  planLabel: 'Rencana pengembangan usaha',
-  planItems: [
-    {
-      label: 'Angkutan laut barang umum',
-      points: ['Pengoperasian kapal sewa secara Freight Charter.', 'Penambahan armada kapal.'],
-    },
-    {
-      label: 'Angkutan laut penumpang',
-      points: ['Operator kapal sewa untuk penumpang.', 'Operator kapal milik untuk penumpang.'],
-    },
-  ],
   note: 'Ketentuan akhir charter mengikuti kesepakatan para pihak.',
   items: [
     {
@@ -116,6 +105,23 @@ export const services = {
       ],
       template: 'freightCharter',
       cta: 'Minta penawaran Freight Charter',
+    },
+  ],
+} as const
+
+export const upcoming = {
+  titleLead: 'Segera',
+  titleAccent: 'Hadir.',
+  intro:
+    'Rencana pengembangan usaha PT Teratai Sejahtera Line mencakup perluasan layanan angkutan laut untuk barang umum dan penumpang.',
+  groups: [
+    {
+      label: 'Angkutan laut barang umum',
+      points: ['Pengoperasian kapal sewa secara Freight Charter.', 'Penambahan armada kapal.'],
+    },
+    {
+      label: 'Angkutan laut penumpang',
+      points: ['Operator kapal sewa untuk penumpang.', 'Operator kapal milik untuk penumpang.'],
     },
   ],
 } as const

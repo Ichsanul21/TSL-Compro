@@ -54,7 +54,8 @@ Satu halaman di `/`. Navigasi anchor.
 | `#top` | Hero | Posisi dan ajakan utama |
 | `#tentang` | Tentang | Siapa TSL dan cara TSL memandang pekerjaannya |
 | `#kapabilitas` | Kapabilitas | Apa yang dioperasikan, tanpa daftar per kapal |
-| `#layanan` | Layanan | Dua cara bekerja sama |
+| `#layanan` | Layanan | Skema charter yang berjalan |
+| `#segera-hadir` | Segera Hadir | Rencana pengembangan usaha, di luar layanan aktif |
 | `#grup` | Grup | Afiliasi PT Bunga Teratai, PT Syukur Bersaudara, dan PT Tata Armada |
 | `#kontak` | Kontak | Ajakan membahas muatan lewat WhatsApp |
 
@@ -92,21 +93,27 @@ Satu halaman di `/`. Navigasi anchor.
 - Latar gradient biru `#1c4f93` ke `#0a2145`, ghost huruf `charter`, ombak ke Ghost white.
 - Judul "Skema Charter Tugboat dan Tongkang." dengan aksen blush cyan.
 - Dua bab bergantian kiri-kanan: Time Charter dan Freight Charter. Deskripsi storytelling, poin praktis, pill CTA putih dan outline.
-- Blok "Rencana pengembangan usaha" dari company profile: angkutan laut barang umum (kapal sewa Freight Charter, penambahan armada) dan angkutan laut penumpang (operator kapal sewa dan kapal milik). Ditampilkan sebagai rencana, bukan layanan aktif.
+- Hanya memuat skema charter yang berjalan: Time Charter dan Freight Charter. Rencana pengembangan usaha dipisahkan ke segmen Segera Hadir.
 
-### 7.6 Grup
+### 7.6 Segera Hadir
+
+- Segmen terpisah `#segera-hadir` setelah Layanan, di luar navbar, dengan latar blush cyan `#e8f5fc` dan judul "Segera Hadir."
+- Isi dari company profile: angkutan laut barang umum (pengoperasian kapal sewa secara Freight Charter, penambahan armada kapal) dan angkutan laut penumpang (operator kapal sewa dan operator kapal milik untuk penumpang).
+- Ditampilkan sebagai rencana pengembangan, bukan layanan aktif. Ombak dari Layanan ke blush cyan, lalu ke Ghost white menuju Grup.
+
+### 7.7 Grup
 
 - Latar Ghost white. Judul "Didukung Galangan Kapal di Samarinda." dengan aksen biru.
 - Paragraf afiliasi PT Bunga Teratai, PT Syukur Bersaudara (galangan kapal), dan PT Tata Armada. Tautan pill "Lihat PT Syukur Bersaudara".
 - Orbit elips cyan dengan lingkaran tengah foto duotone cyan, pil "TSL · Samarinda", tiga label afiliasi: galangan kapal PT Syukur Bersaudara sejak 2002, afiliasi pelayaran PT Bunga Teratai, komisaris PT Tata Armada Bersama. Ombak ke blush.
 
-### 7.7 Kontak
+### 7.8 Kontak
 
 - Latar blush cyan `#e8f5fc`. Judul "Konsultasi Charter Tugboat dan Tongkang." dengan aksen biru. Busur biru dan badge samar di latar. Field `<select id="kebutuhan">` memakai label formal, termasuk "Cek ketersediaan armada" dan "Konsultasi kebutuhan lain".
 - Field `<select id="kebutuhan">` bergaris bawah, label terlihat. Lima opsi. Deskripsi dan pill CTA WhatsApp dinamis.
 - Kanan: alamat lengkap Jl. Mulawarman No. 23 RT 04, Kelurahan Pelabuhan, Kecamatan Samarinda Kota, Samarinda, Kalimantan Timur, link Google Maps, nomor `+62 812-5807-0694`. Email belum ada, tidak ditampilkan. Ombak ke biru footer.
 
-### 7.8 Footer
+### 7.9 Footer
 
 - Gradient biru `#1b4d8f` ke `#0f2e5c`, teks putih.
 - Tiga kelompok: logo lockup resmi di plate paper dan alamat, navigasi, tautan afiliasi dengan catatan tiga perusahaan afiliasi.

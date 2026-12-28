@@ -2,7 +2,7 @@ export type WaveTone =
   | 'toPaper'
   | 'toMist'
   | 'toDeep'
-  | 'toPaperFromDeep'
+  | 'toBlushFromDeep'
   | 'toBlush'
   | 'toFooter'
 
@@ -55,8 +55,8 @@ const presets: Record<WaveTone, WavePreset> = {
     fills: ['#bfe4f6', '#6fb5e2', '#1c4f93'],
     paths: lens,
   },
-  toPaperFromDeep: {
-    fills: ['#5f8fc4', '#dbeaf8', '#f8f8ff'],
+  toBlushFromDeep: {
+    fills: ['#5f8fc4', '#c9e7f8', '#e8f5fc'],
     paths: crest,
   },
   toBlush: {

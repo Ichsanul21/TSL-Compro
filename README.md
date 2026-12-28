@@ -54,6 +54,7 @@ docs/
 | `#tentang` | Tentang: siapa TSL dan cara TSL memandang pekerjaannya |
 | `#kapabilitas` | Kapabilitas: jenis armada tugboat dan tongkang beserta kapasitas |
 | `#layanan` | Layanan: Time Charter dan Freight Charter |
+| `#segera-hadir` | Segera Hadir: rencana pengembangan usaha, segmen terpisah di luar navbar |
 | `#grup` | Grup: afiliasi PT Bunga Teratai, PT Syukur Bersaudara, dan PT Tata Armada |
 | `#kontak` | Kontak: pemilih kebutuhan dan WhatsApp |
 

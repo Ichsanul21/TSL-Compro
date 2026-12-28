@@ -54,11 +54,11 @@ src/
   data/content.ts
   lib/whatsapp.ts
   components/{Navbar,Footer,WaButton,Wave,TowlineOverlay}.tsx
-  sections/{Hero,About,Kapabilitas,Layanan,Grup,Kontak}.tsx
+  sections/{Hero,About,Kapabilitas,Layanan,SegeraHadir,Grup,Kontak}.tsx
 docs/{DESIGN.md,PRD.md,FLEET.md,PLAN.md}
 ```
 
-Satu halaman, navigasi anchor: `#top`, `#tentang`, `#kapabilitas`, `#layanan`, `#grup`, `#kontak`.
+Satu halaman, navigasi anchor: `#top`, `#tentang`, `#kapabilitas`, `#layanan`, `#grup`, `#kontak`. Ada segmen tambahan `#segera-hadir` di antara Layanan dan Grup, di luar navbar.
 
 ## Aturan konten (wajib)
 
@@ -144,7 +144,7 @@ Token di `src/index.css`:
 
 - `npm run build` lolos tanpa error dan menghasilkan `dist/index.html`.
 - `npm run qa` lolos; cek 360, 390, 768, 1024, 1440.
-- QA mengecek 6 section, 0 form/input, 1 select, 7 tautan WA, gambar dengan alt, tanpa overflow, target sentuh minimal 44px, pill navbar mengecil setelah scroll.
+- QA mengecek 6 section inti dan segmen `#segera-hadir`, 0 form/input, 1 select, 7 tautan WA, gambar dengan alt, tanpa overflow, target sentuh minimal 44px, pill navbar mengecil setelah scroll.
 - Jalankan Lighthouse mobile bila tersedia dan laporkan angka apa adanya. Jangan klaim skor tanpa mengukur.
 - Jalankan Delivery Gate antislop dan laporkan PASS/FAIL per item.
 - Perbarui checklist di `docs/PLAN.md`.
