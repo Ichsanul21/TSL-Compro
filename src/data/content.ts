@@ -23,13 +23,12 @@ export const hero = {
   titleLead: 'Tugboat dan Tongkang',
   titleAccent: 'Samarinda.',
   subtitle:
-    'PT Teratai Sejahtera Line melayani charter tugboat dan tongkang untuk angkutan batu bara dan muatan curah dari Sungai Mahakam, Samarinda, Kalimantan Timur.',
+    'PT Teratai Sejahtera Line melayani charter tugboat dan tongkang untuk angkutan batu bara dari Sungai Mahakam, Samarinda, Kalimantan Timur.',
   ctaPrimary: 'Ceritakan muatan Anda',
   ctaSecondary: 'Ikuti alurnya',
   ctaSecondaryHref: '#tentang',
-  note: 'Tidak ada form di sini. Pilih kebutuhan charter di bagian kontak. Pesan WhatsApp disiapkan untuk Anda.',
-  photoAlt: 'Tugboat dan tongkang untuk angkutan muatan curah di perairan Indonesia',
-  photoCaption: 'Ilustrasi suasana: tugboat dan tongkang untuk angkutan batu bara dan muatan curah.',
+  photoAlt: 'Tugboat dan tongkang untuk angkutan batu bara di perairan Indonesia',
+  photoCaption: 'Ilustrasi suasana: tugboat dan tongkang untuk angkutan batu bara.',
   photoCredit: 'Foto: PT Syukur Bersaudara',
   stats: [
     { value: '1 set', label: 'Tugboat + tongkang' },
@@ -62,7 +61,7 @@ export const capability = {
   titleAccent: 'Satu Tarikan.',
   paragraphs: [
     'Tugboat memberi tenaga. Tongkang memberi ruang. Kami tidak menyajikan daftar panjang kapal. Kekuatan kami ada pada satu set tugboat dan tongkang yang bekerja bersama.',
-    'Satu set ini melayani pengangkutan batu bara dan muatan curah dari sungai ke laut. Kapasitasnya cukup untuk kebutuhan industri, tanpa rantai koordinasi berlapis.',
+    'Satu set ini melayani pengangkutan batu bara dari sungai ke laut. Kapasitasnya cukup untuk kebutuhan industri, tanpa rantai koordinasi berlapis.',
   ],
   summaryLabel: 'Ringkasan armada',
   rows: [
@@ -87,7 +86,7 @@ export const services = {
       name: 'Time Charter',
       idName: 'Sewa waktu',
       description:
-        'Time Charter cocok untuk pengangkutan batu bara atau muatan curah yang berulang dan butuh kepastian jangka panjang. Kapal menjadi bagian dari rencana operasi Anda selama periode yang disepakati.',
+        'Time Charter cocok untuk pengangkutan batu bara yang berulang dan butuh kepastian jangka panjang. Kapal menjadi bagian dari rencana operasi Anda selama periode yang disepakati.',
       points: [
         'Charterer menanggung bahan bakar dan biaya operasional harian.',
         'Pemilik menyediakan kapal, kru, dan perawatan.',
@@ -105,7 +104,7 @@ export const services = {
       points: [
         'Biaya dihitung berdasarkan muatan atau perjalanan yang disepakati.',
         'Pemilik menjalankan operasional kapal selama perjalanan tersebut.',
-        'Cocok untuk pengiriman spot batu bara dan muatan curah yang rute serta laycannya jelas.',
+        'Cocok untuk pengiriman spot batu bara yang rute serta laycannya jelas.',
       ],
       template: 'freightCharter',
       cta: 'Minta penawaran Freight Charter',
@@ -155,20 +154,20 @@ export const contact = {
       value: 'availability',
       label: 'Cek ketersediaan set',
       description:
-        'Satu set tugboat dan tongkang. Cek posisi dan jadwal untuk rencana pengangkutan batu bara atau muatan curah Anda.',
+        'Satu set tugboat dan tongkang. Cek posisi dan jadwal untuk rencana pengangkutan batu bara Anda.',
       cta: 'Tanya ketersediaan via WhatsApp',
     },
     {
       value: 'timeCharter',
       label: 'Penawaran Time Charter',
       description:
-        'Sewa tugboat dan tongkang untuk periode tertentu. Cocok untuk pengangkutan batu bara dan muatan curah berulang.',
+        'Sewa tugboat dan tongkang untuk periode tertentu. Cocok untuk pengangkutan batu bara berulang.',
       cta: 'Minta penawaran Time Charter',
     },
     {
       value: 'freightCharter',
       label: 'Penawaran Freight Charter',
-      description: 'Charter tongkang untuk rute dan laycan tertentu. Cocok untuk pengiriman spot batu bara atau muatan curah.',
+      description: 'Charter tongkang untuk rute dan laycan tertentu. Cocok untuk pengiriman spot batu bara.',
       cta: 'Minta penawaran Freight Charter',
     },
     {

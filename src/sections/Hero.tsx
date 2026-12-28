@@ -53,8 +53,6 @@ export function Hero() {
             </a>
           </div>
 
-          <p className="mt-5 max-w-[31rem] text-sm leading-relaxed text-steel">{hero.note}</p>
-
           <dl className="mt-8 grid max-w-[32rem] grid-cols-2 gap-x-6 gap-y-4 border-t border-ink/15 pt-5 lg:hidden">
             {stats.map((stat) => (
               <div key={stat.label}>

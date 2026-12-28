@@ -75,7 +75,7 @@ Catatan QA 27 Desember 2026:
 - Layanan memakai gradient deep blue `#1c4f93` ke `#0a2145`; Footer memakai `#1b4d8f` ke `#0f2e5c`.
 - Ombak SVG tiga lapis dengan enam bentuk berbeda, bergerak mengikuti scroll. Garis tarik cyan di tepi kanan. Semua gerak scroll-linked dan mati di reduced motion.
 - Logo resmi klien dipasang: `logo-tsl-mark.png` di Navbar dan OG, `logo-tsl.png` di plate paper Footer. Favicon, apple-touch-icon, dan icon-512 dibuat dari emblem logo dengan latar Ghost white.
-- Copywriting diarahkan ke SEO natural: H1 "Tugboat dan Tongkang Samarinda.", H2 tiap section memuat istilah charter tugboat dan tongkang, pelayaran Samarinda, galangan kapal, batu bara, dan muatan curah. Meta title, description, OG, dan JSON-LD diperbarui. Istilah teknis armada tetap ringkasan set. OG image di-render ulang.
+- Copywriting diarahkan ke SEO natural: H1 "Tugboat dan Tongkang Samarinda.", H2 tiap section memuat istilah charter tugboat dan tongkang, pelayaran Samarinda, galangan kapal, dan batu bara. Meta title, description, OG, dan JSON-LD diperbarui. Istilah teknis armada tetap ringkasan set. OG image di-render ulang.
 - QA PASS: 6 section, 0 form/input, 1 select, 7 tautan WA, 7 gambar dengan alt, tanpa overflow 360 sampai 1440, target sentuh minimal 44px, pill navbar mengecil saat scroll.
 - LCP, INP, CLS belum diukur.
 

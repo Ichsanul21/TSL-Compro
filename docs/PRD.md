@@ -19,13 +19,13 @@ Tanpa backend, tanpa form, tanpa input pengunjung. Konten dibundel saat build da
 
 ## 3. Audiens
 
-1. Charterer dan tim procurement (utama): perusahaan batu bara, nikel, material curah, trader, pemilik kargo.
+1. Charterer dan tim procurement (utama): perusahaan batu bara, nikel, komoditas industri, trader, pemilik kargo.
 2. Mitra logistik dan agen (sekunder).
 3. Kandidat kru (sekunder).
 
 ## 4. Positioning
 
-> Tugboat dan tongkang untuk muatan curah dari Samarinda. Satu set yang dikelola sendiri, didukung galangan kapal grup.
+> Tugboat dan tongkang untuk angkutan batu bara dari Samarinda. Satu set yang dikelola sendiri, didukung galangan kapal grup.
 
 Boleh diklaim: nama, alamat, bidang usaha, satu set armada (1 tugboat dan 1 tongkang), ringkasan tenaga 2 x 829 HP, panjang tongkang 300 ft, kapasitas estimasi `±7.500 MT*`, keanggotaan Bunga Teratai Group, hubungan dengan PT Syukur Bersaudara.
 
@@ -68,7 +68,7 @@ Satu halaman di `/`. Navigasi anchor.
 ### 7.2 Hero
 
 - Latar Ghost white `#f8f8ff`. Gaya poster editorial dengan kolase tiga lingkaran foto.
-- Kiri: headline "Tugboat dan Tongkang" ink + "Samarinda." biru `brand-strong`, subcopy storytelling yang memuat charter tugboat dan tongkang, angkutan batu bara, muatan curah, Sungai Mahakam, Kalimantan Timur, pill CTA "Ceritakan muatan Anda" dan "Ikuti alurnya", catatan.
+- Kiri: headline "Tugboat dan Tongkang" ink + "Samarinda." biru `brand-strong`, subcopy storytelling yang memuat charter tugboat dan tongkang, angkutan batu bara, Sungai Mahakam, Kalimantan Timur, pill CTA "Ceritakan muatan Anda" dan "Ikuti alurnya".
 - Kanan: lingkaran besar foto natural, lingkaran sedang duotone cyan, lingkaran kecil duotone biru tua, badge bundar "1 set" bergaris putus, ghost `117°`, garis vertikal tipis, caption data (koordinat, armada 1 set, 2 × 829 HP, 300 ft, ±7.500 MT*), kredit foto. Tanpa huruf pojok.
 - Mobile: teks, fakta 2x2, kolase, kredit.
 - Ombak tiga lapis di bawah. Gerak scroll: lingkaran drift beda kecepatan, ghost geser, badge berputar, foto zoom.
@@ -83,7 +83,7 @@ Satu halaman di `/`. Navigasi anchor.
 ### 7.4 Kapabilitas
 
 - Latar mist `#eaf1f8`. Judul "Satu Set Tugboat dan Tongkang, Satu Tarikan." dengan aksen biru.
-- Dua paragraf: tugboat memberi tenaga, tongkang memberi ruang; satu set bekerja bersama untuk pengangkutan batu bara dan muatan curah.
+- Dua paragraf: tugboat memberi tenaga, tongkang memberi ruang; satu set bekerja bersama untuk pengangkutan batu bara.
 - Foto arch natural di kanan. Diagram TUGBOAT dan TONGKANG dihubungkan kurva cyan dengan pil "1 SET", ghost `1:1`, nilai tenaga, panjang, kapasitas sebagai anotasi. CTA "Tanya ketersediaan set".
 - Tidak ada nama atau spesifikasi per kapal di UI. Data per kapal di `docs/FLEET.md`.
 
@@ -136,8 +136,8 @@ Satu halaman di `/`. Navigasi anchor.
 ## 10. SEO dan teknis
 
 - Title: `PT Teratai Sejahtera Line | Charter Tugboat dan Tongkang Samarinda`.
-- Meta description fokus charter tugboat dan tongkang di Samarinda, Kalimantan Timur, untuk angkutan batu bara dan muatan curah.
-- JSON-LD Organization dengan parentOrganization Bunga Teratai Group, url, logo, areaServed Kalimantan Timur, dan knowsAbout charter tugboat, charter tongkang, angkutan batu bara, muatan curah, Time Charter, Freight Charter. Tanpa data per kapal.
+- Meta description fokus charter tugboat dan tongkang di Samarinda, Kalimantan Timur, untuk angkutan batu bara.
+- JSON-LD Organization dengan parentOrganization Bunga Teratai Group, url, logo, areaServed Kalimantan Timur, dan knowsAbout charter tugboat, charter tongkang, angkutan batu bara, Time Charter, Freight Charter. Tanpa data per kapal.
 - OG image 1200x630 mengikuti hero putih, headline dua warna biru, arc biru muda, foto, logo resmi, dan headline "Tugboat dan Tongkang Samarinda."
 - Canonical dan URL absolut ditambahkan setelah domain ada.
 - Font di-host sendiri lewat `@fontsource-variable`. Build static `dist/`.
