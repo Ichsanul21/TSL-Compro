@@ -194,6 +194,5 @@ export const contact = {
 } as const
 
 export const footer = {
-  note: 'Pelayaran tugboat dan tongkang di Samarinda, Kalimantan Timur. Situs statis tanpa form dan tanpa penyimpanan data pengunjung.',
   groupLinkLabel: 'Syukur Bersaudara',
 } as const

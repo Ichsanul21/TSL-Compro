@@ -108,7 +108,7 @@ Satu halaman di `/`. Navigasi anchor.
 ### 7.8 Footer
 
 - Gradient biru `#1b4d8f` ke `#0f2e5c`, teks putih.
-- Tiga kelompok: logo lockup resmi di plate paper dan alamat, navigasi, tautan grup dan catatan situs statis.
+- Tiga kelompok: logo lockup resmi di plate paper dan alamat, navigasi, tautan grup.
 
 ## 8. Kebutuhan fungsional
 

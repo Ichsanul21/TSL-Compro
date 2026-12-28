@@ -49,7 +49,6 @@ export function Footer() {
               {footer.groupLinkLabel}
               <ArrowUpRight size={15} strokeWidth={2} aria-hidden="true" />
             </a>
-            <p className="mt-2 max-w-[18rem] text-xs leading-relaxed text-white/85">{footer.note}</p>
           </div>
         </div>
 
