@@ -1,8 +1,8 @@
 export type WaveTone =
   | 'toPaper'
   | 'toMist'
-  | 'toWine'
-  | 'toPaperFromWine'
+  | 'toDeep'
+  | 'toPaperFromDeep'
   | 'toBlush'
   | 'toFooter'
 
@@ -44,27 +44,27 @@ const ripples: [string, string, string] = [
 
 const presets: Record<WaveTone, WavePreset> = {
   toPaper: {
-    fills: ['#ff8a80', '#fff1f1', '#f8f8ff'],
+    fills: ['#7cc7ea', '#c6e6f7', '#f8f8ff'],
     paths: rolling,
   },
   toMist: {
-    fills: ['#ffc9c4', '#ff8a80', '#eeeef8'],
+    fills: ['#8fd0ef', '#c2e3f5', '#eaf1f8'],
     paths: sweep,
   },
-  toWine: {
-    fills: ['#f6d7da', '#c98d95', '#5d0d14'],
+  toDeep: {
+    fills: ['#bfe4f6', '#6fb5e2', '#1c4f93'],
     paths: lens,
   },
-  toPaperFromWine: {
-    fills: ['#a36e76', '#f0dfe2', '#f8f8ff'],
+  toPaperFromDeep: {
+    fills: ['#5f8fc4', '#dbeaf8', '#f8f8ff'],
     paths: crest,
   },
   toBlush: {
-    fills: ['#ff9c95', '#ffc9c4', '#fff1f1'],
+    fills: ['#8fd0ef', '#cfeaf8', '#e8f5fc'],
     paths: ripples,
   },
   toFooter: {
-    fills: ['#ff9c95', '#ffe4e2', '#c50000'],
+    fills: ['#69b9e3', '#c6e6f7', '#1b4d8f'],
     paths: lens,
   },
 }

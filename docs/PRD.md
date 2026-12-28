@@ -60,55 +60,55 @@ Satu halaman di `/`. Navigasi anchor.
 
 ### 7.1 Navbar
 
-- Fixed di atas halaman, berupa pill mengambang `rounded-full bg-paper` dengan lebar maksimal 1280px, tinggi 72px, margin atas 16px, dan shadow lembut. Hover link memakai pill merah muda `brand-soft-2`.
+- Fixed di atas halaman, berupa pill mengambang `rounded-full bg-paper` dengan lebar maksimal 1280px, tinggi 72px, margin atas 16px, dan shadow lembut. Hover link memakai pill cyan muda `brand-soft-2`.
 - Setelah scroll 32px, pill mengecil ke lebar maksimal 1180px dan tinggi 64px, shadow menguat. Transisi 300ms ease-out. Perilaku sama dengan navbar situs PT Bunga Teratai.
-- Kiri: wordmark `TSL.` merah dan nama perusahaan. Tengah: Tentang, Kapabilitas, Layanan, Grup, Kontak dengan hover pill blush. Kanan: pill CTA "Minta penawaran".
+- Kiri: emblem resmi `logo-tsl-mark.png` dan nama PT Teratai Sejahtera Line. Tengah: Tentang, Kapabilitas, Layanan, Grup, Kontak dengan hover pill blush. Kanan: pill CTA "Minta penawaran".
 - Mobile: tombol menu bulat. Panel menu berupa kartu `rounded-[1.75rem]` di bawah pill, link bulat, CTA penuh. Escape menutup dan fokus kembali ke pemicu.
 
 ### 7.2 Hero
 
 - Latar Ghost white `#f8f8ff`. Gaya poster editorial dengan kolase tiga lingkaran foto.
-- Kiri: headline "Menuntun dari" ink + "Mahakam." merah, subcopy storytelling, pill CTA "Ceritakan muatan Anda" dan "Ikuti alurnya", catatan.
-- Kanan: lingkaran besar foto natural, lingkaran sedang duotone merah, lingkaran kecil duotone merah tua, badge bundar "1 set" bergaris putus, ghost `117°`, garis vertikal tipis, caption data (koordinat, armada 1 set, 2 × 829 HP, 300 ft, ±7.500 MT*), kredit foto. Tanpa huruf pojok.
+- Kiri: headline "Menuntun dari" ink + "Mahakam." biru `brand-strong`, subcopy storytelling, pill CTA "Ceritakan muatan Anda" dan "Ikuti alurnya", catatan.
+- Kanan: lingkaran besar foto natural, lingkaran sedang duotone cyan, lingkaran kecil duotone biru tua, badge bundar "1 set" bergaris putus, ghost `117°`, garis vertikal tipis, caption data (koordinat, armada 1 set, 2 × 829 HP, 300 ft, ±7.500 MT*), kredit foto. Tanpa huruf pojok.
 - Mobile: teks, fakta 2x2, kolase, kredit.
 - Ombak tiga lapis di bawah. Gerak scroll: lingkaran drift beda kecepatan, ghost geser, badge berputar, foto zoom.
 
 ### 7.3 Tentang
 
-- Judul: "Air tidak bisa diburu-buru. Tapi bisa dibaca." dengan aksen merah.
+- Judul: "Air tidak bisa diburu-buru. Tapi bisa dibaca." dengan aksen biru.
 - Lead besar dan paragraf pendukung tentang TSL di tepi Mahakam, satu set yang dikenal baik, dirawat dalam ekosistem grup.
-- Kanan: foto arch natural, lingkaran duotone merah menumpuk, caption koordinat, kredit.
+- Kanan: foto arch natural, lingkaran duotone cyan menumpuk, caption koordinat, kredit.
 - Empat fakta perusahaan bergaris atas: Bidang, Basis, Grup, Armada. Tautan "Lihat kapabilitas kami". Ombak ke mist.
 
 ### 7.4 Kapabilitas
 
-- Latar mist `#eeeef8`. Judul "Satu tugboat. Satu tongkang. Satu tarikan." dengan aksen merah.
+- Latar mist `#eaf1f8`. Judul "Satu tugboat. Satu tongkang. Satu tarikan." dengan aksen biru.
 - Dua paragraf: tugboat memberi tenaga, tongkang memberi ruang; satu set bekerja bersama.
-- Foto arch natural di kanan. Diagram TUGBOAT dan TONGKANG dihubungkan kurva merah dengan pil "1 SET", ghost `1:1`, nilai tenaga, panjang, kapasitas sebagai anotasi. CTA "Tanya ketersediaan set".
+- Foto arch natural di kanan. Diagram TUGBOAT dan TONGKANG dihubungkan kurva cyan dengan pil "1 SET", ghost `1:1`, nilai tenaga, panjang, kapasitas sebagai anotasi. CTA "Tanya ketersediaan set".
 - Tidak ada nama atau spesifikasi per kapal di UI. Data per kapal di `docs/FLEET.md`.
 
 ### 7.5 Layanan
 
-- Latar gradient wine `#5d0d14` ke `#38070c` (beda shade dari merah footer), ghost huruf `charter`, ombak ke Ghost white.
-- Judul "Dua ritme, satu tujuan." dengan aksen blush.
+- Latar gradient biru `#1c4f93` ke `#0a2145`, ghost huruf `charter`, ombak ke Ghost white.
+- Judul "Dua ritme, satu tujuan." dengan aksen blush cyan.
 - Dua bab bergantian kiri-kanan: Time Charter dan Freight Charter. Deskripsi storytelling, poin praktis, pill CTA putih dan outline.
 
 ### 7.6 Grup
 
-- Latar Ghost white. Judul "Yang menuntun. Yang menjaga." dengan aksen merah.
+- Latar Ghost white. Judul "Yang menuntun. Yang menjaga." dengan aksen biru.
 - Paragraf Bunga Teratai Group dan PT Syukur Bersaudara. Tautan pill "Lihat PT Syukur Bersaudara".
-- Orbit elips merah dengan lingkaran tengah foto duotone merah, pil "TSL · Samarinda", label induk dan galangan. Ombak ke blush.
+- Orbit elips cyan dengan lingkaran tengah foto duotone cyan, pil "TSL · Samarinda", label induk dan galangan. Ombak ke blush.
 
 ### 7.7 Kontak
 
-- Latar blush `#fff1f1`. Judul "Ada muatan yang menunggu berangkat?" dengan aksen merah. Busur merah dan badge samar di latar.
+- Latar blush cyan `#e8f5fc`. Judul "Ada muatan yang menunggu berangkat?" dengan aksen biru. Busur biru dan badge samar di latar.
 - Field `<select id="kebutuhan">` bergaris bawah, label terlihat. Lima opsi. Deskripsi dan pill CTA WhatsApp dinamis.
-- Kanan: alamat, link Google Maps, nomor `+62 812-5807-0694`, catatan. Email belum ada, tidak ditampilkan. Ombak ke merah footer.
+- Kanan: alamat, link Google Maps, nomor `+62 812-5807-0694`, catatan. Email belum ada, tidak ditampilkan. Ombak ke biru footer.
 
 ### 7.8 Footer
 
-- Gradient merah `#c50000` ke `#a30000`, teks putih.
-- Tiga kelompok: wordmark dan alamat, navigasi, tautan grup dan catatan situs statis.
+- Gradient biru `#1b4d8f` ke `#0f2e5c`, teks putih.
+- Tiga kelompok: logo lockup resmi di plate paper dan alamat, navigasi, tautan grup dan catatan situs statis.
 
 ## 8. Kebutuhan fungsional
 
@@ -127,7 +127,7 @@ Satu halaman di `/`. Navigasi anchor.
 | Data per kapal | Ada untuk internal, tidak tampil di UI | `docs/FLEET.md` |
 | Foto suasana | Ada, dokumentasi PT Syukur Bersaudara dari `syukurbersaudara.id` | `CREDITS.md` |
 | Foto asli kapal | Belum ada | Klien |
-| Logo resmi | Belum ada, wordmark teks | Klien |
+| Logo resmi | Ada dari klien: `logo-tsl.png`, `logo-tsl-mark.png`, favicon turunan | `CREDITS.md` |
 | WhatsApp | Ada: 6281258070694 | Klien |
 | Domain, email, jam kerja | Belum ada | Klien |
 | Konfirmasi layanan, rute, sertifikasi | Belum ada | Klien |
@@ -138,7 +138,7 @@ Satu halaman di `/`. Navigasi anchor.
 - Title: `PT Teratai Sejahtera Line | Tugboat dan Tongkang Samarinda`.
 - Meta description fokus perusahaan pelayaran dan satu set tugboat dan tongkang.
 - JSON-LD Organization dengan parentOrganization Bunga Teratai Group. Tanpa data per kapal.
-- OG image 1200x630 mengikuti hero putih, headline dua warna, arc merah, foto.
+- OG image 1200x630 mengikuti hero putih, headline dua warna biru, arc biru muda, foto, dan logo resmi.
 - Canonical dan URL absolut ditambahkan setelah domain ada.
 - Font di-host sendiri lewat `@fontsource-variable`. Build static `dist/`.
 
@@ -146,7 +146,7 @@ Satu halaman di `/`. Navigasi anchor.
 
 - Time Charter dan Freight Charter adalah layanan yang ditawarkan. Perlu konfirmasi.
 - Foto suasana memakai dokumentasi PT Syukur Bersaudara dari `syukurbersaudara.id` sampai foto asli TSL tersedia.
-- Domain, email, jam kerja, logo, rute, sertifikasi masih kosong.
+- Domain, email, jam kerja, rute, sertifikasi masih kosong. Logo resmi sudah tersedia dari klien.
 
 ## 12. Kriteria penerimaan v1
 

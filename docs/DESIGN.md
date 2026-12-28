@@ -1,25 +1,32 @@
 # DESIGN.md: Arus
 
-Versi: 7.0
+Versi: 8.0
 Berlaku untuk: situs TSL (satu halaman, satu-satunya desain)
 Prinsip: impeccable craft floor
 
 ## Design Read
 
-Reading this as: company profile pelayaran untuk charterer dan tim procurement, dengan bahasa editorial-poster merah di atas ghost white, dial ENERGY 3 / RHYTHM 3 / MOTION 2.
+Reading this as: company profile pelayaran untuk charterer dan tim procurement, dengan bahasa editorial-poster biru di atas ghost white, dial ENERGY 3 / RHYTHM 3 / MOTION 2.
 
 ## Arah
 
-Referensi visual: poster editorial dengan foto lingkaran bertumpuk, huruf raksasa samar di belakangnya, garis vertikal tipis, caption kecil, latar terang. Warna diambil dari `syukurbersaudara.id`: Ghost white, merah sinyal, slate untuk teks.
+Referensi visual: poster editorial dengan foto lingkaran bertumpuk, huruf raksasa samar di belakangnya, garis vertikal tipis, caption kecil, latar terang. Warna diambil dari logo resmi PT Teratai Sejahtera Line: ghost white, biru `#1f4e9c`, cyan `#00a3e0`, abu `#4c6179`.
 
-Ide pengikat: **satu aliran merah dari atas ke bawah.** Halaman mengikuti arus sungai ke laut, bukan tumpukan kartu.
+Ide pengikat: **satu aliran biru dari atas ke bawah.** Halaman mengikuti arus sungai ke laut, bukan tumpukan kartu.
 
-- Hero editorial: kolase tiga lingkaran foto (satu warna asli, dua duotone merah), ghost `117°`, garis vertikal tipis, caption data di sekitar lingkaran, badge bundar "1 set". Tanpa huruf pojok.
-- Foto duotone merah: container berlatar merah, gambar grayscale dengan `mix-blend-mode: multiply`.
+- Hero editorial: kolase tiga lingkaran foto (satu warna asli, dua duotone biru dan cyan), ghost `117°`, garis vertikal tipis, caption data di sekitar lingkaran, badge bundar "1 set". Tanpa huruf pojok.
+- Foto duotone: container berlatar cyan atau biru, gambar grayscale dengan `mix-blend-mode: multiply`.
 - Transisi antar-section: ombak SVG tiga lapis dengan enam bentuk berbeda (rolling, sweep, lensa, crest, ripples) yang bergeser mengikuti scroll.
-- Garis tarik merah muda di tepi kanan seluruh halaman menggambar mengikuti scroll.
+- Garis tarik cyan di tepi kanan seluruh halaman menggambar mengikuti scroll.
 - Tidak ada kartu kotak. Tombol, chip, dan link memakai pill atau garis bawah. Foto memakai bidang lengkung: lingkaran, arch `rounded-t-full`.
-- Tidak ada section gelap. Latar hanya Ghost white, mist, blush, merah, dan wine.
+- Latar terang memakai Ghost white, mist, dan blush cyan. Dua bidang biru gelap dipakai di Layanan dan Footer sebagai penyeimbang.
+
+## Logo
+
+- `public/logo-tsl.png`: lockup lengkap TSL dengan teks TERATAI SEJAHTERA LINE, latar transparan. Dipakai di Footer dan OG image.
+- `public/logo-tsl-mark.png`: emblem TSL tanpa teks, latar transparan. Dipakai di Navbar dan OG image.
+- `public/favicon.png` (64x64), `public/apple-touch-icon.png` (180x180), `public/icon-512.png` (512x512): emblem TSL di atas kanvas Ghost white.
+- Logo berasal dari klien. Jangan mengarang logo lain, jangan mengubah proporsi, dan jangan memberi warna ulang di luar file resmi.
 
 ## Palet
 
@@ -29,26 +36,26 @@ Ide pengikat: **satu aliran merah dari atas ke bawah.** Halaman mengikuti arus s
   --font-mono: "JetBrains Mono Variable", monospace;
 
   --color-paper: #f8f8ff;       /* Ghost white */
-  --color-mist: #eeeef8;        /* tulang lebih tua */
-  --color-blush: #fff1f1;       /* merah muda syukurbersaudara */
-  --color-blush-deep: #ffe4e2;
-  --color-ink: #0f172a;
-  --color-ink-soft: #334155;
-  --color-brand: #f40001;
-  --color-brand-strong: #c50000;
-  --color-brand-dark: #9c0000;
-  --color-brand-soft: #ff8a80;
-  --color-brand-soft-2: #ffc9c4;
-  --color-brand-tint: #fff1f1;
-  --color-wine: #5d0d14;        /* shade merah khusus section Layanan */
-  --color-wine-deep: #38070c;
-  --color-steel: #475569;
-  --color-steel-light: #64748b;
-  --color-line: #e3e3f0;
+  --color-mist: #eaf1f8;        /* biru abu terang */
+  --color-blush: #e8f5fc;       /* cyan sangat terang */
+  --color-blush-deep: #d2eaf7;
+  --color-ink: #122033;
+  --color-ink-soft: #2f3f54;
+  --color-brand: #00a3e0;       /* cyan dari gelombang logo */
+  --color-brand-strong: #1f4e9c; /* biru logo untuk teks dan tombol */
+  --color-brand-dark: #163a78;
+  --color-brand-soft: #5cc4ec;
+  --color-brand-soft-2: #aadcf4;
+  --color-brand-tint: #e8f5fc;
+  --color-deep: #1c4f93;        /* awal gradient Layanan */
+  --color-deep-2: #0a2145;
+  --color-steel: #4c6179;
+  --color-steel-light: #6d8299;
+  --color-line: #dbe6f1;
 }
 ```
 
-Kontras: ink di paper sangat tinggi; steel di paper lolos; `brand-strong` di paper lolos untuk teks normal; `brand` di atas paper hanya untuk display besar; putih di `brand-strong` 6,22:1; putih 85% di `brand-strong` masih lolos untuk teks kecil. Di latar merah dan wine, hindari teks putih di bawah 85%. Section Layanan memakai wine `#5d0d14` ke `#38070c`, bukan merah sinyal, agar beda shade dari footer dan aksen merah.
+Kontras: ink di paper sangat tinggi; steel di paper lolos; `brand-strong` `#1f4e9c` di paper lolos untuk teks normal; `brand` cyan `#00a3e0` di atas paper hanya untuk aksen, garis, dan display besar; putih di `brand-strong` lolos untuk teks dan tombol. Di latar biru gelap, hindari teks putih di bawah 85%. Section Layanan memakai gradient `#1c4f93` ke `#0a2145`; Footer memakai `#1b4d8f` ke `#0f2e5c`.
 
 ## Tipografi
 
@@ -66,14 +73,14 @@ Kontras: ink di paper sangat tinggi; steel di paper lolos; `brand-strong` di pap
 
 ## Section
 
-1. Header: floating pill `rounded-full bg-paper` selebar maks 1280px, tinggi 72px, shadow lembut. Setelah scroll 32px pill mengecil ke maks 1180px dan tinggi 64px, shadow menguat, transisi 300ms ease-out. Link nav hover pill `brand-soft-2`. Mobile menu adalah panel bulat di bawah pill, bukan overlay penuh, tutup lewat Escape atau pilih link. `data-navbar` menandai pill.
-2. Hero: grid 12. Kiri: headline "Menuntun dari / Mahakam." ink + merah, subcopy, dua pill CTA, catatan. Kanan: kolase lingkaran, ghost 117°, garis vertikal, badge, caption data. Tanpa huruf pojok. Mobile: teks, fakta 2x2, lalu kolase, lalu kredit.
-3. Tentang: Ghost white. Lead besar, paragraf pendukung, foto arch natural + lingkaran duotone merah, caption koordinat, empat fakta perusahaan bergaris atas. Ombak ke mist.
-4. Kapabilitas: mist. Judul, foto arch, diagram TUGBOAT dan TONGKANG dengan kurva merah dan pil "1 SET", ghost `1:1`, caption. Tanpa nama atau rincian per kapal. Ombak ke merah.
-5. Layanan: gradient wine `#5d0d14` ke `#38070c`, ghost `charter`, dua bab bergantian kiri-kanan, pill CTA putih/outline. Ombak ke Ghost white.
-6. Grup: Ghost white. Orbit elips merah, lingkaran tengah foto duotone merah, pil "TSL · Samarinda", label grup dan galangan. Ombak ke blush.
-7. Kontak: blush. Select garis bawah, pill CTA, info samping. Busur merah dan badge samar di latar. Ombak ke merah.
-8. Footer: gradient `#c50000` ke `#a30000`, teks putih.
+1. Header: floating pill `rounded-full bg-paper` selebar maks 1280px, tinggi 72px, shadow lembut. Setelah scroll 32px pill mengecil ke maks 1180px dan tinggi 64px, shadow menguat, transisi 300ms ease-out. Kiri: emblem `logo-tsl-mark.png` dan nama PT Teratai Sejahtera Line. Link nav hover pill `brand-soft-2`. Mobile menu adalah panel bulat di bawah pill, bukan overlay penuh, tutup lewat Escape atau pilih link. `data-navbar` menandai pill.
+2. Hero: grid 12. Kiri: headline "Menuntun dari / Mahakam." ink + biru, subcopy, dua pill CTA, catatan. Kanan: kolase lingkaran, ghost 117°, garis vertikal, badge, caption data. Tanpa huruf pojok. Mobile: teks, fakta 2x2, lalu kolase, lalu kredit.
+3. Tentang: Ghost white. Lead besar, paragraf pendukung, foto arch natural + lingkaran duotone cyan, caption koordinat, empat fakta perusahaan bergaris atas. Ombak ke mist.
+4. Kapabilitas: mist. Judul, foto arch, diagram TUGBOAT dan TONGKANG dengan kurva cyan dan pil "1 SET", ghost `1:1`, caption. Tanpa nama atau rincian per kapal. Ombak ke biru gelap.
+5. Layanan: gradient biru `#1c4f93` ke `#0a2145`, ghost `charter`, dua bab bergantian kiri-kanan, pill CTA putih/outline. Ombak ke Ghost white.
+6. Grup: Ghost white. Orbit elips cyan, lingkaran tengah foto duotone cyan, pil "TSL · Samarinda", label grup dan galangan. Ombak ke blush.
+7. Kontak: blush cyan. Select garis bawah, pill CTA, info samping. Busur biru dan badge samar di latar. Ombak ke biru Footer.
+8. Footer: gradient `#1b4d8f` ke `#0f2e5c`, teks putih. Logo lockup lengkap di plate `bg-paper` kiri atas.
 
 ## Gerak
 
@@ -92,7 +99,7 @@ Tanpa dukungan timeline, semua kembali ke posisi diam. `prefers-reduced-motion: 
 ## Foto
 
 - `public/images/hero.webp` (1152x864, 179 KB): dipakai di lingkaran natural hero dan OG image.
-- `public/images/closing-1.webp` (1200x675, 75 KB): dipakai di lingkaran duotone merah hero dan OG image.
+- `public/images/closing-1.webp` (1200x675, 75 KB): dipakai di lingkaran duotone cyan hero dan OG image.
 - `public/images/closing-3.webp` (1200x900, 101 KB): dipakai di lingkaran duotone hero, arch Kapabilitas, dan OG image.
 - `public/images/overview.webp` (1600x900, 166 KB): dipakai di arch About.
 - `public/images/service-repair.webp` (1280x720, 90 KB): dipakai di lingkaran duotone About.
@@ -107,14 +114,14 @@ Select `#kebutuhan` di Kontak mengubah deskripsi, label CTA, dan tautan WhatsApp
 
 | Item | Anggaran | Status |
 | --- | --- | --- |
-| JS | <= 100 KB gzip | 80,7 KB |
-| CSS | <= 30 KB gzip | 13,5 KB |
+| JS | <= 100 KB gzip | 80,1 KB |
+| CSS | <= 30 KB gzip | 13,2 KB |
 | Font | 2 keluarga | Plus Jakarta Sans, JetBrains Mono |
 | Third-party | 0 | 0 |
 
 ## Dilarang
 
-- Kartu kotak, grid kartu seragam, section gelap, gradient biru-ungu.
+- Kartu kotak, grid kartu seragam, gradient biru-ungu generik.
 - Font display blocky terpisah. Cukup Plus Jakarta Sans dan JetBrains Mono.
 - Eyebrow, angka section, gradient text, teks outline, watermark huruf penuh, huruf pojok di hero.
 - Menampilkan nama atau spesifikasi per kapal di UI.

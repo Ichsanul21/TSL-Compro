@@ -7,20 +7,22 @@
   --font-mono: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --color-paper: #f8f8ff;
-  --color-mist: #eeeef8;
-  --color-blush: #fff1f1;
-  --color-blush-deep: #ffe4e2;
-  --color-ink: #0f172a;
-  --color-ink-soft: #334155;
-  --color-brand: #f40001;
-  --color-brand-strong: #c50000;
-  --color-brand-dark: #9c0000;
-  --color-brand-soft: #ff8a80;
-  --color-brand-soft-2: #ffc9c4;
-  --color-brand-tint: #fff1f1;
-  --color-steel: #475569;
-  --color-steel-light: #64748b;
-  --color-line: #e3e3f0;
+  --color-mist: #eaf1f8;
+  --color-blush: #e8f5fc;
+  --color-blush-deep: #d2eaf7;
+  --color-ink: #122033;
+  --color-ink-soft: #2f3f54;
+  --color-brand: #00a3e0;
+  --color-brand-strong: #1f4e9c;
+  --color-brand-dark: #163a78;
+  --color-brand-soft: #5cc4ec;
+  --color-brand-soft-2: #aadcf4;
+  --color-brand-tint: #e8f5fc;
+  --color-deep: #1c4f93;
+  --color-deep-2: #0a2145;
+  --color-steel: #4c6179;
+  --color-steel-light: #6d8299;
+  --color-line: #dbe6f1;
 
   --shadow-soft: 0 18px 44px -22px rgba(20, 20, 20, 0.22);
   --shadow-strong: 0 22px 50px -24px rgba(20, 20, 20, 0.3);
@@ -44,7 +46,7 @@
   }
 
   ::selection {
-    background: var(--color-brand);
+    background: var(--color-brand-strong);
     color: #fff;
   }
 

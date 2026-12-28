@@ -4,7 +4,7 @@ Landing page satu halaman untuk company profile PT Teratai Sejahtera Line (TSL),
 
 Stack: Vite + React + TypeScript + Tailwind CSS v4. Statis, tanpa backend, tanpa form, tanpa input pengunjung. Konversi hanya lewat tautan WhatsApp dengan template terisi.
 
-Arah visual: Arus. Ghost white `#f8f8ff`, merah `syukurbersaudara.id` (`#f40001`, `#c50000`), section Layanan memakai shade wine `#5d0d14`, heading Plus Jakarta Sans semibold, navbar pill mengambang yang mengecil saat scroll, ombak SVG tiga lapis yang bergerak mengikuti scroll, garis tarik merah di tepi kanan, hero editorial dengan tiga lingkaran foto dan ghost `117°`. Detail di `docs/DESIGN.md`.
+Arah visual: Arus. Palet mengikuti logo resmi PT TSL: Ghost white `#f8f8ff`, biru `#1f4e9c`, cyan `#00a3e0`, deep blue `#1c4f93` sampai `#0a2145` untuk section Layanan, heading Plus Jakarta Sans semibold, logo resmi di navbar dan footer, navbar pill mengambang yang mengecil saat scroll, ombak SVG tiga lapis yang bergerak mengikuti scroll, garis tarik cyan di tepi kanan, hero editorial dengan tiga lingkaran foto dan ghost `117°`. Detail di `docs/DESIGN.md`.
 
 ## Menjalankan
 
@@ -31,6 +31,7 @@ Script lain:
 ```text
 index.html                meta, OG, JSON-LD
 public/
+  logo-tsl.png, logo-tsl-mark.png
   images/                 hero.webp, closing-1.webp, closing-3.webp, overview.webp, service-repair.webp, service-docking.webp (dari syukurbersaudara.id, lihat CREDITS.md)
   favicon.png, apple-touch-icon.png, icon-512.png, og-image.jpg
 scripts/
@@ -65,13 +66,12 @@ Situs publik tidak menampilkan nama kapal atau spesifikasi per kapal. Data per k
 ## Yang masih kosong sebelum live
 
 - Domain, email, jam kerja
-- Logo resmi TSL (sementara wordmark teks `TSL`)
 - Foto asli TB Syukur 72 dan BG Syukur 79 (sementara memakai dokumentasi PT Syukur Bersaudara dari `syukurbersaudara.id` dengan caption "Ilustrasi suasana" dan kredit di `CREDITS.md`)
 - Konfirmasi layanan Time Charter dan Freight Charter, rute, sertifikasi
 - Bollard pull dan DWT resmi, kelas, draft
 - Tahun berdiri TSL dan narasi grup yang boleh dipublikasikan
 
-Sudah terisi: WhatsApp `6281258070694`, alamat, data resmi Kemenhub, dan estimasi bertanda `±`.
+Sudah terisi: WhatsApp `6281258070694`, alamat, data resmi Kemenhub, estimasi bertanda `±`, dan logo resmi PT TSL dari klien.
 
 ## Dokumen
 

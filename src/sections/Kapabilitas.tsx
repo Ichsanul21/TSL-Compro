@@ -31,7 +31,7 @@ export function Kapabilitas() {
           </div>
 
           <figure className="drift-b mx-auto hidden w-full max-w-[290px] sm:block lg:col-span-4 lg:ml-auto">
-            <div className="overflow-hidden rounded-t-full rounded-b-[36px] bg-brand-strong shadow-[0_30px_54px_-32px_rgba(120,0,0,0.55)]">
+            <div className="overflow-hidden rounded-t-full rounded-b-[36px] bg-brand-strong shadow-[0_30px_54px_-32px_rgba(15,58,120,0.45)]">
               <img
                 src="/images/closing-3.webp"
                 alt="Ilustrasi tugboat di galangan kapal grup, Samarinda"
@@ -95,7 +95,7 @@ export function Kapabilitas() {
                   strokeLinecap="round"
                 />
               </svg>
-              <span className="relative z-10 inline-flex items-center rounded-full bg-brand-strong px-4 py-2 font-mono text-[11px] font-semibold tracking-[0.14em] text-white uppercase shadow-[0_10px_22px_-12px_rgba(156,0,0,0.7)]">
+              <span className="relative z-10 inline-flex items-center rounded-full bg-brand-strong px-4 py-2 font-mono text-[11px] font-semibold tracking-[0.14em] text-white uppercase shadow-[0_10px_22px_-12px_rgba(15,58,120,0.55)]">
                 {fleet.value}
               </span>
             </div>
@@ -124,7 +124,7 @@ export function Kapabilitas() {
         </div>
       </div>
 
-      <Wave tone="toWine" />
+      <Wave tone="toDeep" />
     </section>
   )
 }

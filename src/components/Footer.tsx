@@ -3,17 +3,23 @@ import { company, footer, group, navigation } from '../data/content'
 
 export function Footer() {
   return (
-    <footer className="tone-dark bg-[linear-gradient(180deg,#c50000_0%,#a30000_100%)] text-white">
+    <footer className="tone-dark bg-[linear-gradient(180deg,#1b4d8f_0%,#0f2e5c_100%)] text-white">
       <div className="wrap py-10 lg:py-12">
         <div className="grid gap-9 lg:grid-cols-12 lg:gap-8">
           <div className="lg:col-span-6">
-            <a href="#top" className="inline-flex min-h-11 items-center gap-3" aria-label={`${company.name}, kembali ke atas`}>
-              <span className="display text-[26px] leading-none text-white">
-                TSL<span className="text-blush">.</span>
+            <a href="#top" className="inline-flex min-h-11 items-center" aria-label={`${company.name}, kembali ke atas`}>
+              <span className="inline-flex items-center rounded-2xl bg-paper px-4 py-3 shadow-[0_16px_32px_-22px_rgba(0,0,0,0.5)]">
+                <img
+                  src="/logo-tsl.png"
+                  alt=""
+                  width={600}
+                  height={482}
+                  className="h-[76px] w-auto"
+                />
               </span>
-              <span className="text-sm font-semibold text-white">{company.name}</span>
             </a>
-            <p className="mt-3 max-w-[22rem] text-sm leading-relaxed text-white/90">{company.address}</p>
+            <p className="mt-4 text-sm font-semibold text-white">{company.name}</p>
+            <p className="mt-1 max-w-[22rem] text-sm leading-relaxed text-white/90">{company.address}</p>
           </div>
 
           <nav aria-label="Navigasi footer" className="lg:col-span-3">

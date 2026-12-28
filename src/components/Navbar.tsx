@@ -40,12 +40,19 @@ export function Navbar() {
         }`}
       >
         <a href="#top" className="flex min-h-11 min-w-11 shrink-0 items-center gap-2.5" aria-label={`${company.name}, kembali ke atas`}>
-          <span className="flex flex-col leading-none">
-            <span className="display text-[22px] leading-none text-brand-strong">
-              TSL<span className="text-brand">.</span>
-            </span>
-            <span className="mt-1 hidden font-mono text-[8px] font-medium tracking-[0.14em] text-ink-soft uppercase sm:block">
+          <img
+            src="/logo-tsl-mark.png"
+            alt=""
+            width={400}
+            height={284}
+            className="h-10 w-auto shrink-0 sm:h-11"
+          />
+          <span className="hidden flex-col leading-none sm:flex">
+            <span className="text-[14px] leading-tight font-bold tracking-[-0.02em] text-ink lg:text-[15px]">
               {company.name}
+            </span>
+            <span className="mt-1 font-mono text-[8px] font-medium tracking-[0.14em] text-ink-soft uppercase">
+              Samarinda · Pelayaran
             </span>
           </span>
         </a>

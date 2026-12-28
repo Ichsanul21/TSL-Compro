@@ -7,7 +7,7 @@ export function Layanan() {
     <section
       id="layanan"
       aria-labelledby="layanan-title"
-      className="tone-dark relative overflow-hidden bg-[linear-gradient(160deg,#5d0d14_0%,#4a0a11_48%,#38070c_100%)] text-white"
+      className="tone-dark relative overflow-hidden bg-[linear-gradient(160deg,#1c4f93_0%,#123a70_48%,#0a2145_100%)] text-white"
     >
       <span
         aria-hidden="true"
@@ -65,7 +65,7 @@ export function Layanan() {
         <p className="mt-8 text-sm text-white/85">{services.note}</p>
       </div>
 
-      <Wave tone="toPaperFromWine" />
+      <Wave tone="toPaperFromDeep" />
     </section>
   )
 }

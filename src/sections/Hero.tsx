@@ -85,7 +85,7 @@ export function Hero() {
           <span aria-hidden="true" className="absolute top-[18%] bottom-[24%] left-[82%] z-0 w-px bg-ink/12" />
 
           {/* Circle A: natural colour, tugboat on the water */}
-          <div className="drift-a absolute top-[7%] left-[1%] z-10 aspect-square w-[54%] overflow-hidden rounded-full border border-ink/10 bg-mist shadow-[0_36px_70px_-46px_rgba(90,30,10,0.45)]">
+          <div className="drift-a absolute top-[7%] left-[1%] z-10 aspect-square w-[54%] overflow-hidden rounded-full border border-ink/10 bg-mist shadow-[0_36px_70px_-46px_rgba(18,44,86,0.38)]">
             <img
               src="/images/hero.webp"
               alt={hero.photoAlt}
@@ -100,7 +100,7 @@ export function Hero() {
           {/* Circle B: red duotone, barge on the dock */}
           <div
             aria-hidden="true"
-            className="duo drift-b absolute top-[1%] right-[3%] z-20 aspect-square w-[44%] overflow-hidden rounded-full border-[6px] border-paper bg-brand shadow-[0_34px_60px_-40px_rgba(150,0,0,0.55)]"
+            className="duo drift-b absolute top-[1%] right-[3%] z-20 aspect-square w-[44%] overflow-hidden rounded-full border-[6px] border-paper bg-brand shadow-[0_34px_60px_-40px_rgba(15,58,120,0.5)]"
           >
             <img
               src="/images/closing-1.webp"
@@ -116,7 +116,7 @@ export function Hero() {
           {/* Circle C: deep red duotone, tugboat bow in the yard */}
           <div
             aria-hidden="true"
-            className="duo drift-c absolute right-[20%] bottom-[1%] z-30 aspect-square w-[33%] overflow-hidden rounded-full border-[5px] border-paper bg-brand-strong shadow-[0_28px_54px_-38px_rgba(120,0,0,0.55)]"
+            className="duo drift-c absolute right-[20%] bottom-[1%] z-30 aspect-square w-[33%] overflow-hidden rounded-full border-[5px] border-paper bg-brand-strong shadow-[0_28px_54px_-38px_rgba(15,58,120,0.45)]"
           >
             <img
               src="/images/closing-3.webp"
@@ -132,7 +132,7 @@ export function Hero() {
           {/* Rotating round badge */}
           <div
             aria-hidden="true"
-            className="absolute top-[54%] left-[47%] z-40 flex h-24 w-24 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-paper shadow-[0_18px_36px_-18px_rgba(120,0,0,0.5)] sm:h-28 sm:w-28"
+            className="absolute top-[54%] left-[47%] z-40 flex h-24 w-24 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-paper shadow-[0_18px_36px_-18px_rgba(15,58,120,0.45)] sm:h-28 sm:w-28"
           >
             <span className="badge-ring absolute inset-1.5 rounded-full border border-dashed border-brand" />
             <span className="flex flex-col items-center leading-none">

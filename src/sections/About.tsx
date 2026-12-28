@@ -31,7 +31,7 @@ export function About() {
           <div className="lg:col-span-5">
             <div className="relative mx-auto h-[360px] w-full max-w-[420px] sm:h-[400px]">
               <span aria-hidden="true" className="absolute top-0 right-[6%] bottom-[18%] w-px bg-ink/15" />
-              <div className="drift-b absolute top-0 left-0 h-[92%] w-[66%] overflow-hidden rounded-t-full rounded-b-[36px] bg-brand-strong shadow-[0_34px_60px_-38px_rgba(120,0,0,0.55)]">
+              <div className="drift-b absolute top-0 left-0 h-[92%] w-[66%] overflow-hidden rounded-t-full rounded-b-[36px] bg-brand-strong shadow-[0_34px_60px_-38px_rgba(15,58,120,0.45)]">
                 <img
                   src="/images/overview.webp"
                   alt="Ilustrasi galangan kapal grup di tepi sungai, Samarinda"
@@ -44,7 +44,7 @@ export function About() {
               </div>
               <div
                 aria-hidden="true"
-                className="duo drift-a absolute right-0 bottom-[8%] aspect-square w-[48%] overflow-hidden rounded-full border-[5px] border-paper bg-brand shadow-[0_28px_52px_-34px_rgba(156,0,0,0.55)]"
+                className="duo drift-a absolute right-0 bottom-[8%] aspect-square w-[48%] overflow-hidden rounded-full border-[5px] border-paper bg-brand shadow-[0_28px_52px_-34px_rgba(15,58,120,0.5)]"
               >
                 <img
                   src="/images/service-repair.webp"

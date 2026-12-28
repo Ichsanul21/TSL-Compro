@@ -46,7 +46,7 @@ Perintah: `npm run dev`, `npm run build`, `npm run preview`, `npm run og`, `npm 
 index.html
 package.json, vite.config.ts, tsconfig.json
 public/
-  favicon.png, apple-touch-icon.png, icon-512.png, og-image.jpg, images/
+  logo-tsl.png, logo-tsl-mark.png, favicon.png, apple-touch-icon.png, icon-512.png, og-image.jpg, images/
 scripts/
   build-og.mjs, qa.mjs
 src/
@@ -70,7 +70,7 @@ Satu halaman, navigasi anchor: `#top`, `#tentang`, `#kapabilitas`, `#layanan`, `
 - Jangan tampilkan `harga_kapal`, NPWP, nomor akta, atau field registry internal lain.
 - Jangan klaim kelas BKI, ISM, sertifikasi, jumlah trip, daftar klien, atau pengalaman operasional tanpa bukti tertulis.
 - Status ketersediaan default `ask` ("Tanya ketersediaan"). Jangan mengklaim tersedia atau dalam kontrak tanpa konfirmasi.
-- Domain, email, jam kerja, dan logo resmi masih kosong. Jangan mengarang email atau logo.
+- Domain, email, dan jam kerja masih kosong. Jangan mengarang email. Logo resmi PT TSL sudah tersedia dari klien: `public/logo-tsl.png`, `public/logo-tsl-mark.png`, dan favicon turunannya. Jangan mengarang logo lain atau mengubah proporsinya.
 - Foto yang dipakai diambil dari `syukurbersaudara.id` (`public/images/hero.webp`, `closing-1.webp`, `closing-3.webp`, `overview.webp`, `service-repair.webp`, `service-docking.webp`, lihat `CREDITS.md`). Wajib memakai caption "Ilustrasi suasana" dan kredit "Foto: PT Syukur Bersaudara" di hero, About, Kapabilitas, dan OG image. Jangan mengklaim foto sebagai unit TSL, TB Syukur 72, atau BG Syukur 79. Ganti dengan foto asli dan perbarui caption serta kredit bila klien mengirim foto.
 - Copy storytelling tinggal di `src/data/content.ts`. Jaga alur: Tentang (siapa TSL), Kapabilitas (apa yang dioperasikan), Layanan (cara bekerja), Grup (dukungan), Kontak (ajakan).
 - Tidak ada eyebrow, label section kecil di atas judul, atau angka section.
@@ -87,32 +87,34 @@ Token di `src/index.css`:
   --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
 
   --color-paper: #f8f8ff;
-  --color-mist: #eeeef8;
-  --color-blush: #fff1f1;
-  --color-ink: #0f172a;
-  --color-ink-soft: #334155;
-  --color-brand: #f40001;
-  --color-brand-strong: #c50000;
-  --color-brand-dark: #9c0000;
-  --color-brand-soft: #ff8a80;
-  --color-brand-soft-2: #ffc9c4;
-  --color-brand-tint: #fff1f1;
-  --color-wine: #5d0d14;
-  --color-wine-deep: #38070c;
-  --color-steel: #475569;
-  --color-steel-light: #64748b;
-  --color-line: #e3e3f0;
+  --color-mist: #eaf1f8;
+  --color-blush: #e8f5fc;
+  --color-blush-deep: #d2eaf7;
+  --color-ink: #122033;
+  --color-ink-soft: #2f3f54;
+  --color-brand: #00a3e0;
+  --color-brand-strong: #1f4e9c;
+  --color-brand-dark: #163a78;
+  --color-brand-soft: #5cc4ec;
+  --color-brand-soft-2: #aadcf4;
+  --color-brand-tint: #e8f5fc;
+  --color-deep: #1c4f93;
+  --color-deep-2: #0a2145;
+  --color-steel: #4c6179;
+  --color-steel-light: #6d8299;
+  --color-line: #dbe6f1;
 }
 ```
 
-- Palet: Ghost white `#f8f8ff`, mist `#eeeef8`, blush `#fff1f1`, merah `syukurbersaudara.id` `#f40001`, `#c50000`, `#9c0000`, dan wine `#5d0d14` sampai `#38070c` khusus section Layanan. Teks slate `#0f172a`. Tidak ada section navy atau hitam.
+- Palet: Ghost white `#f8f8ff`, mist `#eaf1f8`, blush cyan `#e8f5fc`, biru logo `#1f4e9c`, cyan logo `#00a3e0`, deep blue `#1c4f93` sampai `#0a2145` untuk Layanan, dan teks navy `#122033`. Footer memakai gradient `#1b4d8f` ke `#0f2e5c`. Jangan kembalikan merah/wine lama.
+- Logo resmi klien: emblem `logo-tsl-mark.png` di Navbar dan OG, lockup `logo-tsl.png` di plate paper Footer, favicon/apple-touch/icon-512 dari emblem di kanvas Ghost white.
 - Tipografi: Plus Jakarta Sans semibold untuk heading (tracking -0.045em, sentence case), regular untuk body, JetBrains Mono untuk data. Jangan tambah font display terpisah.
-- Hero editorial: kolase tiga lingkaran foto (satu warna asli, dua duotone merah lewat `.duo`), ghost `117°`, garis vertikal tipis, caption data, badge bundar. Tanpa huruf pojok.
+- Hero editorial: kolase tiga lingkaran foto (satu warna asli, dua duotone cyan dan biru lewat `.duo`), ghost `117°`, garis vertikal tipis, caption data, badge bundar. Tanpa huruf pojok.
 - Transisi section memakai `<Wave tone="..." />`: ombak SVG tiga lapis, bentuk beda tiap transisi. Jangan kembali ke garis lurus atau kartu.
 - Jangan memakai kartu kotak. Tombol, chip, link memakai pill atau garis bawah. Foto memakai lingkaran atau arch.
 - Gerak hanya scroll-linked di dalam `@supports (animation-timeline: view())` atau `scroll()`. Wajib diam tanpa dukungan dan mati di `prefers-reduced-motion`. Jangan animasi loop berbasis waktu.
 - Semua section bergambar wajib punya `overflow-hidden` agar gerak tidak menimbulkan scroll horizontal.
-- Di latar terang, teks normal memakai `brand-strong` atau ink, bukan `brand`. Di latar merah, teks putih penuh atau minimal 85%.
+- Di latar terang, teks normal memakai `brand-strong` atau ink, bukan `brand`. Di latar biru gelap, teks putih penuh atau minimal 85%.
 - Hormati `prefers-reduced-motion: reduce`.
 
 ## Anggaran performa

@@ -74,7 +74,7 @@ export function Grup() {
 
               <div
                 aria-hidden="true"
-                className="duo absolute top-1/2 left-1/2 h-[42%] w-[42%] -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-full border-[5px] border-paper bg-brand shadow-[0_30px_60px_-30px_rgba(156,0,0,0.65)]"
+                className="duo absolute top-1/2 left-1/2 h-[42%] w-[42%] -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-full border-[5px] border-paper bg-brand shadow-[0_30px_60px_-30px_rgba(15,58,120,0.55)]"
               >
                 <img
                   src="/images/service-docking.webp"
@@ -87,7 +87,7 @@ export function Grup() {
                 />
               </div>
 
-              <span className="absolute top-[66%] left-1/2 z-10 -translate-x-1/2 rounded-full bg-paper px-4 py-1.5 text-xs font-bold tracking-[-0.02em] whitespace-nowrap text-brand-strong shadow-[0_10px_24px_-16px_rgba(120,0,0,0.5)]">
+              <span className="absolute top-[66%] left-1/2 z-10 -translate-x-1/2 rounded-full bg-paper px-4 py-1.5 text-xs font-bold tracking-[-0.02em] whitespace-nowrap text-brand-strong shadow-[0_10px_24px_-16px_rgba(15,58,120,0.45)]">
                 TSL · Samarinda
               </span>
 
