@@ -22,7 +22,7 @@ body{width:1200px;height:630px;background:#f8f8ff;font-family:'PJS',sans-serif;c
 .brand{margin-top:0;display:flex;align-items:center;gap:12px}
 .brand img{height:56px;width:auto;display:block}
 .brand span{font-family:'JBM',monospace;font-size:10px;font-weight:500;line-height:1.5;letter-spacing:.1em;text-transform:uppercase;color:rgba(18,32,51,.65)}
-h1{margin-top:22px;font-size:78px;line-height:.98;font-weight:600;letter-spacing:-.045em}
+h1{margin-top:22px;font-size:66px;line-height:.98;font-weight:600;letter-spacing:-.045em}
 h1 i{font-style:normal;color:#1f4e9c}
 .sub{margin-top:20px;font-size:19px;line-height:1.5;font-weight:500;color:#2f3f54;max-width:430px}
 .bottom{margin-top:auto;display:flex;flex-direction:column;gap:5px}
@@ -50,8 +50,8 @@ h1 i{font-style:normal;color:#1f4e9c}
 <div class="line"></div>
 <div class="left">
   <div class="brand"><img src="${BASE}/logo-tsl-mark.png" alt=""><span>PT Teratai Sejahtera Line<br>Samarinda · Kalimantan Timur</span></div>
-  <h1>Menuntun dari<br><i>Mahakam.</i></h1>
-  <p class="sub">Satu tugboat menuntun. Satu tongkang membawa. Ada muatan yang harus tiba di antara keduanya.</p>
+  <h1>Tugboat dan Tongkang<br><i>Samarinda.</i></h1>
+  <p class="sub">PT Teratai Sejahtera Line melayani charter tugboat dan tongkang untuk angkutan batu bara dan muatan curah dari Sungai Mahakam.</p>
   <div class="bottom"><b>1 set · 2 × 829 HP · 300 ft · ±7.500 MT*</b><span>Tugboat + tongkang · kapasitas angkut</span><em>Ilustrasi suasana · Foto: PT Syukur Bersaudara</em></div>
 </div>
 <div class="circ a"><img src="${BASE}/images/hero.webp" alt=""></div>

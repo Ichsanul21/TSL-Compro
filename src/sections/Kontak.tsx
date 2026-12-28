@@ -28,7 +28,7 @@ export function Kontak() {
 
       <div className="wrap relative z-10 grid gap-12 pt-20 pb-40 lg:grid-cols-12 lg:gap-10 lg:pt-28 lg:pb-52">
         <div className="lg:col-span-7">
-          <h2 id="kontak-title" className="display max-w-[16ch] text-[clamp(2.4rem,5.2vw,4.25rem)] text-ink">
+          <h2 id="kontak-title" className="display max-w-[18ch] text-[clamp(2.4rem,5.2vw,4.25rem)] text-ink">
             {contact.titleLead} <span className="text-brand-strong">{contact.titleAccent}</span>
           </h2>
           <p className="mt-5 max-w-[36rem] text-base leading-relaxed text-ink-soft">{contact.intro}</p>

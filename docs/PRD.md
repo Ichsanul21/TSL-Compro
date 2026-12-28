@@ -68,40 +68,40 @@ Satu halaman di `/`. Navigasi anchor.
 ### 7.2 Hero
 
 - Latar Ghost white `#f8f8ff`. Gaya poster editorial dengan kolase tiga lingkaran foto.
-- Kiri: headline "Menuntun dari" ink + "Mahakam." biru `brand-strong`, subcopy storytelling, pill CTA "Ceritakan muatan Anda" dan "Ikuti alurnya", catatan.
+- Kiri: headline "Tugboat dan Tongkang" ink + "Samarinda." biru `brand-strong`, subcopy storytelling yang memuat charter tugboat dan tongkang, angkutan batu bara, muatan curah, Sungai Mahakam, Kalimantan Timur, pill CTA "Ceritakan muatan Anda" dan "Ikuti alurnya", catatan.
 - Kanan: lingkaran besar foto natural, lingkaran sedang duotone cyan, lingkaran kecil duotone biru tua, badge bundar "1 set" bergaris putus, ghost `117°`, garis vertikal tipis, caption data (koordinat, armada 1 set, 2 × 829 HP, 300 ft, ±7.500 MT*), kredit foto. Tanpa huruf pojok.
 - Mobile: teks, fakta 2x2, kolase, kredit.
 - Ombak tiga lapis di bawah. Gerak scroll: lingkaran drift beda kecepatan, ghost geser, badge berputar, foto zoom.
 
 ### 7.3 Tentang
 
-- Judul: "Air tidak bisa diburu-buru. Tapi bisa dibaca." dengan aksen biru.
-- Lead besar dan paragraf pendukung tentang TSL di tepi Mahakam, satu set yang dikenal baik, dirawat dalam ekosistem grup.
+- Judul: "Pelayaran Tugboat dan Tongkang di Tepi Mahakam." dengan aksen biru.
+- Lead besar dan paragraf pendukung tentang PT Teratai Sejahtera Line sebagai perusahaan pelayaran tugboat dan tongkang di Samarinda, Kalimantan Timur, satu set yang dikenal baik, dirawat dalam ekosistem grup.
 - Kanan: foto arch natural, lingkaran duotone cyan menumpuk, caption koordinat, kredit.
 - Empat fakta perusahaan bergaris atas: Bidang, Basis, Grup, Armada. Tautan "Lihat kapabilitas kami". Ombak ke mist.
 
 ### 7.4 Kapabilitas
 
-- Latar mist `#eaf1f8`. Judul "Satu tugboat. Satu tongkang. Satu tarikan." dengan aksen biru.
-- Dua paragraf: tugboat memberi tenaga, tongkang memberi ruang; satu set bekerja bersama.
+- Latar mist `#eaf1f8`. Judul "Satu Set Tugboat dan Tongkang, Satu Tarikan." dengan aksen biru.
+- Dua paragraf: tugboat memberi tenaga, tongkang memberi ruang; satu set bekerja bersama untuk pengangkutan batu bara dan muatan curah.
 - Foto arch natural di kanan. Diagram TUGBOAT dan TONGKANG dihubungkan kurva cyan dengan pil "1 SET", ghost `1:1`, nilai tenaga, panjang, kapasitas sebagai anotasi. CTA "Tanya ketersediaan set".
 - Tidak ada nama atau spesifikasi per kapal di UI. Data per kapal di `docs/FLEET.md`.
 
 ### 7.5 Layanan
 
 - Latar gradient biru `#1c4f93` ke `#0a2145`, ghost huruf `charter`, ombak ke Ghost white.
-- Judul "Dua ritme, satu tujuan." dengan aksen blush cyan.
+- Judul "Dua Skema Charter, Tugboat dan Tongkang." dengan aksen blush cyan.
 - Dua bab bergantian kiri-kanan: Time Charter dan Freight Charter. Deskripsi storytelling, poin praktis, pill CTA putih dan outline.
 
 ### 7.6 Grup
 
-- Latar Ghost white. Judul "Yang menuntun. Yang menjaga." dengan aksen biru.
-- Paragraf Bunga Teratai Group dan PT Syukur Bersaudara. Tautan pill "Lihat PT Syukur Bersaudara".
+- Latar Ghost white. Judul "Didukung Galangan Kapal di Samarinda." dengan aksen biru.
+- Paragraf Bunga Teratai Group dan PT Syukur Bersaudara, galangan kapal di Samarinda. Tautan pill "Lihat PT Syukur Bersaudara".
 - Orbit elips cyan dengan lingkaran tengah foto duotone cyan, pil "TSL · Samarinda", label induk dan galangan. Ombak ke blush.
 
 ### 7.7 Kontak
 
-- Latar blush cyan `#e8f5fc`. Judul "Ada muatan yang menunggu berangkat?" dengan aksen biru. Busur biru dan badge samar di latar.
+- Latar blush cyan `#e8f5fc`. Judul "Butuh Charter Tugboat dan Tongkang?" dengan aksen biru. Busur biru dan badge samar di latar.
 - Field `<select id="kebutuhan">` bergaris bawah, label terlihat. Lima opsi. Deskripsi dan pill CTA WhatsApp dinamis.
 - Kanan: alamat, link Google Maps, nomor `+62 812-5807-0694`, catatan. Email belum ada, tidak ditampilkan. Ombak ke biru footer.
 
@@ -135,10 +135,10 @@ Satu halaman di `/`. Navigasi anchor.
 
 ## 10. SEO dan teknis
 
-- Title: `PT Teratai Sejahtera Line | Tugboat dan Tongkang Samarinda`.
-- Meta description fokus perusahaan pelayaran dan satu set tugboat dan tongkang.
-- JSON-LD Organization dengan parentOrganization Bunga Teratai Group. Tanpa data per kapal.
-- OG image 1200x630 mengikuti hero putih, headline dua warna biru, arc biru muda, foto, dan logo resmi.
+- Title: `PT Teratai Sejahtera Line | Charter Tugboat dan Tongkang Samarinda`.
+- Meta description fokus charter tugboat dan tongkang di Samarinda, Kalimantan Timur, untuk angkutan batu bara dan muatan curah.
+- JSON-LD Organization dengan parentOrganization Bunga Teratai Group, url, logo, areaServed Kalimantan Timur, dan knowsAbout charter tugboat, charter tongkang, angkutan batu bara, muatan curah, Time Charter, Freight Charter. Tanpa data per kapal.
+- OG image 1200x630 mengikuti hero putih, headline dua warna biru, arc biru muda, foto, logo resmi, dan headline "Tugboat dan Tongkang Samarinda."
 - Canonical dan URL absolut ditambahkan setelah domain ada.
 - Font di-host sendiri lewat `@fontsource-variable`. Build static `dist/`.
 

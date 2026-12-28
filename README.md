@@ -50,7 +50,7 @@ docs/
 
 | Anchor | Section |
 | --- | --- |
-| `#top` | Hero: Menuntun dari Mahakam |
+| `#top` | Hero: Tugboat dan Tongkang Samarinda |
 | `#tentang` | Tentang: siapa TSL dan cara TSL memandang pekerjaannya |
 | `#kapabilitas` | Kapabilitas: ringkasan satu set tugboat dan tongkang |
 | `#layanan` | Layanan: Time Charter dan Freight Charter |

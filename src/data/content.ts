@@ -20,15 +20,16 @@ export const navigation = [
 ] as const
 
 export const hero = {
-  titleLead: 'Menuntun dari',
-  titleAccent: 'Mahakam.',
-  subtitle: 'Satu tugboat menuntun. Satu tongkang membawa. Ada muatan yang harus tiba di antara keduanya.',
+  titleLead: 'Tugboat dan Tongkang',
+  titleAccent: 'Samarinda.',
+  subtitle:
+    'PT Teratai Sejahtera Line melayani charter tugboat dan tongkang untuk angkutan batu bara dan muatan curah dari Sungai Mahakam, Samarinda, Kalimantan Timur.',
   ctaPrimary: 'Ceritakan muatan Anda',
   ctaSecondary: 'Ikuti alurnya',
   ctaSecondaryHref: '#tentang',
-  note: 'Tidak ada form di sini. Pilih kebutuhan di bagian kontak. Pesan WhatsApp langsung disiapkan untuk Anda.',
-  photoAlt: 'Tugboat berlayar di perairan Indonesia',
-  photoCaption: 'Ilustrasi suasana: tugboat dan tongkang, dokumentasi PT Syukur Bersaudara.',
+  note: 'Tidak ada form di sini. Pilih kebutuhan charter di bagian kontak. Pesan WhatsApp disiapkan untuk Anda.',
+  photoAlt: 'Tugboat dan tongkang untuk angkutan muatan curah di perairan Indonesia',
+  photoCaption: 'Ilustrasi suasana: tugboat dan tongkang untuk angkutan batu bara dan muatan curah.',
   photoCredit: 'Foto: PT Syukur Bersaudara',
   stats: [
     { value: '1 set', label: 'Tugboat + tongkang' },
@@ -40,11 +41,11 @@ export const hero = {
 } as const
 
 export const about = {
-  titleLead: 'Air tidak bisa diburu-buru.',
-  titleAccent: 'Tapi bisa dibaca.',
+  titleLead: 'Pelayaran Tugboat dan Tongkang',
+  titleAccent: 'di Tepi Mahakam.',
   paragraphs: [
-    'Kami bekerja dari Samarinda, di tepi Sungai Mahakam. PT Teratai Sejahtera Line mengoperasikan tugboat dan tongkang. Muatan berpindah dari sungai ke laut.',
-    'Kami tidak mengelola armada yang panjang. Kami memilih satu set yang kami kenal baik. Set ini dirawat dalam ekosistem grup dan dipakai untuk kebutuhan yang jelas.',
+    'PT Teratai Sejahtera Line adalah perusahaan pelayaran tugboat dan tongkang di Samarinda, Kalimantan Timur. Kami bekerja dari tepi Sungai Mahakam dan mengoperasikan kapal untuk memindahkan muatan dari sungai ke laut.',
+    'Kami tidak mengelola armada yang panjang. Kami memilih satu set tugboat dan tongkang yang kami kenal baik. Set ini dirawat dalam ekosistem grup dan dipakai untuk kebutuhan pengangkutan yang jelas.',
   ],
   facts: [
     { label: 'Bidang', value: 'Pelayaran tugboat dan tongkang' },
@@ -57,11 +58,11 @@ export const about = {
 } as const
 
 export const capability = {
-  titleLead: 'Satu tugboat. Satu tongkang.',
-  titleAccent: 'Satu tarikan.',
+  titleLead: 'Satu Set Tugboat dan Tongkang,',
+  titleAccent: 'Satu Tarikan.',
   paragraphs: [
-    'Tugboat memberi tenaga. Tongkang memberi ruang. Kami tidak menyajikan daftar panjang kapal. Kekuatan kami ada pada satu set yang bekerja bersama.',
-    'Satu set ini melayani pengangkutan dari sungai ke laut. Kapasitasnya cukup untuk kebutuhan industri, tanpa rantai koordinasi berlapis.',
+    'Tugboat memberi tenaga. Tongkang memberi ruang. Kami tidak menyajikan daftar panjang kapal. Kekuatan kami ada pada satu set tugboat dan tongkang yang bekerja bersama.',
+    'Satu set ini melayani pengangkutan batu bara dan muatan curah dari sungai ke laut. Kapasitasnya cukup untuk kebutuhan industri, tanpa rantai koordinasi berlapis.',
   ],
   summaryLabel: 'Ringkasan armada',
   rows: [
@@ -71,26 +72,26 @@ export const capability = {
     { label: 'Kapasitas angkut', value: '±7.500 MT*', note: 'Estimasi muatan tongkang' },
   ],
   note: '* Estimasi, menunggu ship particular resmi. Data teknis mengacu pada registry Ditkapel Kementerian Perhubungan.',
-  ctaLabel: 'Tanya ketersediaan set',
+  ctaLabel: 'Tanya ketersediaan tugboat dan tongkang',
 } as const
 
 export const services = {
-  titleLead: 'Dua ritme,',
-  titleAccent: 'satu tujuan.',
+  titleLead: 'Dua Skema Charter,',
+  titleAccent: 'Tugboat dan Tongkang.',
   intro:
-    'Tidak semua muatan berangkat lewat cara yang sama. Ada yang datang berulang. Ada yang menunggu satu perjalanan. Kami menyesuaikan skema pada ritmenya.',
-  note: 'Ketentuan akhir mengikuti kesepakatan charter.',
+    'Tidak semua muatan berangkat lewat cara yang sama. Ada yang datang berulang. Ada yang menunggu satu perjalanan. Kami menyediakan Time Charter dan Freight Charter untuk tugboat dan tongkang. Skema kami sesuaikan pada ritmenya.',
+  note: 'Ketentuan akhir charter mengikuti kesepakatan para pihak.',
   items: [
     {
       no: '01',
       name: 'Time Charter',
       idName: 'Sewa waktu',
       description:
-        'Muatan yang datang berulang butuh kepastian jangka panjang. Kapal menjadi bagian dari rencana operasi Anda selama periode yang disepakati.',
+        'Time Charter cocok untuk pengangkutan batu bara atau muatan curah yang berulang dan butuh kepastian jangka panjang. Kapal menjadi bagian dari rencana operasi Anda selama periode yang disepakati.',
       points: [
         'Charterer menanggung bahan bakar dan biaya operasional harian.',
         'Pemilik menyediakan kapal, kru, dan perawatan.',
-        'Cocok untuk pengangkutan berulang dalam jangka tertentu.',
+        'Cocok untuk sewa tugboat dan tongkang dalam jangka tertentu.',
       ],
       template: 'timeCharter',
       cta: 'Minta penawaran Time Charter',
@@ -100,11 +101,11 @@ export const services = {
       name: 'Freight Charter',
       idName: 'Sewa muatan',
       description:
-        'Rute perjalanan sudah jelas dan waktunya tidak bisa bergeser. Kami mengoperasikan set sesuai rencana pengiriman Anda.',
+        'Freight Charter dipakai untuk pengiriman satu perjalanan yang rutenya sudah jelas dan waktunya tidak bisa bergeser. Kami mengoperasikan set sesuai rencana pengiriman Anda.',
       points: [
         'Biaya dihitung berdasarkan muatan atau perjalanan yang disepakati.',
         'Pemilik menjalankan operasional kapal selama perjalanan tersebut.',
-        'Cocok untuk pengiriman spot yang rute dan laycannya jelas.',
+        'Cocok untuk pengiriman spot batu bara dan muatan curah yang rute serta laycannya jelas.',
       ],
       template: 'freightCharter',
       cta: 'Minta penawaran Freight Charter',
@@ -113,11 +114,11 @@ export const services = {
 } as const
 
 export const group = {
-  titleLead: 'Yang menuntun.',
-  titleAccent: 'Yang menjaga.',
+  titleLead: 'Didukung Galangan Kapal',
+  titleAccent: 'di Samarinda.',
   paragraphs: [
-    'TSL adalah bagian dari Bunga Teratai Group. Grup yang sama menaungi PT Syukur Bersaudara. Galangan ini membangun, memperbaiki, dan merawat kapal di Samarinda sejak 2002.',
-    'Satu pihak menuntun ke laut. Satu pihak menjaga kapal tetap layak berlayar. Armada TSL tumbuh di antara keduanya.',
+    'PT Teratai Sejahtera Line (TSL) adalah bagian dari Bunga Teratai Group. Grup yang sama menaungi PT Syukur Bersaudara, galangan kapal di Samarinda yang membangun, memperbaiki, dan merawat kapal sejak 2002.',
+    'Satu pihak menuntun ke laut. Satu pihak menjaga kapal tetap layak berlayar. Armada tugboat dan tongkang TSL tumbuh di antara keduanya.',
   ],
   profile: [
     { label: 'Induk perusahaan', value: 'Bunga Teratai Group' },
@@ -144,41 +145,44 @@ export const waTemplates = {
 export type WaTemplateKey = keyof typeof waTemplates
 
 export const contact = {
-  titleLead: 'Ada muatan yang menunggu',
-  titleAccent: 'berangkat?',
+  titleLead: 'Butuh Charter Tugboat',
+  titleAccent: 'dan Tongkang?',
   intro:
-    'Ceritakan rencananya. Pilih kebutuhan yang paling dekat. Kami siapkan pesan WhatsApp berisi poin yang perlu dilengkapi. Anda tetap mengirimnya manual dari aplikasi WhatsApp.',
+    'Ceritakan rencana pengiriman atau kebutuhan charter tugboat dan tongkang Anda. Pilih kebutuhan yang paling dekat. Kami siapkan pesan WhatsApp berisi poin yang perlu dilengkapi. Anda tetap mengirimnya manual dari aplikasi WhatsApp.',
   selectLabel: 'Kebutuhan Anda',
   options: [
     {
       value: 'availability',
       label: 'Cek ketersediaan set',
       description:
-        'Satu set tugboat dan tongkang. Cek posisi dan jadwal rencana pengangkutan Anda.',
+        'Satu set tugboat dan tongkang. Cek posisi dan jadwal untuk rencana pengangkutan batu bara atau muatan curah Anda.',
       cta: 'Tanya ketersediaan via WhatsApp',
     },
     {
       value: 'timeCharter',
       label: 'Penawaran Time Charter',
-      description: 'Sewa kapal untuk periode tertentu. Cocok untuk pengangkutan berulang.',
+      description:
+        'Sewa tugboat dan tongkang untuk periode tertentu. Cocok untuk pengangkutan batu bara dan muatan curah berulang.',
       cta: 'Minta penawaran Time Charter',
     },
     {
       value: 'freightCharter',
       label: 'Penawaran Freight Charter',
-      description: 'Pengiriman pada rute dan laycan tertentu. Cocok untuk pengiriman spot.',
+      description: 'Charter tongkang untuk rute dan laycan tertentu. Cocok untuk pengiriman spot batu bara atau muatan curah.',
       cta: 'Minta penawaran Freight Charter',
     },
     {
       value: 'cargoDetails',
       label: 'Kirim detail muatan',
-      description: 'Sudah punya detail muatan? Kirim langsung. Tim kami siapkan penawaran.',
+      description:
+        'Sudah punya detail muatan? Kirim jenis muatan, tonase, dan pelabuhan. Tim kami siapkan penawaran pengangkutan.',
       cta: 'Kirim detail muatan via WhatsApp',
     },
     {
       value: 'general',
       label: 'Belum yakin, tanya dulu',
-      description: 'Ceritakan kebutuhan Anda. Kami bantu memilih skema yang paling sesuai.',
+      description:
+        'Belum yakin pilih skema charter? Ceritakan kebutuhan Anda. Kami bantu memilih skema tugboat dan tongkang yang sesuai.',
       cta: 'Tanya via WhatsApp',
     },
   ],
@@ -191,6 +195,6 @@ export const contact = {
 } as const
 
 export const footer = {
-  note: 'Situs statis. Tanpa form, tanpa penyimpanan data pengunjung.',
+  note: 'Pelayaran tugboat dan tongkang di Samarinda, Kalimantan Timur. Situs statis tanpa form dan tanpa penyimpanan data pengunjung.',
   groupLinkLabel: 'Syukur Bersaudara',
 } as const

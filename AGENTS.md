@@ -73,6 +73,7 @@ Satu halaman, navigasi anchor: `#top`, `#tentang`, `#kapabilitas`, `#layanan`, `
 - Domain, email, dan jam kerja masih kosong. Jangan mengarang email. Logo resmi PT TSL sudah tersedia dari klien: `public/logo-tsl.png`, `public/logo-tsl-mark.png`, dan favicon turunannya. Jangan mengarang logo lain atau mengubah proporsinya.
 - Foto yang dipakai diambil dari `syukurbersaudara.id` (`public/images/hero.webp`, `closing-1.webp`, `closing-3.webp`, `overview.webp`, `service-repair.webp`, `service-docking.webp`, lihat `CREDITS.md`). Wajib memakai caption "Ilustrasi suasana" dan kredit "Foto: PT Syukur Bersaudara" di hero, About, Kapabilitas, dan OG image. Jangan mengklaim foto sebagai unit TSL, TB Syukur 72, atau BG Syukur 79. Ganti dengan foto asli dan perbarui caption serta kredit bila klien mengirim foto.
 - Copy storytelling tinggal di `src/data/content.ts`. Jaga alur: Tentang (siapa TSL), Kapabilitas (apa yang dioperasikan), Layanan (cara bekerja), Grup (dukungan), Kontak (ajakan).
+- Fokus copywriting ke SEO natural: pakai istilah charter tugboat dan tongkang, pelayaran Samarinda, Kalimantan Timur, Sungai Mahakam, angkutan batu bara, muatan curah, Time Charter, dan Freight Charter di heading, paragraf, meta, dan JSON-LD. Hindari keyword stuffing dan pola "dengan A, maka B".
 - Tidak ada eyebrow, label section kecil di atas judul, atau angka section.
 - Bahasa Indonesia. Versi Inggris belum masuk lingkup.
 - Jangan pakai em dash di teks yang ditulis. Pakai koma, titik, titik dua, atau tanda kurung.
