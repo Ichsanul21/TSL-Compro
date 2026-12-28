@@ -53,10 +53,12 @@ FLUSH PRIVILEGES;
 ```
 
 2. Salin `.env.example` ke `.env` di VPS. Isi `NODE_ENV=production`, `DB_CLIENT=mysql`, `MYSQL_HOST`, `MYSQL_PORT`, `MYSQL_USER`, `MYSQL_PASSWORD`, `MYSQL_DATABASE`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, dan `SESSION_SECRET`.
-3. Jalankan `npm install`, `npm run build`, lalu `npm run start`. Tabel `jobs` dibuat otomatis dengan DDL MySQL saat server start. Untuk MySQL 8 di loopback `127.0.0.1`/`localhost`, driver otomatis memakai `allowPublicKeyRetrieval` agar autentikasi `caching_sha2_password` berjalan tanpa TLS. Untuk host remote gunakan `MYSQL_SSL=true` atau `MYSQL_ALLOW_PUBLIC_KEY_RETRIEVAL=true` hanya di jaringan tepercaya.
-4. Jalankan `npm run seed` hanya bila ingin mengisi lowongan contoh. Untuk production, lowongan asli dibuat lewat `/admin`.
+3. Jalankan sekali dari root project: `bash scripts/deploy-vps.sh`. Script akan `npm install`, `npm run build`, menulis konfigurasi nginx di `/etc/nginx/sites-available/terataisejahteraline.com` (backup otomatis, SSL lama dipertahankan), membuat systemd service `tslcompro`, start server, dan cek `/api/health`. Tabel `jobs` dibuat otomatis dengan DDL MySQL saat server start. Untuk MySQL 8 di loopback `127.0.0.1`/`localhost`, driver otomatis memakai `allowPublicKeyRetrieval` agar autentikasi `caching_sha2_password` berjalan tanpa TLS. Untuk host remote gunakan `MYSQL_SSL=true` atau `MYSQL_ALLOW_PUBLIC_KEY_RETRIEVAL=true` hanya di jaringan tepercaya.
+4. Jalankan `npm run seed` hanya bila ingin mengisi lowongan contoh. Untuk production, lowongan asli dibuat lewat `/admin`. Cek status service dengan `sudo systemctl status tslcompro` dan log dengan `sudo journalctl -u tslcompro -f`.
 5. Arahkan reverse proxy Nginx/Caddy ke port aplikasi. Situs wajib HTTPS karena cookie admin akan Secure saat `NODE_ENV=production`.
 6. SQLite tidak dipakai di VPS. File `node_modules` VPS tidak memerlukan `make`, `g++`, atau node-gyp.
+
+Script deploy membutuhkan akses `sudo` dari user pemilik project. Script tidak mengubah isi database atau `.env`.
 
 Kalau ingin pindah dari SQLite lokal ke MySQL di komputer yang sama, cukup ubah `.env` ke `DB_CLIENT=mysql` beserta variabel `MYSQL_*`, lalu jalankan ulang server. Struktur query dan API tidak berubah.
 
