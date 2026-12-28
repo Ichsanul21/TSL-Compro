@@ -4,8 +4,8 @@
 export const company = {
   name: 'PT Teratai Sejahtera Line',
   shortName: 'TSL',
-  group: 'Bunga Teratai Group',
-  address: 'Jl. Mulawarman No. 23, Samarinda, Kalimantan Timur',
+  group: 'PT Bunga Teratai, PT Syukur Bersaudara, PT Tata Armada',
+  address: 'Jl. Mulawarman No. 23 RT 04, Kelurahan Pelabuhan, Kecamatan Samarinda Kota, Samarinda, Kalimantan Timur',
   mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Jl.+Mulawarman+No.+23+Samarinda',
   whatsapp: '6281258070694',
   email: '',
@@ -23,15 +23,15 @@ export const hero = {
   titleLead: 'Tugboat dan Tongkang',
   titleAccent: 'Samarinda.',
   subtitle:
-    'PT Teratai Sejahtera Line melayani charter tugboat dan tongkang untuk angkutan batu bara dari Sungai Mahakam, Samarinda, Kalimantan Timur.',
+    'PT Teratai Sejahtera Line memiliki dan mengoperasikan satu set tugboat dan ponton untuk angkutan batu bara. Kami melayani charter tugboat dan tongkang dari Samarinda, Kalimantan Timur.',
   ctaPrimary: 'Ceritakan muatan Anda',
   ctaSecondary: 'Ikuti alurnya',
   ctaSecondaryHref: '#tentang',
-  photoAlt: 'Tugboat dan tongkang untuk angkutan batu bara di perairan Indonesia',
-  photoCaption: 'Ilustrasi suasana: tugboat dan tongkang untuk angkutan batu bara.',
-  photoCredit: 'Foto: PT Syukur Bersaudara',
+  photoAlt: 'Tugboat Syukur 72 menarik ponton di Sungai Mahakam',
+  photoCaption: 'Tugboat Syukur 72 menarik ponton di Sungai Mahakam.',
+  photoCredit: 'Foto: Company Profile PT Teratai Sejahtera Line',
   stats: [
-    { value: '1 set', label: 'Tugboat + tongkang' },
+    { value: '1 set', label: 'Tugboat + ponton' },
     { value: '2 x 829 HP', label: 'Tenaga tugboat' },
     { value: '300 ft', label: 'Panjang tongkang' },
     { value: '±7.500 MT*', label: 'Kapasitas angkut' },
@@ -43,14 +43,16 @@ export const about = {
   titleLead: 'Pelayaran Tugboat dan Tongkang',
   titleAccent: 'di Tepi Mahakam.',
   paragraphs: [
-    'PT Teratai Sejahtera Line adalah perusahaan pelayaran tugboat dan tongkang di Samarinda, Kalimantan Timur. Kami bekerja dari tepi Sungai Mahakam dan mengoperasikan kapal untuk memindahkan muatan dari sungai ke laut.',
-    'Kami tidak mengelola armada yang panjang. Kami memilih satu set tugboat dan tongkang yang kami kenal baik. Set ini dirawat dalam ekosistem grup dan dipakai untuk kebutuhan pengangkutan yang jelas.',
+    'PT Teratai Sejahtera Line adalah perusahaan pelayaran di Samarinda, Kalimantan Timur. Didirikan pada 2023, kami berafiliasi dengan PT Bunga Teratai, PT Syukur Bersaudara, dan PT Tata Armada.',
+    'Kami memiliki dan mengoperasikan satu set tugboat dan ponton untuk pengangkutan batu bara dari Sungai Mahakam. Armada ini didukung galangan kapal afiliasi PT Syukur Bersaudara.',
   ],
   facts: [
     { label: 'Bidang', value: 'Pelayaran tugboat dan tongkang' },
+    { label: 'Berdiri', value: '2023' },
     { label: 'Basis', value: 'Samarinda, Kalimantan Timur' },
-    { label: 'Grup', value: 'Bunga Teratai Group' },
-    { label: 'Armada', value: '1 set, 1 tugboat dan 1 tongkang' },
+    { label: 'Afiliasi', value: 'PT Bunga Teratai, PT Syukur Bersaudara, PT Tata Armada' },
+    { label: 'Armada', value: '1 set, 1 tugboat dan 1 ponton' },
+    { label: 'Dokumen kapal', value: 'Diterbitkan Biro Klasifikasi Indonesia' },
   ],
   ctaLabel: 'Lihat kapabilitas kami',
   ctaHref: '#kapabilitas',
@@ -60,15 +62,15 @@ export const capability = {
   titleLead: 'Satu Set Tugboat dan Tongkang,',
   titleAccent: 'Satu Tarikan.',
   paragraphs: [
-    'Tugboat memberi tenaga. Tongkang memberi ruang. Kami tidak menyajikan daftar panjang kapal. Kekuatan kami ada pada satu set tugboat dan tongkang yang bekerja bersama.',
-    'Satu set ini melayani pengangkutan batu bara dari sungai ke laut. Kapasitasnya cukup untuk kebutuhan industri, tanpa rantai koordinasi berlapis.',
+    'Tugboat memberi tenaga. Tongkang memberi ruang. Kami tidak menyajikan daftar panjang kapal. Kekuatan kami ada pada satu set tugboat dan ponton yang bekerja bersama.',
+    'Satu set ini melayani pengangkutan batu bara dari sungai ke laut. Kapasitasnya cukup untuk kebutuhan industri, tanpa rantai koordinasi berlapis. Dokumen kapal diterbitkan oleh Biro Klasifikasi Indonesia.',
   ],
   summaryLabel: 'Ringkasan armada',
   rows: [
-    { label: 'Armada', value: '1 set', note: '1 tugboat dan 1 tongkang' },
+    { label: 'Armada', value: '1 set', note: '1 tugboat dan 1 ponton' },
     { label: 'Tenaga tarik', value: '2 x 829 HP', note: 'Mesin tugboat' },
-    { label: 'Panjang tongkang', value: '300 ft', note: 'Sekitar 91,44 meter' },
-    { label: 'Kapasitas angkut', value: '±7.500 MT*', note: 'Estimasi muatan tongkang' },
+    { label: 'Panjang ponton', value: '300 ft', note: 'Sekitar 91,44 meter' },
+    { label: 'Kapasitas angkut', value: '±7.500 MT*', note: 'Estimasi muatan ponton' },
   ],
   note: '* Estimasi, menunggu ship particular resmi. Data teknis mengacu pada registry Ditkapel Kementerian Perhubungan.',
   ctaLabel: 'Tanya ketersediaan tugboat dan tongkang',
@@ -79,6 +81,17 @@ export const services = {
   titleAccent: 'Tugboat dan Tongkang.',
   intro:
     'Tidak semua muatan berangkat lewat cara yang sama. Ada yang datang berulang. Ada yang menunggu satu perjalanan. Kami menyediakan Time Charter dan Freight Charter untuk tugboat dan tongkang. Skema kami sesuaikan pada ritmenya.',
+  planLabel: 'Rencana pengembangan usaha',
+  planItems: [
+    {
+      label: 'Angkutan laut barang umum',
+      points: ['Pengoperasian kapal sewa secara Freight Charter.', 'Penambahan armada kapal.'],
+    },
+    {
+      label: 'Angkutan laut penumpang',
+      points: ['Operator kapal sewa untuk penumpang.', 'Operator kapal milik untuk penumpang.'],
+    },
+  ],
   note: 'Ketentuan akhir charter mengikuti kesepakatan para pihak.',
   items: [
     {
@@ -116,13 +129,13 @@ export const group = {
   titleLead: 'Didukung Galangan Kapal',
   titleAccent: 'di Samarinda.',
   paragraphs: [
-    'PT Teratai Sejahtera Line (TSL) adalah bagian dari Bunga Teratai Group. Grup yang sama menaungi PT Syukur Bersaudara, galangan kapal di Samarinda yang membangun, memperbaiki, dan merawat kapal sejak 2002.',
-    'Satu pihak menuntun ke laut. Satu pihak menjaga kapal tetap layak berlayar. Armada tugboat dan tongkang TSL tumbuh di antara keduanya.',
+    'PT Teratai Sejahtera Line berafiliasi dengan PT Bunga Teratai, PT Syukur Bersaudara, dan PT Tata Armada. PT Bunga Teratai dan PT Tata Armada bergerak di bidang pelayaran. PT Syukur Bersaudara bergerak di bidang galangan kapal dan mendukung perawatan armada.',
+    'Satu pihak menuntun ke laut. Satu pihak menjaga kapal tetap layak berlayar. Armada tugboat dan ponton TSL tumbuh di antara ketiganya.',
   ],
   profile: [
-    { label: 'Induk perusahaan', value: 'Bunga Teratai Group' },
-    { label: 'Galangan grup', value: 'PT Syukur Bersaudara, sejak 2002' },
-    { label: 'Basis operasi', value: 'Samarinda, Kalimantan Timur' },
+    { label: 'Afiliasi pelayaran', value: 'PT Bunga Teratai' },
+    { label: 'Galangan kapal', value: 'PT Syukur Bersaudara, sejak 2002' },
+    { label: 'Afiliasi pelayaran', value: 'PT Tata Armada Bersama' },
   ],
   linkLabel: 'Lihat PT Syukur Bersaudara',
   linkHref: 'https://syukurbersaudara.id/',
@@ -154,7 +167,7 @@ export const contact = {
       value: 'availability',
       label: 'Cek ketersediaan set',
       description:
-        'Satu set tugboat dan tongkang. Cek posisi dan jadwal untuk rencana pengangkutan batu bara Anda.',
+        'Satu set tugboat dan ponton. Cek posisi dan jadwal untuk rencana pengangkutan batu bara Anda.',
       cta: 'Tanya ketersediaan via WhatsApp',
     },
     {
@@ -195,4 +208,5 @@ export const contact = {
 
 export const footer = {
   groupLinkLabel: 'Syukur Bersaudara',
+  affiliationNote: 'Afiliasi: PT Bunga Teratai, PT Syukur Bersaudara, PT Tata Armada.',
 } as const

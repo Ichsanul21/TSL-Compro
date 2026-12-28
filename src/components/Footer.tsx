@@ -39,7 +39,7 @@ export function Footer() {
           </nav>
 
           <div className="lg:col-span-3">
-            <h2 className="font-mono text-[10px] font-medium tracking-[0.16em] text-white/85 uppercase">Grup</h2>
+            <h2 className="font-mono text-[10px] font-medium tracking-[0.16em] text-white/85 uppercase">Afiliasi</h2>
             <a
               href={group.linkHref}
               target="_blank"
@@ -49,6 +49,7 @@ export function Footer() {
               {footer.groupLinkLabel}
               <ArrowUpRight size={15} strokeWidth={2} aria-hidden="true" />
             </a>
+            <p className="mt-2 max-w-[18rem] text-xs leading-relaxed text-white/85">{footer.affiliationNote}</p>
           </div>
         </div>
 

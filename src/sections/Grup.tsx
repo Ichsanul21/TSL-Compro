@@ -92,14 +92,20 @@ export function Grup() {
               </span>
 
               <div className="absolute top-0 right-0 max-w-[46%] text-right">
-                <p className="font-mono text-[9px] font-medium tracking-[0.16em] text-steel uppercase">Galangan grup</p>
+                <p className="font-mono text-[9px] font-medium tracking-[0.16em] text-steel uppercase">Galangan kapal</p>
                 <p className="mt-1 text-sm leading-snug font-bold text-ink sm:text-base">PT Syukur Bersaudara</p>
                 <p className="text-xs text-steel">Sejak 2002</p>
               </div>
 
               <div className="absolute bottom-0 left-0 max-w-[46%]">
-                <p className="font-mono text-[9px] font-medium tracking-[0.16em] text-steel uppercase">Induk</p>
-                <p className="mt-1 text-sm leading-snug font-bold text-ink sm:text-base">Bunga Teratai Group</p>
+                <p className="font-mono text-[9px] font-medium tracking-[0.16em] text-steel uppercase">Afiliasi pelayaran</p>
+                <p className="mt-1 text-sm leading-snug font-bold text-ink sm:text-base">PT Bunga Teratai</p>
+              </div>
+
+              <div className="absolute right-0 bottom-0 max-w-[46%] text-right">
+                <p className="font-mono text-[9px] font-medium tracking-[0.16em] text-steel uppercase">Komisaris</p>
+                <p className="mt-1 text-sm leading-snug font-bold text-ink sm:text-base">PT Tata Armada Bersama</p>
+                <p className="text-xs text-steel">Pelayaran</p>
               </div>
             </div>
           </div>

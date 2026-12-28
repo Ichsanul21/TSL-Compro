@@ -75,7 +75,7 @@ export function About() {
           </div>
         </div>
 
-        <dl className="mt-16 grid gap-x-8 gap-y-5 border-t border-ink/15 pt-6 sm:grid-cols-2 lg:grid-cols-4">
+        <dl className="mt-16 grid gap-x-8 gap-y-5 border-t border-ink/15 pt-6 sm:grid-cols-2 lg:grid-cols-3">
           {about.facts.map((fact) => (
             <div key={fact.label}>
               <dt className="font-mono text-[10px] font-medium tracking-[0.14em] text-steel uppercase">

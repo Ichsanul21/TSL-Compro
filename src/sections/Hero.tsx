@@ -85,10 +85,10 @@ export function Hero() {
           {/* Circle A: natural colour, tugboat on the water */}
           <div className="drift-a absolute top-[7%] left-[1%] z-10 aspect-square w-[54%] overflow-hidden rounded-full border border-ink/10 bg-mist shadow-[0_36px_70px_-46px_rgba(18,44,86,0.38)]">
             <img
-              src="/images/hero.webp"
+              src="/images/hero-syukur-72.webp"
               alt={hero.photoAlt}
-              width={1152}
-              height={864}
+              width={1280}
+              height={960}
               fetchPriority="high"
               decoding="async"
               className="hero-photo h-full w-full object-cover object-[center_55%]"
@@ -166,7 +166,7 @@ export function Hero() {
 
           </div>
           <p className="mt-2 hidden text-right font-mono text-[9px] font-medium tracking-[0.08em] text-steel uppercase lg:block">
-            Ilustrasi suasana · Foto: PT Syukur Bersaudara
+            {hero.photoCaption} {hero.photoCredit}
           </p>
         </div>
 

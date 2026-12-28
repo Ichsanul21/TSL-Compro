@@ -74,13 +74,13 @@ Kontras: ink di paper sangat tinggi; steel di paper lolos; `brand-strong` `#1f4e
 ## Section
 
 1. Header: floating pill `rounded-full bg-paper` selebar maks 1280px, tinggi 72px, shadow lembut. Setelah scroll 32px pill mengecil ke maks 1180px dan tinggi 64px, shadow menguat, transisi 300ms ease-out. Kiri: emblem `logo-tsl-mark.png` dan nama PT Teratai Sejahtera Line. Link nav hover pill `brand-soft-2`. Mobile menu adalah panel bulat di bawah pill, bukan overlay penuh, tutup lewat Escape atau pilih link. `data-navbar` menandai pill.
-2. Hero: grid 12. Kiri: headline "Tugboat dan Tongkang / Samarinda." ink + biru, subcopy, dua pill CTA. Kanan: kolase lingkaran, ghost 117°, garis vertikal, badge, caption data. Tanpa huruf pojok. Mobile: teks, fakta 2x2, lalu kolase, lalu kredit.
-3. Tentang: Ghost white. Lead besar, paragraf pendukung, foto arch natural + lingkaran duotone cyan, caption koordinat, empat fakta perusahaan bergaris atas. Ombak ke mist.
-4. Kapabilitas: mist. Judul, foto arch, diagram TUGBOAT dan TONGKANG dengan kurva cyan dan pil "1 SET", ghost `1:1`, caption. Tanpa nama atau rincian per kapal. Ombak ke biru gelap.
-5. Layanan: gradient biru `#1c4f93` ke `#0a2145`, ghost `charter`, dua bab bergantian kiri-kanan, pill CTA putih/outline. Ombak ke Ghost white.
-6. Grup: Ghost white. Orbit elips cyan, lingkaran tengah foto duotone cyan, pil "TSL · Samarinda", label grup dan galangan. Ombak ke blush.
-7. Kontak: blush cyan. Select garis bawah, pill CTA, info samping. Busur biru dan badge samar di latar. Ombak ke biru Footer.
-8. Footer: gradient `#1b4d8f` ke `#0f2e5c`, teks putih. Logo lockup lengkap di plate `bg-paper` kiri atas.
+2. Hero: grid 12. Kiri: headline "Tugboat dan Tongkang / Samarinda." ink + biru, subcopy, dua pill CTA. Kanan: kolase lingkaran dengan foto Tugboat Syukur 72 menarik ponton, ghost 117°, garis vertikal, badge, caption data. Tanpa huruf pojok. Mobile: teks, fakta 2x2, lalu kolase, lalu kredit.
+3. Tentang: Ghost white. Lead besar, paragraf pendukung tentang perusahaan pelayaran berdiri 2023 dan tiga afiliasi, foto arch natural + lingkaran duotone cyan, caption koordinat, enam fakta perusahaan dalam grid 3 kolom. Ombak ke mist.
+4. Kapabilitas: mist. Judul, foto arch, diagram TUGBOAT dan TONGKANG dengan kurva cyan dan pil "1 SET", ghost `1:1`, caption, catatan dokumen kapal BKI. Tanpa nama atau rincian per kapal. Ombak ke biru gelap.
+5. Layanan: gradient biru `#1c4f93` ke `#0a2145`, ghost `charter`, dua bab Time Charter dan Freight Charter bergantian kiri-kanan, blok "Rencana pengembangan usaha" berisi rencana angkutan barang umum dan penumpang dari company profile, pill CTA putih/outline. Ombak ke Ghost white.
+6. Grup: Ghost white. Orbit elips cyan, lingkaran tengah foto duotone cyan, pil "TSL · Samarinda", tiga label afiliasi: PT Syukur Bersaudara (galangan kapal), PT Bunga Teratai (afiliasi pelayaran), PT Tata Armada Bersama (komisaris, pelayaran). Ombak ke blush.
+7. Kontak: blush cyan. Select garis bawah, pill CTA, info samping dengan alamat lengkap RT, kelurahan, kecamatan. Busur biru dan badge samar di latar. Ombak ke biru Footer.
+8. Footer: gradient `#1b4d8f` ke `#0f2e5c`, teks putih. Logo lockup lengkap di plate `bg-paper` kiri atas, kolom tautan, kolom afiliasi dengan catatan tiga perusahaan afiliasi.
 
 ## Gerak
 
@@ -98,13 +98,13 @@ Tanpa dukungan timeline, semua kembali ke posisi diam. `prefers-reduced-motion: 
 
 ## Foto
 
-- `public/images/hero.webp` (1152x864, 179 KB): dipakai di lingkaran natural hero dan OG image.
+- `public/images/hero-syukur-72.webp` (1280x960, 90 KB): foto Tugboat Syukur 72 menarik ponton dari Company Profile PT Teratai Sejahtera Line, dipakai di lingkaran natural hero dan OG image.
 - `public/images/closing-1.webp` (1200x675, 75 KB): dipakai di lingkaran duotone cyan hero dan OG image.
 - `public/images/closing-3.webp` (1200x900, 101 KB): dipakai di lingkaran duotone hero, arch Kapabilitas, dan OG image.
 - `public/images/overview.webp` (1600x900, 166 KB): dipakai di arch About.
 - `public/images/service-repair.webp` (1280x720, 90 KB): dipakai di lingkaran duotone About.
 - `public/images/service-docking.webp` (1400x788, 193 KB): dipakai di lingkaran duotone orbit Grup.
-- Semua foto diambil dari `syukurbersaudara.id`, dokumentasi PT Syukur Bersaudara, bukan unit TSL. Caption "Ilustrasi suasana" dan kredit "Foto: PT Syukur Bersaudara" tampil di hero, About, Kapabilitas, dan OG. Lihat `CREDITS.md`.
+- Foto hero dari Company Profile PT Teratai Sejahtera Line memakai caption "Tugboat Syukur 72 menarik ponton di Sungai Mahakam." dan kredit "Foto: Company Profile PT Teratai Sejahtera Line". Foto lain diambil dari `syukurbersaudara.id`, dokumentasi PT Syukur Bersaudara, sebagai ilustrasi suasana dengan caption "Ilustrasi suasana" dan kredit "Foto: PT Syukur Bersaudara" di About, Kapabilitas, dan OG. Lihat `CREDITS.md`.
 
 ## Interaksi utama
 
@@ -114,7 +114,7 @@ Select `#kebutuhan` di Kontak mengubah deskripsi, label CTA, dan tautan WhatsApp
 
 | Item | Anggaran | Status |
 | --- | --- | --- |
-| JS | <= 100 KB gzip | 80,1 KB |
+| JS | <= 100 KB gzip | 80,4 KB |
 | CSS | <= 30 KB gzip | 13,2 KB |
 | Font | 2 keluarga | Plus Jakarta Sans, JetBrains Mono |
 | Third-party | 0 | 0 |

@@ -14,7 +14,7 @@ Stack: Vite + React + TypeScript + Tailwind CSS v4 (sama dengan `compro-sb`)
 ## Fase 0: Dokumentasi (selesai)
 
 - [x] Riset pasar dan referensi desain
-- [x] Konfirmasi grup dan aksen biru-cyan logo `#1f4e9c` / `#00a3e0`
+- [x] Afiliasi PT Bunga Teratai, PT Syukur Bersaudara, PT Tata Armada dan aksen biru-cyan logo `#1f4e9c` / `#00a3e0`
 - [x] Konfirmasi armada TSL: TB Syukur 72 + BG Syukur 79
 - [x] Data resmi Ditkapel Kemenhub
 - [x] Dokumen disesuaikan ke stack Vite + React + Tailwind v4
@@ -41,7 +41,7 @@ Stack: Vite + React + TypeScript + Tailwind CSS v4 (sama dengan `compro-sb`)
 - [x] Tentang (cerita TSL dan kartu TSL sekilas)
 - [x] Kapabilitas (ringkasan set tanpa daftar per kapal, estimasi bertanda)
 - [x] Layanan (Time Charter, Freight Charter)
-- [x] Grup (Bunga Teratai Group, PT Syukur Bersaudara)
+- [x] Grup (PT Bunga Teratai, PT Syukur Bersaudara, PT Tata Armada)
 - [x] Kontak (select kebutuhan yang mengubah CTA dan pesan WhatsApp, alamat, nomor telepon)
 - [x] Footer
 
@@ -59,7 +59,7 @@ Catatan QA 27 Desember 2026:
 - Satu `h1`, section `top, tentang, kapabilitas, layanan, grup, kontak` semua ada.
 - Navbar pill mengecil saat scroll: 1240x68 ke 980x56 setelah scroll, `rounded-full`, transisi 300ms.
 - 0 form/input/textarea. 1 select di Kontak (`#kebutuhan`, 5 opsi) dengan label terlihat. QA membuktikan pilihan mengganti label CTA dan isi tautan `wa.me`.
-- 6 file foto dipakai di `public/images/`: `hero.webp` (1152x864, 179 KB), `closing-1.webp` (1200x675, 75 KB), `closing-3.webp` (1200x900, 101 KB), `overview.webp` (1600x900, 166 KB), `service-repair.webp` (1280x720, 90 KB), `service-docking.webp` (1400x788, 193 KB). Semua dari `syukurbersaudara.id`, dengan alt, caption "Ilustrasi suasana", dan kredit "Foto: PT Syukur Bersaudara". Tidak ada eyebrow, angka section, gradient text, atau watermark.
+- 6 file foto dipakai di `public/images/`: `hero-syukur-72.webp` (1280x960, 90 KB, Company Profile TSL), `closing-1.webp` (1200x675, 75 KB), `closing-3.webp` (1200x900, 101 KB), `overview.webp` (1600x900, 166 KB), `service-repair.webp` (1280x720, 90 KB), `service-docking.webp` (1400x788, 193 KB). Lima foto ilustrasi dari `syukurbersaudara.id` dengan caption "Ilustrasi suasana" dan kredit "Foto: PT Syukur Bersaudara". Foto hero memakai caption "Tugboat Syukur 72 menarik ponton di Sungai Mahakam." dan kredit "Foto: Company Profile PT Teratai Sejahtera Line". Tidak ada eyebrow, angka section, gradient text, atau watermark.
 - Hero split terang: teks dua warna di kiri, foto di kanan sampai tepi viewport dengan arc lingkaran biru muda di belakangnya, tinggi minimal 680px desktop.
 - Kartu foto section Grup dengan bar caption biru `brand-strong`.
 - Tidak ada daftar per kapal di UI. Section Kapabilitas hanya memuat ringkasan set: 1 tugboat dan 1 tongkang, 2 x 829 HP, 300 ft, `±7.500 MT*`.
@@ -70,7 +70,8 @@ Catatan QA 27 Desember 2026:
 - Seluruh section diceritakan ulang: Tentang, Kapabilitas, Layanan, Grup, Kontak. Tidak ada daftar per kapal di UI. Navbar pill mengecil saat scroll. OG image baru.
 - Desain final (Arus) satu halaman di `/`: Opsi 1 dihapus, Opsi 2 diangkat jadi satu-satunya desain. Palet mengikuti logo resmi PT TSL: Ghost white `#f8f8ff`, mist `#eaf1f8`, blush cyan `#e8f5fc`, biru `#1f4e9c`, cyan `#00a3e0`, deep blue `#1c4f93` sampai `#0a2145`, teks navy `#122033`.
 - Hero editorial: tiga lingkaran foto bertumpuk (natural + dua duotone cyan dan biru), ghost `117°`, badge bundar, caption data. Tanpa huruf pojok. Foto arch di About dan Kapabilitas. Orbit grup dengan lingkaran foto duotone.
-- Semua foto diganti ke dokumentasi PT Syukur Bersaudara dari `syukurbersaudara.id`: hero.webp, closing-1.webp, closing-3.webp, overview.webp, service-repair.webp, service-docking.webp. File lama Pexels dihapus. Caption "Ilustrasi suasana" dan kredit "Foto: PT Syukur Bersaudara" dipakai di hero, About, Kapabilitas, dan OG image. OG image di-render ulang.
+- Semua foto diganti ke dokumentasi PT Syukur Bersaudara dari `syukurbersaudara.id`: closing-1.webp, closing-3.webp, overview.webp, service-repair.webp, service-docking.webp. Foto Tugboat Syukur 72 dari Company Profile TSL dipakai di hero dan OG.
+- Integrasi Company Profile TSL: tahun berdiri 2023, afiliasi PT Bunga Teratai, PT Syukur Bersaudara, PT Tata Armada, alamat lengkap dengan RT, kelurahan, kecamatan, satu set tugboat dan ponton, dokumen kapal BKI, rencana pengembangan usaha di Layanan, foto Tugboat Syukur 72 di hero dan OG. Data privat (NPWP, akta, NIB, SIUPAL, nama kontak) tidak ditampilkan.
 - Navbar pill mengambang `rounded-full bg-paper`: maks 1280px tinggi 72px saat di atas, mengecil ke maks 1180px tinggi 64px setelah scroll 32px dengan shadow menguat, transisi 300ms ease-out. Mobile menu panel bulat di bawah pill, sama seperti navbar PT Bunga Teratai.
 - Layanan memakai gradient deep blue `#1c4f93` ke `#0a2145`; Footer memakai `#1b4d8f` ke `#0f2e5c`.
 - Ombak SVG tiga lapis dengan enam bentuk berbeda, bergerak mengikuti scroll. Garis tarik cyan di tepi kanan. Semua gerak scroll-linked dan mati di reduced motion.
@@ -91,8 +92,7 @@ Prioritas tinggi:
 Prioritas sedang:
 
 - Rute dan wilayah operasi
-- Sertifikasi dan kelas kapal
-- Tahun berdiri TSL dan narasi grup yang boleh dipublikasikan
+- Sertifikasi dan kelas kapal selain dokumen BKI
 - Status ketersediaan armada
 - Jam kerja
 

@@ -52,9 +52,9 @@ h1 i{font-style:normal;color:#1f4e9c}
   <div class="brand"><img src="${BASE}/logo-tsl-mark.png" alt=""><span>PT Teratai Sejahtera Line<br>Samarinda · Kalimantan Timur</span></div>
   <h1>Tugboat dan Tongkang<br><i>Samarinda.</i></h1>
   <p class="sub">PT Teratai Sejahtera Line melayani charter tugboat dan tongkang untuk angkutan batu bara dari Sungai Mahakam.</p>
-  <div class="bottom"><b>1 set · 2 × 829 HP · 300 ft · ±7.500 MT*</b><span>Tugboat + tongkang · kapasitas angkut</span><em>Ilustrasi suasana · Foto: PT Syukur Bersaudara</em></div>
+  <div class="bottom"><b>1 set · 2 × 829 HP · 300 ft · ±7.500 MT*</b><span>Tugboat + ponton · kapasitas angkut</span><em>Foto: Company Profile PT Teratai Sejahtera Line</em></div>
 </div>
-<div class="circ a"><img src="${BASE}/images/hero.webp" alt=""></div>
+<div class="circ a"><img src="${BASE}/images/hero-syukur-72.webp" alt=""></div>
 <div class="circ b"><img src="${BASE}/images/closing-1.webp" alt=""></div>
 <div class="circ c"><img src="${BASE}/images/closing-3.webp" alt=""></div>
 <div class="badge"><b>1 set</b><span>Tug + barge</span></div>

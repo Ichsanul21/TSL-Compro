@@ -1,6 +1,6 @@
 # Compro TSL
 
-Landing page satu halaman untuk company profile PT Teratai Sejahtera Line (TSL), perusahaan pelayaran tugboat dan tongkang di Samarinda. Bagian dari Bunga Teratai Group.
+Landing page satu halaman untuk company profile PT Teratai Sejahtera Line (TSL), perusahaan pelayaran tugboat dan ponton di Samarinda. Berdiri 2023, berafiliasi dengan PT Bunga Teratai, PT Syukur Bersaudara, dan PT Tata Armada.
 
 Stack: Vite + React + TypeScript + Tailwind CSS v4. Statis, tanpa backend, tanpa form, tanpa input pengunjung. Konversi hanya lewat tautan WhatsApp dengan template terisi.
 
@@ -32,7 +32,7 @@ Script lain:
 index.html                meta, OG, JSON-LD
 public/
   logo-tsl.png, logo-tsl-mark.png
-  images/                 hero.webp, closing-1.webp, closing-3.webp, overview.webp, service-repair.webp, service-docking.webp (dari syukurbersaudara.id, lihat CREDITS.md)
+  images/                 hero-syukur-72.webp (Company Profile TSL), closing-1.webp, closing-3.webp, overview.webp, service-repair.webp, service-docking.webp (dari syukurbersaudara.id, lihat CREDITS.md)
   favicon.png, apple-touch-icon.png, icon-512.png, og-image.jpg
 scripts/
   build-og.mjs            generator OG image 1200x630
@@ -54,7 +54,7 @@ docs/
 | `#tentang` | Tentang: siapa TSL dan cara TSL memandang pekerjaannya |
 | `#kapabilitas` | Kapabilitas: ringkasan satu set tugboat dan tongkang |
 | `#layanan` | Layanan: Time Charter dan Freight Charter |
-| `#grup` | Grup: Bunga Teratai Group dan PT Syukur Bersaudara |
+| `#grup` | Grup: afiliasi PT Bunga Teratai, PT Syukur Bersaudara, dan PT Tata Armada |
 | `#kontak` | Kontak: pemilih kebutuhan dan WhatsApp |
 
 ## Mengubah konten
@@ -69,9 +69,9 @@ Situs publik tidak menampilkan nama kapal atau spesifikasi per kapal. Data per k
 - Foto asli TB Syukur 72 dan BG Syukur 79 (sementara memakai dokumentasi PT Syukur Bersaudara dari `syukurbersaudara.id` dengan caption "Ilustrasi suasana" dan kredit di `CREDITS.md`)
 - Konfirmasi layanan Time Charter dan Freight Charter, rute, sertifikasi
 - Bollard pull dan DWT resmi, kelas, draft
-- Tahun berdiri TSL dan narasi grup yang boleh dipublikasikan
+- Perbarui bila klien mengirim foto TSL resolusi lebih tinggi
 
-Sudah terisi: WhatsApp `6281258070694`, alamat, data resmi Kemenhub, estimasi bertanda `±`, dan logo resmi PT TSL dari klien.
+Sudah terisi: WhatsApp `6281258070694`, alamat lengkap, data resmi Kemenhub, estimasi bertanda `±`, profil 2023 dan afiliasi dari Company Profile TSL, dokumen kapal BKI, serta logo resmi PT TSL.
 
 ## Dokumen
 

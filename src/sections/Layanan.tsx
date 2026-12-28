@@ -62,6 +62,27 @@ export function Layanan() {
           })}
         </div>
 
+        <div className="mt-12 border-t border-white/25 pt-8 lg:mt-16">
+          <h3 className="font-mono text-[10px] font-medium tracking-[0.18em] text-blush uppercase">
+            {services.planLabel}
+          </h3>
+          <div className="mt-5 grid gap-6 sm:grid-cols-2">
+            {services.planItems.map((plan) => (
+              <div key={plan.label}>
+                <p className="text-sm font-semibold text-white">{plan.label}</p>
+                <ul className="mt-3 flex flex-col gap-2">
+                  {plan.points.map((point) => (
+                    <li key={point} className="flex items-start gap-3 text-sm leading-relaxed text-white/85">
+                      <span aria-hidden="true" className="mt-2.5 h-px w-4 shrink-0 bg-blush" />
+                      <span>{point}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+
         <p className="mt-8 text-sm text-white/85">{services.note}</p>
       </div>
 

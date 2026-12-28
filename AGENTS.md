@@ -4,9 +4,9 @@ Panduan kerja untuk agent di repositori ini. Baca file ini dulu sebelum menyentu
 
 ## Proyek
 
-Company profile PT Teratai Sejahtera Line (TSL), Samarinda. Bidang usaha: pelayaran tugboat dan tongkang. TSL bagian dari Bunga Teratai Group dan bersaudara dengan galangan PT Syukur Bersaudara.
+Company profile PT Teratai Sejahtera Line (TSL), Samarinda. Berdiri pada 2023. Bidang usaha: pelayaran tugboat dan ponton. TSL berafiliasi dengan PT Bunga Teratai, PT Syukur Bersaudara, dan PT Tata Armada. PT Syukur Bersaudara adalah galangan kapal afiliasi.
 
-Armada TSL yang terverifikasi: satu set, 1 tugboat dan 1 tongkang. Data per kapal ada di `docs/FLEET.md` untuk internal.
+Armada TSL yang terverifikasi: satu set, 1 tugboat dan 1 ponton. Data per kapal ada di `docs/FLEET.md` untuk internal.
 
 Situs ini alat kualifikasi vendor dan sumber lead WhatsApp untuk charterer. Company profile bercerita, bukan katalog armada.
 
@@ -65,13 +65,17 @@ Satu halaman, navigasi anchor: `#top`, `#tentang`, `#kapabilitas`, `#layanan`, `
 - Tampilkan hanya kapal yang dimiliki atau dioperasikan TSL. Jangan tampilkan kapal Syukur Bersaudara, kapal Bunga Teratai, atau KMP Prince Soya.
 - Jangan pakai data MagicPort/AIS untuk kapal TSL.
 - Sumber data armada: `docs/FLEET.md`, disalin dari Ditkapel Kemenhub.
-- Situs publik TIDAK menampilkan nama kapal, daftar spesifikasi per kapal, atau tabel armada per unit. Hanya ringkasan set: 1 tugboat dan 1 tongkang, tenaga 2 x 829 HP, panjang tongkang 300 ft, kapasitas `±7.500 MT*`.
+- Situs publik TIDAK menampilkan nama kapal, daftar spesifikasi per kapal, atau tabel armada per unit. Hanya ringkasan set: 1 tugboat dan 1 ponton, tenaga 2 x 829 HP, panjang ponton 300 ft, kapasitas `±7.500 MT*`. Istilah publik boleh memakai tongkang untuk SEO, sementara data resmi perusahaan memakai ponton.
 - Nilai estimasi wajib ditandai `±` dan `*`, plus catatan kaki: "Estimasi, menunggu ship particular resmi."
-- Jangan tampilkan `harga_kapal`, NPWP, nomor akta, atau field registry internal lain.
-- Jangan klaim kelas BKI, ISM, sertifikasi, jumlah trip, daftar klien, atau pengalaman operasional tanpa bukti tertulis.
+- Jangan tampilkan `harga_kapal`, field registry internal, atau data privat lain.
+- Jangan klaim kelas BKI, ISM, sertifikasi, jumlah trip, daftar klien, atau pengalaman operasional tanpa bukti tertulis. Company profile TSL tertulis mendukung klaim "Dokumen kapal diterbitkan oleh Biro Klasifikasi Indonesia (BKI)" dan "berdiri pada 2023". Jangan memperluasnya menjadi kelas BKI atau ISM.
 - Status ketersediaan default `ask` ("Tanya ketersediaan"). Jangan mengklaim tersedia atau dalam kontrak tanpa konfirmasi.
 - Domain, email, dan jam kerja masih kosong. Jangan mengarang email. Logo resmi PT TSL sudah tersedia dari klien: `public/logo-tsl.png`, `public/logo-tsl-mark.png`, dan favicon turunannya. Jangan mengarang logo lain atau mengubah proporsinya.
-- Foto yang dipakai diambil dari `syukurbersaudara.id` (`public/images/hero.webp`, `closing-1.webp`, `closing-3.webp`, `overview.webp`, `service-repair.webp`, `service-docking.webp`, lihat `CREDITS.md`). Wajib memakai caption "Ilustrasi suasana" dan kredit "Foto: PT Syukur Bersaudara" di hero, About, Kapabilitas, dan OG image. Jangan mengklaim foto sebagai unit TSL, TB Syukur 72, atau BG Syukur 79. Ganti dengan foto asli dan perbarui caption serta kredit bila klien mengirim foto.
+- Data privat tidak ditampilkan: NPWP, nomor akta, NIB, SIUPAL, scan sertifikat, nomor dokumen internal, nama kontak person, dan data pribadi lain.
+- Foto yang dipakai:
+  - `public/images/hero-syukur-72.webp` dari Company Profile PT Teratai Sejahtera Line, dipakai di lingkaran natural hero dan OG image. Caption "Tugboat Syukur 72 menarik ponton di Sungai Mahakam." dan kredit "Foto: Company Profile PT Teratai Sejahtera Line".
+  - `closing-1.webp`, `closing-3.webp`, `overview.webp`, `service-repair.webp`, `service-docking.webp` dari `syukurbersaudara.id`. Wajib memakai caption "Ilustrasi suasana" dan kredit "Foto: PT Syukur Bersaudara" di About, Kapabilitas, dan OG image untuk foto terkait. Lihat `CREDITS.md`.
+  - Jangan mengklaim foto Syukur Bersaudara sebagai unit TSL, TB Syukur 72, atau BG Syukur 79.
 - Copy storytelling tinggal di `src/data/content.ts`. Jaga alur: Tentang (siapa TSL), Kapabilitas (apa yang dioperasikan), Layanan (cara bekerja), Grup (dukungan), Kontak (ajakan).
 - Fokus copywriting ke SEO natural: pakai istilah charter tugboat dan tongkang, pelayaran Samarinda, Kalimantan Timur, Sungai Mahakam, angkutan batu bara, Time Charter, dan Freight Charter di heading, paragraf, meta, dan JSON-LD. Hindari keyword stuffing dan pola "dengan A, maka B".
 - Tidak ada eyebrow, label section kecil di atas judul, atau angka section.
