@@ -53,7 +53,7 @@ FLUSH PRIVILEGES;
 ```
 
 2. Salin `.env.example` ke `.env` di VPS. Isi `NODE_ENV=production`, `DB_CLIENT=mysql`, `MYSQL_HOST`, `MYSQL_PORT`, `MYSQL_USER`, `MYSQL_PASSWORD`, `MYSQL_DATABASE`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, dan `SESSION_SECRET`.
-3. Jalankan `npm install`, `npm run build`, lalu `npm run start`. Tabel `jobs` dibuat otomatis dengan DDL MySQL saat server start.
+3. Jalankan `npm install`, `npm run build`, lalu `npm run start`. Tabel `jobs` dibuat otomatis dengan DDL MySQL saat server start. Untuk MySQL 8 di loopback `127.0.0.1`/`localhost`, driver otomatis memakai `allowPublicKeyRetrieval` agar autentikasi `caching_sha2_password` berjalan tanpa TLS. Untuk host remote gunakan `MYSQL_SSL=true` atau `MYSQL_ALLOW_PUBLIC_KEY_RETRIEVAL=true` hanya di jaringan tepercaya.
 4. Jalankan `npm run seed` hanya bila ingin mengisi lowongan contoh. Untuk production, lowongan asli dibuat lewat `/admin`.
 5. Arahkan reverse proxy Nginx/Caddy ke port aplikasi. Situs wajib HTTPS karena cookie admin akan Secure saat `NODE_ENV=production`.
 6. SQLite tidak dipakai di VPS. File `node_modules` VPS tidak memerlukan `make`, `g++`, atau node-gyp.

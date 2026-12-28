@@ -1,7 +1,6 @@
 import mysql from 'mysql2/promise'
 import { mkdirSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
-import { DatabaseSync } from 'node:sqlite'
 
 export type SqlValue = string | number | null
 
@@ -54,6 +53,7 @@ CREATE TABLE IF NOT EXISTS jobs (
 `
 
 async function createSqliteClient(): Promise<DbClient> {
+  const { DatabaseSync } = await import('node:sqlite')
   const filePath = resolve(process.cwd(), process.env.SQLITE_PATH || 'data/tsl.sqlite')
   mkdirSync(dirname(filePath), { recursive: true })
   const db = new DatabaseSync(filePath, { timeout: 5000 })
@@ -80,8 +80,14 @@ async function createSqliteClient(): Promise<DbClient> {
 }
 
 async function createMysqlClient(): Promise<DbClient> {
+  const host = process.env.MYSQL_HOST || '127.0.0.1'
+  const isLoopback = ['127.0.0.1', 'localhost', '::1'].includes(host)
+  const publicKeyEnv = process.env.MYSQL_ALLOW_PUBLIC_KEY_RETRIEVAL
+  const allowPublicKeyRetrieval = publicKeyEnv === undefined ? isLoopback : publicKeyEnv === 'true'
+  const useSsl = process.env.MYSQL_SSL === 'true'
+
   const pool = mysql.createPool({
-    host: process.env.MYSQL_HOST || '127.0.0.1',
+    host,
     port: Number(process.env.MYSQL_PORT || 3306),
     user: process.env.MYSQL_USER || 'root',
     password: process.env.MYSQL_PASSWORD || '',
@@ -89,6 +95,14 @@ async function createMysqlClient(): Promise<DbClient> {
     waitForConnections: true,
     connectionLimit: 10,
     charset: 'utf8mb4',
+    ...(allowPublicKeyRetrieval ? { allowPublicKeyRetrieval: true } : {}),
+    ...(useSsl
+      ? {
+          ssl: {
+            rejectUnauthorized: process.env.MYSQL_SSL_REJECT_UNAUTHORIZED !== 'false',
+          },
+        }
+      : {}),
   })
 
   return {
